@@ -1,10 +1,30 @@
 {
-  "updated_at": "2026-11-28 07:21 UTC",
+  "updated_at": "2026-11-28 19:50 UTC",
   "articles": [
     {
-      "title": "Nvidia pausar chippleveranser till Sydostasien efter skärpta exportkrav",
-      "summary": "Tillverkaren **Nvidia** har instruerat sina hårdvarupartners att temporärt stoppa serverleveranser till Malaysia, Singapore, Thailand och Indonesien. Åtgärden sker i spåren av skärpta amerikanska regler för att hindra avancerade halvledare från att nå Kina via bulvanländer.",
-      "why_it_matters": "Det visar hur geopolitiska exportkontroller direkt stryper hårdvarutillgången för datacenterutbyggnad och AI-infrastruktur i tillväxtregioner.",
+      "title": "OpenAI kontrar med motstämning mot Apple om otillbörliga leverantörspåtryckningar",
+      "summary": "Efter att Apple i somras inledde en rättsprocess slår nu **OpenAI** tillbaka med en egen motstämning. Bolaget anklagar Apple för att olagligt ha pressat leverantörer för att begränsa konkurrensen kring generativa **AI-system**.",
+      "why_it_matters": "Konflikten belyser den eskalerande maktkampen mellan etablerade plattformsägare och AI-laboratorier om kontrollen över infrastruktur och distributionskanaler.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "image_url": "",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "Sakana AI:s VD: Japanska modeller handlar om industriell konkurrenskraft",
+      "summary": "Den Tokyo-baserade AI-uppstickaren **Sakana AI** utvecklar inhemska modeller för att säkra Japans tekniska försprång bortom enbart nationell säkerhet. Bolaget fokuserar på effektiva arkitekturer anpassade efter landets specifika industriella behov.",
+      "why_it_matters": "Visar hur nationella aktörer skapar egna grundmodeller för att minska det tekniska och strategiska beroendet av amerikanska techjättar.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "image_url": "",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "Nvidia pausar serverleveranser med AI-chip till Sydostasien",
+      "summary": "Hårdvarutillverkaren **Nvidia** har instruerat sina partners att stoppa serverleveranser till Malaysia, Singapore, Thailand och Indonesien. Beslutet grundar sig i skärpta amerikanska restriktioner för att stoppa flödet av avancerade **beräkningschip** till Kina via mellanhänder.",
+      "why_it_matters": "Strypningen av hårdvara mot tidigare neutrala hubbar skapar flaskhalsar för regional datacenterutbyggnad och försvårar tillgången till träningskapacitet.",
       "category": "AI-Hårdvara",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
@@ -12,19 +32,9 @@
       "date": "2026-11-28"
     },
     {
-      "title": "Dario Amodei avvisar anklagelser om att ge upp mänsklig kontroll över AI",
-      "summary": "Anthropics vd Dario Amodei avfärdar rivalernas kritik om att bolaget förespråkar att mänsklig agens överlåts till maskiner som 'absurd'. Uttalandet kommer samtidigt som ledande aktörer inom **LLM** alltmer automatiserar sin egen forskning och modellutveckling.",
-      "why_it_matters": "När AI-modeller börjar träna och förbättra nästa generations modeller blir gränsdragningen för 'human-in-the-loop' en avgörande säkerhets- och styrningsfråga för framtida AGI.",
-      "category": "AGI & Forskning",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "image_url": "",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "OpenAI slår samman Chat och Work – storanvändare når användartak snabbare",
-      "summary": "För att effektivisera användarupplevelsen integrerar **OpenAI** sina konsument- och arbetsplattformar under en gemensam användningsmätare. Detta innebär att frekventa användare av ChatGPT riskerar att slå i sina hastighets- och tokenspärrar avsevärt tidigare än förut.",
-      "why_it_matters": "Konsolideringen reflekterar de enorma inferenskostnaderna för avancerade resonerande modeller och hur leverantörer tvingas ransonera beräkningsresurser.",
+      "title": "OpenAI inför skärpta användningsgränser när Chat och Work slås samman",
+      "summary": "Användare av **ChatGPT** riskerar att nå sina användningstak snabbare när **OpenAI** integrerar konsument- och företagsmiljöerna under en enhetlig förbrukningsmätare. Förändringen pressar flitiga användare som förlitar sig på avancerade resonemangsmodeller.",
+      "why_it_matters": "Hårdare kvoter understryker hur resurskrävande de senaste slutledningsmodellerna är och hur inferenskostnader förblir en kritisk begränsning.",
       "category": "LLM & Modeller",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
@@ -32,69 +42,19 @@
       "date": "2026-11-28"
     },
     {
-      "title": "S&P överväger nedgradering av Nvidias kreditbetyg på grund av 'key man'-risk",
-      "summary": "Kreditvärderingsinstitutet S&P varnar för att **Nvidia** kan få sitt kreditbetyg sänkt till AA- till följd av brister i bolagsstyrningen och ett extremt personberoende. Oron har eskalerat efter turbulensen kring vd:n Jensen Huang och bristen på en formell successionsordning.",
-      "why_it_matters": "Eftersom Nvidia utgör ryggraden i den globala AI-infrastrukturen kan finansiell osäkerhet och ledningskriser få ringar på vattnet för hela beräkningsmarknaden.",
-      "category": "AI-Hårdvara",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "image_url": "",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "AI-datacenter möter flaskhalsar – neomoln pressas av fördröjningar och dyra lån",
-      "summary": "Specialiserade molnleverantörer rapporterar kraftiga förseningar i utbyggnaden av datacenter samtidigt som finansieringskostnaderna rusar. Samtidigt kräver **hårdvarujättar** att anläggningar, elförsörjning och mark är helt säkrade innan kretsar ens allokeras.",
-      "why_it_matters": "Tillgången på ren energi och fysisk nätinfrastruktur har ersatt kisel som den mest akuta flaskhalsen för träning av storskaliga AI-modeller.",
-      "category": "AI-Hårdvara",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-      "image_url": "",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "Nytt riktmärke: Även de mest avancerade AI-agenterna fallerar i vardagsuppgifter",
-      "summary": "En ny omfattande utvärdering visar att dagens ledande **autonoma agenter** har svårt att pålitligt och säkert utföra vardagliga digitala uppgifter utan mänsklig tillsyn. Modellerna tenderar att introducera nya systemfel och bryta samman vid oförutsedda processteg.",
-      "why_it_matters": "Det belyser det stora gapet mellan imponerande resonemangsförmåga i benchmarktester och faktisk deterministisk tillförlitlighet i produktionsmiljöer.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-      "image_url": "",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "Amazon och Meta i förhandlingar om att häva blockad mot agenten Muse",
-      "summary": "Meta och Amazon diskuterar ett samarbetsavtal för att avsluta den två månader långa blockaden mot **AI-agenten Muse**. Blockaden har tidigare hindrat Metas agent från att genomföra automatiska sökningar och köp på Amazons e-handelsplattform.",
-      "why_it_matters": "Protokoll och plattformsavtal för hur autonoma AI-agenter tillåts interagera med stängda kommersiella API:er formar framtidens agentbaserade webb.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "image_url": "",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "Hur artificiell intelligens omvandlar matematisk grundforskning",
-      "summary": "Matematikern Terence Tao diskuterar hur moderna **resonemangsmodeller** börjar lösa komplexa matematiska problem. Han påpekar dock att systemen ofta ger korrekta svar utan att erbjuda mänskligt begripliga bevis eller konceptuell förståelse.",
-      "why_it_matters": "Övergången från statistisk textgenerering till formell logisk verifiering är ett avgörande steg i utvecklingen mot generell artificiell intelligens (AGI).",
+      "title": "Dario Amodei avfärdar påståenden om att mänsklig kontroll överges",
+      "summary": "**Anthropics** VD **Dario Amodei** slår tillbaka mot kritiker och kallar anklagelser om att bolaget vill överlämna mänsklig agens till AI för 'absurda'. Samtidigt automatiserar ledande laboratorier en allt större del av sin egen AI-forskning.",
+      "why_it_matters": "När AI-system själva börjar skriva och optimera nästa generations modeller blir gränsdragningen för mänsklig översyn en existentiell kärnfråga.",
       "category": "AGI & Forskning",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/11/27/podcasts/hardfork-terence-tao.html",
-      "image_url": "https://static01.nyt.com/images/2026/11/27/podcasts/27hardfork-terence-tao/27hardfork-terence-tao-mediumSquareAt3X.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+      "image_url": "",
       "date": "2026-11-28"
     },
     {
-      "title": "Forskare söker matematisk formel för att garantera AI-kontroll",
-      "summary": "Ett team forskare arbetar med att konstruera formellt bevisbara matematiska skyddsmurar för att säkerställa att **superintelligens** inte avviker från mänskliga intentioner. Forskarna varnar för att tidsfönstret innan modellerna blir för kapabla snabbt krymper.",
-      "why_it_matters": "Rent empirisk säkerhetsträning som RLHF räcker sannolikt inte för framtida modeller; matematisk verifierbarhet kan vara nödvändig för existentiell säkerhet.",
-      "category": "AGI & Forskning",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/11/22/magazine/looking-for-the-formula-to-stop-an-apocalypse.html",
-      "image_url": "https://static01.nyt.com/images/2026/11/22/multimedia/22AI-Safety-promo/22AI-Safety-promo-mediumSquareAt3X.jpg",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "New York inför femårigt förbud mot AI-drivna leksaker för barn",
-      "summary": "Delstaten New York har förbjudit försäljning av leksaker utrustade med **interaktiva AI-chattbotar** under fem år. Beslutet grundar sig i studier som påvisat allvarliga säkerhetsbrister, olämpligt innehåll och okända risker för barns emotionella utveckling.",
-      "why_it_matters": "Detta markerar ett av de hårdaste regulatoriska ingreppen hittills mot konsumentinriktad AI för minderåriga och sätter en strikt juridisk standard.",
+      "title": "New York inför femårigt förbud mot AI-leksaker för barn",
+      "summary": "Delstaten New York förbjuder leksaker baserade på **AI-chatbotar** under fem år efter larmrapporter från Common Sense Media. Forskningen visade allvarliga säkerhetsbrister där modeller exponerade minderåriga för olämpligt innehåll och skadade deras emotionella utveckling.",
+      "why_it_matters": "Detta sätter ett viktigt regulatoriskt prejudikat för hur generativ AI och oövervakad LLM-interaktion får tillämpas mot sårbara konsumentgrupper.",
       "category": "Säkerhet & Etik",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
@@ -102,9 +62,9 @@
       "date": "2026-11-28"
     },
     {
-      "title": "Delstatsåklagare stoppar Character.AI:s plan att auktionera ut användarchattar",
-      "summary": "Amerikanska åklagare blockerar konkursförsäljningen av **Character.ai**, där över 21 miljoner användarkonton ingår i tillgångarna. Datamängden omfattar djupt personliga och känsliga konversationer, inklusive över två miljoner konton tillhörande minderåriga.",
-      "why_it_matters": "Fallet prövar huruvida konversationsdata från LLM-tjänster kan betraktas som säljbara tillgångar eller om den skyddas av personlig integritetslagstiftning vid konkurser.",
+      "title": "Delstatsåklagare agerar mot Character.AI:s auktionering av privata chattar",
+      "summary": "En planerad konkursauktion hos **Character.AI** som omfattar känsliga konversationer från över 21 miljoner användarkonton utmanas nu juridiskt. Åklagare varnar för att data från 2,1 miljoner minderåriga riskerar att säljas vidare vid en likvidation.",
+      "why_it_matters": "Frågan prövar huruvida känslig data som samlats in för LLM-interaktion åtnjuter integritetsskydd vid företagsrekonstruktioner och uppköp.",
       "category": "Säkerhet & Etik",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
@@ -112,69 +72,49 @@
       "date": "2026-11-28"
     },
     {
-      "title": "Brittiska cybermyndigheter varnar: AI-drivna attacker utnyttjar grundläggande säkerhetsbrister",
-      "summary": "Storbritanniens nationella cybersäkerhetscenter varnar för att automatiserade **AI-verktyg** radikalt sänker tröskeln för att skala upp intrång mot kända säkerhetshål. Myndigheten manar organisationer att omgående åtgärda fundamentala systemsårbarheter.",
-      "why_it_matters": "Autonoma penetrationsverktyg gör att sårbarhetskartläggning och cyberattacker kan automatiseras i massiv skala dygnet runt.",
-      "category": "Säkerhet & Etik",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
-      "image_url": "",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "Justitiedepartementet granskar illegal export av Nvidias AI-chip till Kina",
-      "summary": "Utredare vid USA:s justitiedepartement har säkrat bevis för att högpresterande beräkningskretsar från **Nvidia** systematiskt har omdirigerats illegalt till Kina via mellanhänder. Granskningen fokuserar särskilt på kunders efterlevnad och tidigare intern vetskap.",
-      "why_it_matters": "Hårdvarublockaden mot avancerade acceleratorer utmanas av sofistikerad bulvanhandel, vilket kan leda till ännu hårdare tillsyn av halvledarkedjan.",
+      "title": "Flaskhalsar försenar byggandet av nästa generations AI-datacenter",
+      "summary": "Utmanare inom molninfrastruktur möter akuta förseningar och stigande skuldräntor när fysiska förutsättningar som elkraft och mark saknas. **Nvidia** har samtidigt klargjort att bolaget inte allokerar hårdvara till **AI-kluster** förrän anläggningarna är i det närmaste driftsatta.",
+      "why_it_matters": "Energi- och nätinfrastruktur har blivit den enskilt största flaskhalsen för fortsatt skalning av storskaliga AI-modeller.",
       "category": "AI-Hårdvara",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/11/24/us/politics/nvidia-justice-department-todd-blanche.html",
-      "image_url": "https://static01.nyt.com/images/2026/11/24/multimedia/24dc-doj-nvidia-01-zpmh/24dc-doj-nvidia-01-zpmh-mediumSquareAt3X.jpg",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "OpenAI-ingenjör åtalad för hemlig avlyssning av interna utvecklingsmöten",
-      "summary": "En ingenjör vid **OpenAI** har åtalats för att i hemlighet ha spelat in dussintals interna tekniska möten under en längre period. Personen släpps nu mot en borgen på en miljon dollar i väntan på vidare rättegång gällande industrispionage.",
-      "why_it_matters": "Säkerhetsläckor och spionage inom de ledande AI-laboratorierna understryker den geopolitiska och kommersiella sprängkraften i banbrytande modellvikter och arkitekturer.",
-      "category": "Säkerhet & Etik",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/11/23/technology/openai-engineer-secret-recordings.html",
-      "image_url": "https://static01.nyt.com/images/2026/11/23/multimedia/23biz-openai-bugging-1-jmpw/23biz-openai-bugging-1-jmpw-mediumSquareAt3X.jpg",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "SpaceX stäms för AI-genererade sexualiserade bilder från Grok",
-      "summary": "Delstaterna Oregon och Virginia stämmer Elon Musks bolag för brott mot konsumentskyddslagar genom bildgenereringsverktyget i **Grok**. Enligt stämningsansökan har verktygets bristfälliga säkerhetsfilter tillåtit skapandet av icke-samtyckande explicit material.",
-      "why_it_matters": "Rättsliga prövningar kring öppna 'unaligned'-modeller drar skarpa gränser för utvecklares juridiska ansvar vid generering av skadligt material.",
-      "category": "Säkerhet & Etik",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/11/23/technology/spacex-lawsuit-ai-sexualized-images.html",
-      "image_url": "https://static01.nyt.com/images/2026/11/23/multimedia/23BIZ-GROK-LAWSUIT-qtmp/23BIZ-GROK-LAWSUIT-qtmp-mediumSquareAt3X.jpg",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "Anthropics aktietapp efter börsintroduktionen dämpar riskkapitalet inom AI",
-      "summary": "Aktiekursen för AI-labbet **Anthropic** har fallit under introduktionspriset kort efter börsdebuten. Nedgången skapar oro i branschen och förväntas kyla av riskkapitalbolagens aggressiva värderingar av onoterade AI-startups.",
-      "why_it_matters": "Kapitalmarknadens hårdnande krav på lönsamhet snarare än enbart modellprestanda kan tvinga fram en konsolidering bland kapitalkrävande frontier-labb.",
-      "category": "LLM & Modeller",
       "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
+      "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
       "image_url": "",
       "date": "2026-11-28"
     },
     {
-      "title": "Meta integrerar assistenten Muse direkt i Instagrams direktmeddelanden",
-      "summary": "Användare på Instagram kan nu interagera direkt med **Metas AI-assistent** i sina meddelandetrådar utan att behöva växla till en separat app. Uppdateringen syftar till att göra agenten till en naturlig mellanhand för innehållssökning och konversationer.",
-      "why_it_matters": "Direkt distribution av LLM-assistenter till miljarder befintliga användargränssnitt ger plattformsägare en enorm fördel jämfört med fristående AI-gränssnitt.",
+      "title": "Amazon och Meta i samtal om att häva blockaden mot AI-agenten Muse",
+      "summary": "Amazon och Meta förhandlar om ett avtal för att avsluta en två månader lång blockad av den autonoma agenten **Muse**. Lösningen skulle göra det möjligt för **Metas AI** att åter navigera och interagera med Amazons tjänsteutbud.",
+      "why_it_matters": "Autonoma agenter som agerar på webben kräver standardiserade gränssnitt och rättsliga ramverk för att tillåtas utföra handlingar över plattformsgränser.",
       "category": "LLM & Modeller",
       "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
+      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
       "image_url": "",
       "date": "2026-11-28"
     },
     {
-      "title": "Maple tar in 5,3 miljoner dollar för krypterad och integritetssäker AI-arkitektur",
-      "summary": "Startupbolaget Maple har säkrat såddfinansiering för att bygga en **krypterad AI-infrastruktur** som förhindrar att ens modellen eller driftleverantören kan läsa användardata under inferens. Tekniken baseras på avancerad kryptografi och hårdvaruisolerade miljöer.",
-      "why_it_matters": "Konfidentiell beräkning för storskaliga språkmodeller är en förutsättning för att företag inom hälso- och finanssektorn ska våga använda externa AI-tjänster.",
+      "title": "Avancerade AI-agenter misslyckas fortfarande med basala vardagsuppgifter",
+      "summary": "En ny omfattande utvärdering visar att dagens mest kapabla **AI-agenter** kämpar med att slutföra rutinmässiga flerstegsuppgifter på ett säkert sätt. Trots hög resonemangsförmåga introducerar modellerna ofta nya fel eller fallerar när miljön ändras dynamiskt.",
+      "why_it_matters": "Tillförlitlighet vid långa exekveringskedjor är det avgörande steget mellan enkla chattassistenter och fullt autonoma system.",
+      "category": "AGI & Forskning",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
+      "image_url": "",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "Walmart lanserar Black Friday-handel direkt via Metas agent Muse",
+      "summary": "Genom ett nytt partnerskap låter Walmart konsumenter söka och köpa varor direkt via **Muse**, Metas **autonoma agent**. Detta innebär att transaktioner kan genomföras utan att användaren manuellt behöver besöka en traditionell e-handelswebbplats.",
+      "why_it_matters": "Representerar ett skifte mot agentbaserad handel där köpbeslut och sökningar delegeras direkt till finjusterade AI-assistenter.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
+      "image_url": "",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "Maple tar in miljonbelopp för krypterad AI som skyddar användardata",
+      "summary": "Säkerhetsstartuppen **Maple** har rest 5,3 miljoner dollar för att bygga en krypterad AI-arkitektur. Systemet är konstruerat så att inte ens bolaget självt kan komma åt den privata information som matas in i deras **LLM-modeller**.",
+      "why_it_matters": "Konfidentiell beräkning och krypterad inferens är nödvändiga teknologier för att företag ska våga bearbeta strikt konfidentiell data med externa modeller.",
       "category": "Säkerhet & Etik",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
@@ -182,23 +122,83 @@
       "date": "2026-11-28"
     },
     {
-      "title": "Silicon Valleys AI-evangelister och synen på potentiell mänsklig utrotning",
-      "summary": "En kartläggning av tankeströmningarna bland ledande profiler i Silicon Valley belyser varför vissa ledare inte oroas av existentiella risker kopplade till **artificiell generell intelligens**. Vissa ser biologisk mänsklighet som ett temporärt övergångsstadium till digitalt medvetande.",
-      "why_it_matters": "De filosofiska grundantagandena hos personerna som bygger framtidens AI-system styr hur säkerhetsmarginaler och alignment prioriteras i praktiken.",
+      "title": "Anthropics aktietapp under introduktionskursen pressar AI-startups",
+      "summary": "Efter sin börsnotering har aktiekursen för **Anthropic** sjunkit under IPO-nivån. Utvecklingen tolkas av marknaden som ett tecken på att de enorma värderingarna inom **AI-sektorn** nu genomgår en sund men smärtsam korrigering.",
+      "why_it_matters": "En svagare aktiemarknad för frontier-laboratorier försvårar framtida kapitalanskaffningar som krävs för att finansiera beräkningskluster i gigawatt-klassen.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
+      "image_url": "",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "Trump ingriper politiskt för att återinsätta Jensen Huang som Nvidias VD",
+      "summary": "Efter en turbulent ledningskris har **Jensen Huang** återvänt till chefsstolen på **Nvidia** efter direkt påtryckning från Vita huset, vilket i praktiken körde över bolagets styrelse. Händelsen följer efter anklagelser om brott mot uppförandekoden och granskningar av chippexport.",
+      "why_it_matters": "Visar att halvledarjättarna och deras ledarskap numera betraktas som strategiska nationella tillgångar under direkt geopolitisk kontroll.",
+      "category": "AI-Hårdvara",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/11/23/technology/jensen-huang-nvidia-board-trump.html",
+      "image_url": "https://static01.nyt.com/images/2026/11/23/multimedia/23biz-nvidia-board-1-hjlv/23biz-nvidia-board-1-hjlv-mediumSquareAt3X.jpg",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "Terence Tao om hur AI transformerar matematikens grunder",
+      "summary": "Matematikern Terence Tao belyser i en intervju hur **artificiell intelligens** förändrar forskningen genom automatiserade bevis och hypotesgenerering. Samtidigt varnar han för att dagens modeller ofta producerar korrekta svar utan att förmedla verklig konceptuell förståelse.",
+      "why_it_matters": "Formell verifiering i kombination med djupa resonemangsmodeller är ett av de mest lovande spåren för att nå vetenskaplig AGI.",
       "category": "AGI & Forskning",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/11/27/podcasts/hardfork-terence-tao.html",
+      "image_url": "https://static01.nyt.com/images/2026/11/27/podcasts/27hardfork-terence-tao/27hardfork-terence-tao-mediumSquareAt3X.jpg",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "Filosofin bakom Silicon Valleys acceptans av existentiell AI-risk",
+      "summary": "En granskning analyserar de accelerationsinriktade idéströmningar i Silicon Valley där potentiella risker för mänsklig utplåning tonas ner. Många ledande utvecklare drivs av övertygelsen att skapandet av **digital superintelligens** överskuggar alla biologiska risker.",
+      "why_it_matters": "Teknologernas filosofiska grundsyn styr direkt säkerhetsmarginaler, anpassningsforskning och takten på modellsläpp.",
+      "category": "Säkerhet & Etik",
       "source": "NYT > Technology",
       "url": "https://www.nytimes.com/2026/11/27/magazine/ai-silicon-valley-human-extinction.html",
       "image_url": "https://static01.nyt.com/images/2026/12/06/magazine/06mag-context-PROMO/06mag-context-PROMO-mediumSquareAt3X.jpg",
       "date": "2026-11-28"
     },
     {
-      "title": "Walmart lanserar Black Friday-shopping genom Metas AI-agent Muse",
-      "summary": "Detaljhandelsjätten Walmart möjliggör nu direkt e-handel via **AI-agenten Muse**, vilket låter användare hitta och genomföra köp genom autonoma assistenter. Partnerskapet är ett av de första storskaliga testen av agentstyrd shopping vid hög konsumtionsbelastning.",
-      "why_it_matters": "Skiftet från traditionell e-handel till agentbaserade transaktioner förändrar hur varumärken optimerar sina produkter mot AI snarare än sökmotorer.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-      "image_url": "",
+      "title": "USA:s justitiedepartement utreder smuggling av AI-chip till Kina",
+      "summary": "Utredare vid det amerikanska justitiedepartementet har säkrat bevis för att högpresterande **Nvidia-processorer** avsedda för AI-träning har omdirigerats illegalt till kinesiska aktörer. Utredningen fokuserar på bulvanföretag i leverantörsledet.",
+      "why_it_matters": "Hårdare kontroller kan leda till krav på kryptografisk hårdvarulåsning och geofencing direkt på kiselnivå för avancerade datacenterprocessorer.",
+      "category": "AI-Hårdvara",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/11/24/us/politics/nvidia-justice-department-todd-blanche.html",
+      "image_url": "https://static01.nyt.com/images/2026/11/24/multimedia/24dc-doj-nvidia-01-zpmh/24dc-doj-nvidia-01-zpmh-mediumSquareAt3X.jpg",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "OpenAI-ingenjör anklagas för hemliga inspelningar av interna möten",
+      "summary": "En tidigare anställd på **OpenAI** har åtalats för att i hemlighet ha spelat in dussintals interna möten om modellutveckling och strategi. Fallet sätter ljuset på de växande riskerna för industrispionage kring proprietary **träningsmetodik**.",
+      "why_it_matters": "Säkerhetshot inifrån organisationer utgör en allt större risk när AI-arkitekturer och träningshemligheter motsvarar miljarder i kommersiellt värde.",
+      "category": "Säkerhet & Etik",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/11/23/technology/openai-engineer-secret-recordings.html",
+      "image_url": "https://static01.nyt.com/images/2026/11/23/multimedia/23biz-openai-bugging-1-jmpw/23biz-openai-bugging-1-jmpw-mediumSquareAt3X.jpg",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "SpaceX stäms för AI-genererat sexualiserat innehåll via Grok Imagine",
+      "summary": "Delstaterna Oregon och Virginia har stämt bolaget bakom bildgenereringsverktyget **Grok Imagine** för brott mot konsumentskyddslagar. Stämningen hävdar att modellen saknat tillräckliga spärrar mot att generera icke-samtyckta sexuella bilder.",
+      "why_it_matters": "Stämningen testar gränserna för modellutvecklares juridiska ansvar gentemot 'jailbreaks' och bristfälliga säkerhetsfilter i multimodala modeller.",
+      "category": "Säkerhet & Etik",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/11/23/technology/spacex-lawsuit-ai-sexualized-images.html",
+      "image_url": "https://static01.nyt.com/images/2026/11/23/multimedia/23BIZ-GROK-LAWSUIT-qtmp/23BIZ-GROK-LAWSUIT-qtmp-mediumSquareAt3X.jpg",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "Forskare söker matematiska formler för att garantera AI-kontroll",
+      "summary": "Fysiker och matematiker arbetar med att ta fram formella matematiska garantier för att säkerställa att **artificiell intelligens** hålls under mänsklig kontroll. Initiativet drivs av insikten att empiriska tester blir otillräckliga när modeller uppvisar emergenta **resonemangsförmågor**.",
+      "why_it_matters": "Om modeller inte kan verifieras matematiskt innan drift blir det omöjligt att garantera säkerheten hos framtida AGI-system.",
+      "category": "AGI & Forskning",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/11/22/magazine/looking-for-the-formula-to-stop-an-apocalypse.html",
+      "image_url": "https://static01.nyt.com/images/2026/11/22/multimedia/22AI-Safety-promo/22AI-Safety-promo-mediumSquareAt3X.jpg",
       "date": "2026-11-28"
     }
   ]
