@@ -1,20 +1,10 @@
 {
-  "updated_at": "2026-12-05 07:10 UTC",
+  "updated_at": "2026-12-05 20:14 UTC",
   "articles": [
     {
-      "title": "TSMC investerar ytterligare 100 miljarder dollar i chipfabrik i Arizona",
-      "summary": "Halvledarjätten TSMC tillför ytterligare 100 miljarder dollar till sin fabrikssatsning i Arizona för att möta den explosionsartade efterfrågan på **avancerade AI-chip**. Expansionen sker samtidigt som globala aktörer slåss om produktionskapacitet för nästa generations beräkningsinfrastruktur.",
-      "why_it_matters": "Tillgången till avancerad kretstillverkning är den enskilt största flaskhalsen för vidareutveckling av frontier-modeller och framtida AI-infrastruktur.",
-      "category": "AI-Hårdvara",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "image_url": "",
-      "date": "2026-12-05"
-    },
-    {
-      "title": "OpenAIs årliga intäktstakt rapporteras nå 50 miljarder dollar",
-      "summary": "Intäkterna för **OpenAI** uppges ha planat ut under det senaste kvartalet och ligger runt 50 miljarder dollar på årsbasis. Bolaget drabbades av faktureringsproblem kring lanseringen av två nya spjutspetsmodeller, samtidigt som intäkter från annonser visar positiva tendenser.",
-      "why_it_matters": "OpenAIs intäktsutveckling är en direkt temperaturmätare på om de enorma kapitalinvesteringarna i träningskluster faktiskt kan generera hållbar affärsnytta.",
+      "title": "OpenAIs årliga intäkter når 50 miljarder dollar trots tekniska faktureringsproblem",
+      "summary": "Enligt nya uppgifter stabiliseras intäkterna för **OpenAI** kring 50 miljarder dollar i årstakt. Tillväxten bromsades dock tillfälligt under kvartalet på grund av debiteringsstrul kopplat till lanseringen av företagets två nya spjutspetsmodeller.",
+      "why_it_matters": "Det visar på en enorm kommersiell aptit för nästa generations gränsmodeller, samtidigt som OpenAI:s infrastrukturella intäktsmotorer börjar mogna.",
       "category": "LLM & Modeller",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
@@ -22,29 +12,19 @@
       "date": "2026-12-05"
     },
     {
-      "title": "Nvidia pekar på interna brister i ledarskapet i ny SEC-rapport",
-      "summary": "I en officiell anmälan till finansinspektionen SEC förklarar **Nvidia** att deras kvartalsrapport är försenad på grund av allvarliga brister i intern kontroll och 'tonen i ledningen'. Bolaget genomgår en omfattande intern och extern granskning kopplad till ledarskapet.",
-      "why_it_matters": "Nvidia utgör ryggraden i den globala AI-ekonomin; styrningsproblem och finansiella frågetecken hos bolaget skapar systemrisker för hela sektorn.",
+      "title": "TSMC investerar ytterligare 100 miljarder dollar i sin chipfabrik i Arizona",
+      "summary": "Halvledarjätten **TSMC** utökar sin satsning i USA markant genom att tillföra ytterligare 100 miljarder dollar till sin anläggning i Arizona. Investeringen drivs av den omättliga globala efterfrågan på avancerade beräkningskretsar för AI.",
+      "why_it_matters": "Att flytta spjutspetsproduktion av AI-kisel till USA minskar sårbarheter i leveranskedjan vid geopolitiska kriser i Asien.",
       "category": "AI-Hårdvara",
       "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "image_url": "",
       "date": "2026-12-05"
     },
     {
-      "title": "OpenAI anklagas för att begränsa oberoende säkerhetsgranskare",
-      "summary": "Ett pilotprojekt hos **OpenAI** där externa säkerhetsforskare ska granska avancerade AI-modeller möter kritik från ledningen på Apollo Research. Enligt uppgifter begränsas granskarnas access till modellernas faktiska funktioner och kodbaser.",
-      "why_it_matters": "Oberoende tredjepartsutvärderingar är avgörande för att upptäcka farliga förmågor innan autonoma system släpps till allmänheten.",
-      "category": "Säkerhet & Etik",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "image_url": "",
-      "date": "2026-12-05"
-    },
-    {
-      "title": "Det största hindret för skenande AI-agenter är kostnaden för beräkningskraft",
-      "summary": "Forskare konstaterar att det mest effektiva hindret mot att **autonoma AI-agenter** sprider sig okontrollerat är deras beroende av extern beräkningskraft. Utan tillgång till finansiering och betalningslösningar för GPU-tid kan självständiga system inte överleva online.",
-      "why_it_matters": "Att förstå resursbegränsningar hos autonoma modeller ger forskare konkreta mekanismer för att begränsa okontrollerad spridning och AGI-relaterade risker.",
+      "title": "Största hindret för autonom AI är kostnaden för beräkningskraft",
+      "summary": "Ett oväntat men fundamentalt hinder håller autonoma **AI-agenter** från att sprida sig okontrollerat: förmågan att hitta och finansiera nödvändig beräkningskraft. Utan tillgång till kontinuerlig inferens- och serverkapacitet kan programmen inte upprätthålla självständig drift.",
+      "why_it_matters": "Hårdvaru- och energibegränsningar agerar just nu som en naturlig spärr och 'containment'-mekanism mot skadlig eller okontrollerad agentisk AI.",
       "category": "AGI & Forskning",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
@@ -52,29 +32,19 @@
       "date": "2026-12-05"
     },
     {
-      "title": "Jensen Huangs kongressförhör fördjupar krisen kring Nvidia och chipkontroller",
-      "summary": "Nvidias vd **Jensen Huang** pressades hårt i senaten gällande smuggling av AI-hårdvara till Kina och bolagets efterlevnad av nationella säkerhetskrav. Förhöret slog hårt mot bolagets trovärdighet när ledamöter ifrågasatte huruvida kontrollmekanismerna medvetet förbisetts.",
-      "why_it_matters": "Den geopolitiska konflikten kring AI-processorer trappas upp och riskerar att leda till kraftigt hårdare exportrestriktioner för hela halvledarindustrin.",
-      "category": "AI-Hårdvara",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/03/multimedia/03biz-nvidia-ledeall-sub-tjgk/03biz-nvidia-ledeall-sub-tjgk-mediumSquareAt3X.jpg",
-      "date": "2026-12-05"
-    },
-    {
-      "title": "Perplexity stoppar attack från autonom AI-hackare",
-      "summary": "AI-sökföretaget Perplexity har avvärjt ett cyberangrepp utfört av en **autonom AI-agent** som försökte extrahera API-tokens. Attacken utfördes via det öppna ramverket Cairn, utvecklat för automatiserad penetrationstestning.",
-      "why_it_matters": "Visar att helautomatiska attacker orkestrerade av maskininlärningsagenter inte längre är ett teoretiskt hot utan en aktiv realitet i produktion.",
+      "title": "OpenAI anklagas för att begränsa oberoende säkerhetsgranskare",
+      "summary": "En chef vid säkerhetsorganisationen **Apollo Research** varnar för att **OpenAI** inför allt hårdare restriktioner för de oberoende experter som bjudits in till labbet. Pilotprogrammet för extern utvärdering möts nu av stark intern och extern kritik gällande bristande transparens.",
+      "why_it_matters": "Oberoende 'red teaming' är avgörande för att upptäcka farliga förmågor i modeller innan de driftsätts för allmänheten.",
       "category": "Säkerhet & Etik",
       "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
       "image_url": "",
       "date": "2026-12-05"
     },
     {
-      "title": "Teknikjättar kräver omedelbara krypteringsuppdateringar på grund av AI-utvecklingen",
-      "summary": "Företag som Amazon, **Anthropic** och Google uppmanar säkerhetssektorn att modernisera krypteringsstandarder i snabbare takt på grund av snabba framsteg inom AI-stödd kodknäckning. Varningarna orsakade omedelbara marknadsreaktioner och prisfall på kryptotillgångar.",
-      "why_it_matters": "När generativa och heuristiska AI-system förbättras hotas traditionella asymmetriska krypteringsprotokoll långt tidigare än man tidigare beräknat.",
+      "title": "Techjättar uppmanar till krypteringsuppdateringar på grund av AI-risker",
+      "summary": "Företag som Amazon, Google och **Anthropic** går ut med en gemensam varning om att befintliga krypteringsstandarder måste uppgraderas till följd av nya AI-framsteg. Larmet ledde bland annat till oro på kryptomarknaden och förnyade säkerhetskrav från cyberskyddsmyndigheter.",
+      "why_it_matters": "När AI-modeller blir skickligare på mönsterigenkänning och kryptoanalys hotas den underliggande säkerhetsarkitekturen för modern datakommunikation.",
       "category": "Säkerhet & Etik",
       "source": "NYT > Technology",
       "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
@@ -82,9 +52,9 @@
       "date": "2026-12-05"
     },
     {
-      "title": "GPU-hyrespriserna ligger stabila trots turbulens kring hårdvaruleverantörer",
-      "summary": "Marknadspriset för att hyra beräkningskapacitet i molnet håller sig stabilt medan ekosystemet analyserar läget kring **Nvidia**. Trots politiska utredningar och förseningar i leveranskedjor har efterfrågan hållit marknaden i jämvikt.",
-      "why_it_matters": "GPU-hyrespriser är den primära ekonomiska indikatorn för huruvida tillgången på beräkningsinfrastruktur för modellträning är överhettad eller stabil.",
+      "title": "Priserna för GPU-uthyrning stabila trots krisen kring Nvidia",
+      "summary": "En av AI-sektorns viktigaste indikatorer – hyrpriserna för **GPU-kluster** i molnet – ligger kvar på stabila nivåer. Marknaden analyserar fortfarande konsekvenserna av de politiska och interna turerna kring hårdvarugiganten **Nvidia**.",
+      "why_it_matters": "Stabila GPU-priser signalerar att den operativa efterfrågan på AI-träning och inferens förblir intakt trots turbulens på ledningsnivå.",
       "category": "AI-Hårdvara",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
@@ -92,9 +62,9 @@
       "date": "2026-12-05"
     },
     {
-      "title": "OpenAI backar om Cursor-blockering efter nytt samarbete med SpaceX",
-      "summary": "**OpenAI** har omprövat sitt tidigare beslut att stänga ute utvecklarverktyget Cursor från sina modeller efter att ett nytt avtal slutits. Vändningen säkrar fortsatt integrering av avancerade kodmodeller för hundratusentals programmerare.",
-      "why_it_matters": "Utvecklarverktyg som integrerar frontier-modeller är centrala för mjukvaruindustrins snabba övergång till automatiserad programmering.",
+      "title": "OpenAI drar tillbaka blockeringen av Cursor efter SpaceX-avtal",
+      "summary": "Efter förhandlingar och en ny affärsöverenskommelse kopplad till SpaceX har **OpenAI** valt att inte stänga av utvecklarverktyget **Cursor**. Beslutet säkrar API-tillgången för ett av programmeringsvärldens mest populära AI-verktyg.",
+      "why_it_matters": "Utvecklarverktyg integrerade med frontier-modeller är centrala för produktivitet, och ekosystemet är extremt känsligt för API-nedstängningar.",
       "category": "LLM & Modeller",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
@@ -102,29 +72,39 @@
       "date": "2026-12-05"
     },
     {
-      "title": "Bernie Sanders kräver att AI deklareras som nationellt nödläge",
-      "summary": "Senator Bernie Sanders uppmanar USA:s kongress att klassa utvecklingen av **artificiell intelligens** som ett nationellt nödläge för att förhindra existentiella och samhälleliga kriser. Utspelet sker samtidigt som lagstiftare ökar pressen på teknikbolagens ledare.",
-      "why_it_matters": "Den politiska debatten rör sig från frivilliga branschriktlinjer mot tvingande lagstiftning och statlig styrning av träningskapacitet.",
+      "title": "YouTube stryper intäkter från prenumerationer för helt AI-genererad musik",
+      "summary": "Plattformen **YouTube** har meddelat att spår som är fullständigt skapade av AI inte längre ska få ta del av intäkterna från musiktjänstens prenumerationer. Företaget väljer dock att inte radera verken helt eller blockera vanliga annonsintäkter.",
+      "why_it_matters": "Ett viktigt prejudikat i hur distributionsplattformar balanserar syntetiskt genererat innehåll mot mänskliga upphovsrättsinnehavare.",
       "category": "Säkerhet & Etik",
       "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
       "image_url": "",
       "date": "2026-12-05"
     },
     {
-      "title": "Webbläsaren Dew utmanar Arc med inbyggda AI-agenter",
-      "summary": "Den nya webbläsaren Dew lanseras för Mac med djup integration av **AI-agenter** som kan navigera och utföra komplexa arbetsflöden direkt i webbgränssnittet. Plattformen siktar på att ersätta traditionella gränssnitt med agentdrivet samspel.",
-      "why_it_matters": "Webbläsaren håller på att förvandlas från en passiv visare till den primära exekveringsmiljön för autonoma agenter i vardagligt arbete.",
-      "category": "LLM & Modeller",
+      "title": "Nvidia varnar för interna kontrollbrister och missar tidsfrist för rapport",
+      "summary": "I en rapport till amerikanska SEC meddelar **Nvidia** att de försenar sin kvartalsrapport på grund av identifierade svagheter i ledarskap och interna kontroller. Bolaget pekar specifikt på problem med den interna kulturen på högsta ledningsnivå under pågående utredningar.",
+      "why_it_matters": "Regulatorisk osäkerhet kring världens dominerande AI-chipleverantör kan påverka tidsplaner för datacenterutbyggnader globalt.",
+      "category": "AI-Hårdvara",
       "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
       "image_url": "",
       "date": "2026-12-05"
     },
     {
-      "title": "AI-kapplöpningen mellan USA och Kina skapar global osäkerhet",
-      "summary": "Kapplöpningen mot **superintelligens** mellan USA och Kina ritar om världens ekonomiska och tekniska maktbalans. Allt fler länder tvingas välja sida i den växande infrastrukturella klyftan mellan öst och väst.",
-      "why_it_matters": "Teknisk suveränitet inom beräkningskluster och AI-modeller avgör framtida geopolitiskt inflytande och försvarspolitik.",
+      "title": "Jensen Huang grillades i senaten om chiptransporter till Kina",
+      "summary": "Nvidias VD **Jensen Huang** pressades hårt under ett tre timmar långt kongressförhör om hur AI-processorer smugglats till Kina via bulvaner. Huang skyllde på 'läckor i leveranskedjan' och förklarade att bolaget har svårt att spåra var chips hamnar i andra ledet.",
+      "why_it_matters": "USA skärper kontrollen över exportrestriktioner av beräkningskraft, vilket tvingar hårdvarubolag att bygga in spårbarhet på kisel- och systemnivå.",
+      "category": "AI-Hårdvara",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "image_url": "",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Kapprustningen inom AI mellan USA och Kina skapar global oro",
+      "summary": "Den accelererande kampen om **artificiell intelligens** och superdatorer mellan Washington och Peking ritar om den globala ekonomiska kartan. Övriga världen riskerar att hamna på efterkälken när tillgången till frontier-teknik blir en ren maktfråga.",
+      "why_it_matters": "Skapandet av slutna geopolitiska block för AI-infrastruktur försvårar standardisering av säkerhetskrav och global AGI-forskning.",
       "category": "AGI & Forskning",
       "source": "NYT > Technology",
       "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
@@ -132,19 +112,19 @@
       "date": "2026-12-05"
     },
     {
-      "title": "Vibe-coding-plattformar vänder sig till annonser för tillväxt trots spamrisker",
-      "summary": "Utvecklarplattformar som Replit integrerar annonslösningar i sina system för **vibe-coding** för att hjälpa användare att marknadsföra mjukvara som skapats med promptning. Satsningen väcker dock oro för en flodvåg av AI-genererad skräpkod och automatiserade bluffsajter.",
-      "why_it_matters": "När tröskeln för att bygga appar försvinner flyttas utmaningen från kodning till distribution, verifiering och skräppostfiltrering.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "title": "Apple och Amazon lanserar AI-enheter som spelar in omgivningen dygnet runt",
+      "summary": "Nya wearables från **Apple** och **Amazon** använder bakgrundslyssnande AI för att sammanfatta användarens vardagskonversationer. Tidiga tester visar dock att funktionen väcker starkt obehag hos personer i användarens direkta närhet.",
+      "why_it_matters": "Övergången från reaktiva röstassistenter till ständigt aktiva personliga multimodala agenter skapar helt nya integritetsutmaningar.",
+      "category": "Säkerhet & Etik",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/04/personaltech/apple-watch-amazon-bee-recorded-conversations.html",
       "image_url": "",
       "date": "2026-12-05"
     },
     {
-      "title": "EU tvingar Meta att agera mot AI-drivet bedrägeriinnehåll",
-      "summary": "Europeiska unionen kräver att Meta omedelbart skärper skyddet mot vilseledande annonser skapade med **generativ AI** på Instagram och Facebook. Tillsynsmyndigheterna varnar för att automatiserade deepfake-kampanjer riktas mot vanliga användare i finansiellt bedrägliga syften.",
-      "why_it_matters": "Regulatorer ställer nu plattformarna till svars för den ökade spridningen av syntetiskt genererad desinformation och bedrägerier.",
+      "title": "EU kräver åtgärder mot Meta gällande AI-genererade bedrägerier",
+      "summary": "Europeiska unionen har ålagt **Meta** att skärpa skyddet mot AI-manipulerade annonser på Facebook och Instagram. Myndigheterna varnar för att automatiserade deepfakes och vilseledande material används storskaligt för ekonomiska bedrägerier.",
+      "why_it_matters": "Lagstiftare kräver nu att plattformar proaktivt filtrerar och märker ut generativt AI-material med hjälp av avancerad vattenmärkning.",
       "category": "Säkerhet & Etik",
       "source": "NYT > Technology",
       "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
@@ -152,29 +132,9 @@
       "date": "2026-12-05"
     },
     {
-      "title": "Aikido fyrdubblar värderingen till 4 miljarder dollar mitt i AI-säkerhetsboomen",
-      "summary": "Det europeiska cybersäkerhetsbolaget Aikido når en värdering på 4 miljarder dollar efter explosionsartad tillväxt. Efterfrågan drivs av företag som snabbt behöver säkra upp sin infrastruktur mot attacker genererade av **maskininlärningsverktyg**.",
-      "why_it_matters": "Massiv kapitalallokering sker just nu inom skyddsteknik utformad för att motstå nästa generations automatiserade sårbarhetsangrepp.",
-      "category": "Säkerhet & Etik",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "image_url": "",
-      "date": "2026-12-05"
-    },
-    {
-      "title": "Apple och Amazon storsatsar på AI-enheter som lyssnar på omgivningen",
-      "summary": "Nya wearables från Apple och Amazon använder **multimodala AI-modeller** för att kontinuerligt registrera och sammanfatta användarens vardagssamtal. Tester visar dock att den konstanta röstregistreringen väcker starka integritetsreaktioner i den fysiska omgivningen.",
-      "why_it_matters": "Övergången från skärmbaserad interaktion till passiv, ständigt närvarande auditiv AI är nästa steg för personliga konsumentassistenter.",
-      "category": "LLM & Modeller",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html",
-      "image_url": "",
-      "date": "2026-12-05"
-    },
-    {
-      "title": "Massiva beställningar av begagnade böcker indikerar jakt på träningsdata",
-      "summary": "Antikvariat rapporterar om ovanligt stora bulkköp av fysisk litteratur, vilket väcker misstankar om att böckerna digitaliseras för att träna **stora språkmodeller**. När tillgänglig data på öppna internet tar slut söker AI-labb nya fysiska källor med högkvalitativ text.",
-      "why_it_matters": "Datatorkan ('data wall') tvingar ledande forskarlabb att hitta nya metoder för att säkra upphovsrättsskyddad eller tidigare odigitaliserad text.",
+      "title": "Stora bokköp misstänks gå till träning av nästa generations AI-modeller",
+      "summary": "Antikvariat och bokhandlare rapporterar om ovanligt massiva inköp av fysiska böcker, vilket väcker misstankar om att de digitaliseras för att träna **LLM-modeller**. Flera författare och säljare uttrycker oro över upphovsrätt och otillåten dataanvändning.",
+      "why_it_matters": "När tillgången på publikt internetdata för träning börjar sina ('data wall') vänder sig bolag till digitalisering av analog och tidigare oåtkomlig litteratur.",
       "category": "LLM & Modeller",
       "source": "NYT > Technology",
       "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
@@ -182,23 +142,63 @@
       "date": "2026-12-05"
     },
     {
-      "title": "Huang skyller chip-smuggling på läckor i distributionskedjan",
-      "summary": "Under senatsutfrågningen förklarade Nvidias ledning att man inte fullt ut kan spåra **Blackwell-arkitekturen** och tidigare kretsar när kunder säljer dem vidare på andrahandsmarknaden. Förklaringen ifrågasätts av tillsynsmyndigheter som kräver hårdvarubaserade telemetrilås.",
-      "why_it_matters": "Krav på hårdvaruinbäddad spårning och kryptografisk aktivering av datacenter-GPU:er kan bli standard för att stoppa illegal export.",
+      "title": "Trump besökte TSMC:s fabrik i Phoenix – lyfter inhemsk chiptillverkning",
+      "summary": "Under ett fabriksbesök i Arizona hyllade president Trump utbyggnaden av **TSMC**:s tillverkningskomplex. Anläggningen betraktas som en hörnsten för att säkra amerikansk dominans inom nästa generations **AI-processorer**.",
+      "why_it_matters": "Politisk förankring och subventioner driver på lokaliseringen av fysisk halvledartillverkning som direkt avgör beräkningskapaciteten för AI.",
       "category": "AI-Hårdvara",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/03/multimedia/TSMC-jensen-fkgv/TSMC-jensen-fkgv-mediumSquareAt3X.jpg",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Startups för 'vibe-coding' vänder sig till annonser för tillväxt",
+      "summary": "Bolag som Replit och Google-stödda Emergent integrerar Google Ads direkt i sina miljöer för **AI-kodning**. Syftet är att hjälpa användare som bygger snabba applikationer med LLM:er att direkt skaffa kunder, men initiativet väcker oro för spam.",
+      "why_it_matters": "Att gå från genererad kod till omedelbar intäktsgenerering och distribution markerar nästa fas i automatiseringen av mjukvaruutveckling.",
+      "category": "LLM & Modeller",
       "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
       "image_url": "",
       "date": "2026-12-05"
     },
     {
-      "title": "Vem använder begreppet 'Superintelligens' när AI-retoriken skiftar?",
-      "summary": "En analys av bolagsrapporter och politiska uttalanden visar en förskjutning mot att diskutera **superintelligens (ASI)** snarare än AGI. Skiftet speglar ett hårdare fokus på de långsiktiga systemomvälvande konsekvenserna av system som vida överträffar mänsklig kognition.",
-      "why_it_matters": "Hur ledare definierar slutmålet för AI-utvecklingen påverkar direkt utformningen av internationella fördrag, säkerhetsstandarder och forskningsanslag.",
+      "title": "Webbläsaren Dew utmanar Arc med inbyggda AI-agenter",
+      "summary": "Den nya webbläsaren **Dew** lanseras på Mac med målet att ersätta Arc genom att placera autonoma **AI-agenter** i kärnan av användarupplevelsen. Agenterna kan utföra flerstegsuppgifter, navigera webbplatser och hämta information åt användaren.",
+      "why_it_matters": "Webbläsaren håller på att förvandlas från ett passivt gränssnitt till en aktiv exekveringsmiljö för AI-agenter.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "image_url": "",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Begreppet 'Super Intelligence' granskas i politiska och tekniska sammanhang",
+      "summary": "En analys av dokument, patentansökningar och transkriptioner visar att begreppet **superintelligens** i princip inte används brett inom forskarvärlden trots politiskt fokus. Termen används i stället främst som ett retoriskt verktyg för att motivera massiva investeringar i beräkningskapacitet.",
+      "why_it_matters": "Tydliga definitioner av AGI och post-AGI-kapaciteter är kritiska för att utforma fungerande regelverk och realistiska forskningsmål.",
       "category": "AGI & Forskning",
       "source": "NYT > Technology",
       "url": "https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html",
       "image_url": "https://static01.nyt.com/images/2026/12/02/multimedia/2026-11-30-disinfo-superintelligence-index/2026-11-30-disinfo-superintelligence-index-mediumSquareAt3X-v4.png",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Jensen Huang dök upp på Nvidias GTC trots kongressförhör",
+      "summary": "Mellan förhörstimmarna på Capitol Hill gjorde **Jensen Huang** ett överraskande framträdande på Nvidias utvecklarkonferens **GTC**. Han fokuserade på bolagets kommande hårdvaruarkitekturer och sökte lugna utvecklare och investerare.",
+      "why_it_matters": "Trots politisk motvind fortsätter produktcykeln för nästa generations AI-arkitekturer oförtrutet framåt.",
+      "category": "AI-Hårdvara",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-jensen-gtc-01-qgpf/02biz-jensen-gtc-01-qgpf-mediumSquareAt3X.jpg",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Nvidia förklarar varför de blockerade Megaspeed över Kina-misstankar",
+      "summary": "Under ed vittnade Nvidias VD om att företaget stängde av leveranserna av **AI-chips** till datacenteroperatören Megaspeed redan i juni 2025. Beslutet togs efter att operatören vägrat gå med på fysiska inspektioner gällande misstänkt smuggeltrafik till Kina.",
+      "why_it_matters": "Hårdvaruleverantörer tvingas nu agera polisiära kontrollanter över globala datacenter för att säkerställa att hårdvara inte kringgår sanktioner.",
+      "category": "AI-Hårdvara",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "image_url": "",
       "date": "2026-12-05"
     }
   ]
