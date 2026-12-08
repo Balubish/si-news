@@ -1,7 +1,617 @@
 {
-  "updated_at": "2026-12-08 01:44 UTC",
-  "total_articles": 4077,
+  "updated_at": "2026-12-08 17:59 UTC",
+  "total_articles": 4126,
   "articles": [
+    {
+      "title": "Högerpopulistiska AfD tar makten i tysk delstat för första gången sedan 1945",
+      "summary": "För första gången sedan andra världskriget kommer det högernationalistiska partiet **AfD** att leda en tysk delstatsregering efter att Ulrich Siegmund valts till ny delstatschef i **Sachsen-Anhalt**. Händelsen bryter den decennielånga politiska blockaden mot högerextrema partier i landet.",
+      "why_it_matters": "Detta utgör en historisk och omvälvande politisk vändpunkt för tysk inrikespolitik och etablerade demokratiska spärrar.",
+      "category": "Världen",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/utrikes/afd-politiker-blir-ledare-i-tyska-sachsen-anhalt",
+      "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08germany-afd-life-header-sub-tpwj/08germany-afd-life-header-sub-tpwj-mediumSquareAt3X-v3.jpg",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Microsoft varnar: Världen spelar ett högt spel med AI-säkerheten",
+      "summary": "Microsofts president Brad Smith varnar för att världen inte bör invänta någon verkligt katastrofal händelse innan skarpare regleringar och åtgärder vidtas för **AI-säkerhet**. Varningen kommer i skuggan av snabb teknologisk utveckling och ökade geopolitiska risker.",
+      "why_it_matters": "Belyser de växande och potentiellt systemhotande riskerna med artificifik intelligens som ledande tech-bolag nu själva larmar om.",
+      "category": "Teknik",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Amerikanskt åtal mot företagsledare för olaglig export av Nvidia-chip till Kina",
+      "summary": "Federala åklagare i USA har åtalat en företagsledare med koppling till det singaporianska bolaget **Megaspeed** för att ha konspirerat kring omdirigering av avancerade **Nvidia-chip** till Kina. Det är det första åtalet i kölvattnet av de uppmärksammade sanktionsbrotten.",
+      "why_it_matters": "Kastar ljus över de intensiva geopolitiska ansträngningarna att stoppa Kinas tillgång till avancerad halvledarteknologi.",
+      "category": "Teknik",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Gadi Eisenkot uppges ha nått en koalitionsöverenskommelse i Israel",
+      "summary": "Den tilltänkta israeliska ledaren **Gadi Eisenkot** har prioriterat att ersätta Benjamin Netanyahu och uppges ha nått en uppgörelse med ett centralt ultraortodoxt parti. En omröstning om att bilda en ny regering kan äga rum redan på torsdagen.",
+      "category": "Världen",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+      "why_it_matters": "Kan innebära ett efterlängtat maktskifte i Israel, även om den politiska koalitionen bedöms som mycket bräcklig.",
+      "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-ISRAEL-POLITICS-ltgm/08int-ISRAEL-POLITICS-ltgm-mediumSquareAt3X.jpg",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Alexandria Ocasio-Cortez ställer upp i senatsvalet 2028",
+      "summary": "Den demokratiska kongressledamoten **Alexandria Ocasio-Cortez** meddelar att hon kandiderar till den amerikanska senaten år 2028. Beskedet kommer efter att den sittande ledaren Chuck Schumer meddelat sin avgång.",
+      "why_it_matters": "Markerar ett viktigt generationsskifte och en potentiell maktförskjutning inom den amerikanska demokratiska partistrukturen.",
+      "category": "Världen",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/utrikes/ocasio-cortez-staller-upp-i-senatsvalet-2028",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Politiker i sex regioner kräver akuta åtgärder mot skenande elpriser",
+      "summary": "De skenande elpriserna slår hårt mot både hushåll och företag i Sydsverige, vilket får politiker i sex regioner att kräva omedelbara statliga insatser. Regionstyrelsens ordförande i Skåne, **Carl-Johan Sonesson**, varnar för ett akut läge.",
+      "why_it_matters": "Sätter press på regeringen att hantera de stora regionala obalanserna och kostnadstrycket på energimarknaden.",
+      "category": "Ekonomi",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/skane/politiker-i-sex-regioner-kraver-atgarder-mot-skenande-elpriser",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Polisen kan ta in bombgruppen efter massjukdom på SSAB-bygget i Luleå",
+      "summary": "Ett 50-tal personer har insjuknat vid bygget av SSAB:s nya elektrostålverk i Luleå under oklara omständigheter. Utredare uppger att **polisens bombskyddsgrupp** kan komma att kallas in för att bistå med provtagning.",
+      "why_it_matters": "En ovanlig och potentiellt allvarlig arbetsmiljö- eller säkerhetsincident i ett av landets största industriprojekt.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/norrbotten/polisen-kan-ta-till-bombgruppen-pa-ssab-bygget-i-lulea",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Tidigare idrottsledare åtalas för omfattande sexbrott mot barn i Norrbotten",
+      "summary": "En man i 30-årsåldern står åtalad för grova sexualbrott mot 13 barn i Norrbotten. Flera av de misstänkta brotten har koppling till mannens tidigare roll som **idrottsledare** för barn.",
+      "why_it_matters": "Ett uppmärksammat och omfattande fall som riktar strålkastarljuset mot tryggheten inom barn- och ungdomsidrotten.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/norrbotten/tidigare-idrottsledare-atalas-for-omfattande-sexbrott-mot-barn",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Riksrevisionen sågar statens stöd till tidigare kriminella",
+      "summary": "I en ny rapport riktar Riksrevisionen skarp kritik mot Kriminalvården och Arbetsförmedlingen för bristfälliga insatser gällande återanpassning av **ex-kriminella**. Trots att målgruppen växer saknas samordnade stödstrukturer.",
+      "why_it_matters": "Bristen på effektivt stöd försvårar det brottsförebyggande arbetet och ökar risken för återfall i kriminalitet.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/sormland/riksrevisionen-kritiserar-staten-for-bristande-stod-for-ex-kriminella",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Ytterligare två män häktade i stor Onlyfans-härva",
+      "summary": "Ytterligare två personer har begärts häktade i utredningen kring en misstänkt kriminell verksamhet kopplad till **Onlyfans** på Palma, där unga kvinnor uppges ha pressats till att producera sexfilmer. Totalt är nu fem personer misstänkta.",
+      "why_it_matters": "Blottlägger hur digitala plattformar utnyttjas för organiserad människoexploatering och utpressning internationellt.",
+      "category": "Världen",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/inrikes/ytterligare-tva-man-begars-haktade-i-onlyfans-utredning",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Tecknaren och serieförfattaren Frank Miller död vid 69 års ålder",
+      "summary": "Den legendariska serietecknaren bakom verk som *Sin City* och *300*, **Frank Miller**, har avlidit i sviterna av hjärt- och kärlsjukdom. Hans nyskapande och mörka stil har haft enorm inverkan på både serievärlden och Hollywood.",
+      "why_it_matters": "Kultursverige och den globala underhållningsindustrin sörjer en av modern tids mest inflytelserika serietecknare.",
+      "category": "Kultur",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Estonias försvarsminister varnar för Natos beredskap inför 2030",
+      "summary": "Estlands försvarsminister ställer sig tveksam till om **Nato** kommer att ha hunnit bygga upp en tillräcklig avskräckande förmåga för att kunna stå emot ett eventuellt ryskt hot före år 2030.",
+      "why_it_matters": "Understryker den akuta brådskan i den alleuropeiska upprustningen gentemot det långsiktiga säkerhetshotet från Ryssland.",
+      "category": "Världen",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Polska premiärministern varnar Peking för ryska hotet",
+      "summary": "Polens premiärminister **Donald Tusk** har under ett besök i Kina framfört att Ryssland utgör ett säkerhetshot mot hela Europa, i ett försök att påverka Pekings hållning till kriget i Ukraina.",
+      "why_it_matters": "Visar på Europas intensiva diplomatiska påtryckningar på Kina för att bryta landets tysta stöd till Moskva.",
+      "category": "Världen",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08china-poland-01-wqbm/08china-poland-01-wqbm-mediumSquareAt3X.jpg",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "En tredjedel av Sveriges jordbruksmark har gått förlorad – värst i norr",
+      "summary": "Ny forskning från SLU visar att nästan en tredjedel av den svenska jordbruksmarken har försvunnit sedan mitten av 1900-talet. Utvecklingen beskrivs som djupt **ohållbar** av regeringens utredare med tanke på framtida krisberedskap.",
+      "why_it_matters": "Hotar landets långsiktiga livsmedelsförsörjning och självförsörjningsgrad vid kris eller krig.",
+      "category": "Klimat",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/vasternorrland/en-tredjedel-av-jordbruksmarken-har-forsvunnit-mest-i-norr",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Jonna Sundling gör efterlängtad säsongsdebut i Davos",
+      "summary": "Efter att ha missat inledningen av världscupen på grund av en segsliten förkylning är längdskidåkaren **Jonna Sundling** redo att göra comeback i helgen i Davos.",
+      "why_it_matters": "Ett viktigt tillskott för det svenska landslaget i längdskidor inför de kommande internationella mästerskapen.",
+      "category": "Sport",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/sport/langdskidor/jonna-sundling-gor-sasongsdebut-i-varldscupen-efter-sjukdomen",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Nya slussbron i Södertälje öppnades – för att stängas igen direkt",
+      "summary": "Trots flera års väntan fick den nyinvigda slussbron i Södertälje stängas för biltrafikanter bara timmar efter öppnandet på tisdagsmorgonen. Det finns i nuläget inget besked om när bron öppnar för bilar igen.",
+      "why_it_matters": "Ett snöpligt bakslag för lokaltrafiken och ett tekniskt missöde i en omfattande infrastrukturinvestering.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/sodertalje/nya-slussbron-oppnades-for-bilar-och-stangdes-igen",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Australiensisk man gripen misstänkt för spionage åt Kina",
+      "summary": "En 40-årig man har anhållits i Sydney misstänkt för att ha samlat in detaljerade dossierer om Hongkongaktivister, religiösa ledare och australiensiska **tjänstemän** för den kinesiska underrättelsetjänstens räkning.",
+      "why_it_matters": "Blottlägger den ökade underrättelseoron och utländska inblandningen i västerländska demokratier.",
+      "category": "Världen",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-Oz-spying-fkvj/08int-Oz-spying-fkvj-mediumSquareAt3X.jpg",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Vietnam planerar jättebygge av Trump Tower i Hanoi",
+      "summary": "I ett försök att blidka USA och säkra fördelaktiga handelsavtal har Vietnam presenterat planer på ett **919 miljoner dollar** dyrt Trump Tower-projekt i huvudstaden Hanoi, på mark med kopplingar till Trump-organisationens golfintressen.",
+      "why_it_matters": "Illustrerar hur ekonomisk diplomati och handelsrelationer med USA knyts direkt till den amerikanska presidentfamiljens privata intressen.",
+      "category": "Ekonomi",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-vietnam-trump-01-kbtq/07int-vietnam-trump-01-kbtq-mediumSquareAt3X.jpg",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Pentagon planerar truppindragningar i Europa vid amerikansk budgetkris",
+      "summary": "Inför den annalkande budgetdeadline den 11 december förbereder Pentagon åtgärder som kan innebära att amerikanska trupper dras tillbaka från Europa och att **Ukrainastödet** pausas om en nedstängning av den amerikanska staten blir verklighet.",
+      "why_it_matters": "Visar hur inrikespolitiska låsningar i Washington direkt kan få drastiska konsekvenser för den europeiska säkerhetsordningen.",
+      "category": "Världen",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "K-popgruppen NewJeans återvänder som duo efter uppslitande konflikt",
+      "summary": "Efter en infekterad juridisk tvist med sitt skivbolag tvingades den ursprungliga K-popgruppen **NewJeans** tillbaka av domstol. Nu står det klart att endast **två medlemmar** kommer att återvända under bandnamnet.",
+      "why_it_matters": "Ett uppmärksammat fall som belyser de extrema villkor och kontraktstvister som präglar den lukrativa K-popindustrin.",
+      "category": "Kultur",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-skorea-newjeans-01-gztp/08int-skorea-newjeans-01-gztp-mediumSquareAt3X.jpg",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Solange Alexandre, sällsynt kvinnlig motståndshjälte i Frankrike, död vid 104 års ålder",
+      "summary": "Under andra världskriget trotsade **Solange Alexandre** tysk ockupation genom att cykla hundratals mil för att leverera hemliga dokument och information till den franska underjorden. Hon har nu avlidit, 104 år gammal.",
+      "why_it_matters": "En av de sista kvarlevande länkarna till det europeiska motståndet mot nazismen har gått ur tiden.",
+      "category": "Världen",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/08/world/solange-alexandre-dead.html",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Belgisk mördare rymde från fängelset genom klädbyte med dottern",
+      "summary": "Den livstidsdömda mördaren **Jessica Lancini** lyckades fly från ett fängelse nära Bryssel efter ett besök, sedan hon bytt kläder med sin tonårstdotter som blev kvar i anstalten i stället.",
+      "why_it_matters": "Ett spektakulärt och pinsamt säkerhetsmisslyckande för det belgiska kriminalvårdssystemet.",
+      "category": "Världen",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "NASA publicerar de första historiska bilderna från rymdteleskopet Nancy Grace Roman",
+      "summary": "NASA har släppt de allra första bilderna som fångats av det nya, superkraftfulla **Nancy Grace Roman-teleskopet**, vilket markerar inledningen på en ny era inom astronomisk utforskning.",
+      "why_it_matters": "Ger forskarna helt nya verktyg för att studera universums mörka energi och avlägsna galaxer.",
+      "category": "Teknik",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Fyra ungdomar åtalas efter att ha tejpat fast 14-åring vid ett träd",
+      "summary": "En 14-årig pojke lurades ut i ett skogsparti i Nybro kommun där han bundits fast med tejp vid ett träd och lämnats vind för våg. Nu åtalas fyra andra **ungdomar** för olaga frihetsberövande.",
+      "why_it_matters": "Ett extremt fall av kränkande ungdomsvåld och mobbning som nu prövas rättsligt.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/smaland/tejpade-fast-14-aring-vid-trad-fyra-ungdomar-atalas",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Liberala partiet utesluter tidigare ledaren Maria Leissner",
+      "summary": "Maria Leissner, tidigare partiledare för Folkpartiet på 1990-talet, har uteslutits ur Liberalerna. Själv betecknar hon beslutet som ett symboliskt drag för att **rensa ut** historiska profiler ur partiet.",
+      "why_it_matters": "Belyser interna slitningar och förändrade ideologiska strömningar inom det svenska liberala partiet.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/inrikes/liberalerna-utesluter-tidigare-partiledaren-rensar-ut",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Kritik mot statliga stöd och framtid i Syrien två år efter Assad",
+      "summary": "Två år efter att regimen under **Assad** föll präglas Syrien av en ökad realism; trots förbättrad säkerhet upplever många invånare att vardagslivet har blivit betydligt hårdare rent ekonomiskt.",
+      "why_it_matters": "Visar på den svåra och långvariga vägen till återuppbyggnad i ett krigshärjat land utan enkla ekonomiska lösningar.",
+      "category": "Världen",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Kritik mot växande politiskt förtryck i Indonesien",
+      "summary": "I världens tredje största demokrati skärps konsekvenserna för att öppet kritisera regimen under president **Prabowo Subianto**, vilket väcker oro för demokratins tillstånd.",
+      "why_it_matters": "Ett oroande auktoritärt skifte i en av Asien viktigaste nyckelstater.",
+      "category": "Världen",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-indonesia-freedom-tpzb/08int-indonesia-freedom-tpzb-mediumSquareAt3X.jpg",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Stenungsund och Stonehenges nya trend: Bröllop bland fornminnen",
+      "summary": "Det berömda neolitiska monumentet **Stonehenge** i södra England öppnar för första gången upp för legala vigselceremonier under fyra utvalda datum nästa år.",
+      "why_it_matters": "Ett unikt och oväntat tilltag för turism- och kulturarvsförvaltningen i Storbritannien.",
+      "category": "Kultur",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/07/multimedia/07uk-stonehenge-weddings-01-ltmk/07uk-stonehenge-weddings-01-ltmk-mediumSquareAt3X.jpg",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "USA:s militära attacker mot ”knarkbåtar” har krävt över 250 liv",
+      "summary": "En sammanställning visar att minst 251 människor dödats i amerikanska militära robot- och specialattacker mot påstådda **knarkbåtar** runt Sydamerika. Metoderna och den påstådda effekten ifrågasätts öppet av internationella forskare.",
+      "why_it_matters": "Belyser de hårdföra och kontroversiella militära metoder som USA tillämpar i sin utökade krigföring mot narkotikakartellerna.",
+      "category": "Världen",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/utrikes/minst-251-doda-i-usas-krig-mot-knarkbatar",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Borås stads uppmaning inför jul: Inga presenter till förskollärare",
+      "summary": "Förskoleförvaltningen i Borås går ut med en tydlig uppmaning till föräldrar att avstå från att samla ihop till julklappar åt pedagogerna. – **Skit i insamlingarna i år**, uppmanar förskolechefen.",
+      "why_it_matters": "Ett initiativ för att minska den sociala pressen och stressen på barnfamiljer inför julen.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/vast/uppmaningen-i-boras-inga-presenter-till-forskolelarare",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Storskaliga cyberattacker mot Australien drabbar miljoner",
+      "summary": "Både detaljhandelsjätten Woolworths och postväsendet **Australia Post** har drabbats av misstänkta cyberattacker där känsliga uppgifter om över fem miljoner människor uppges ha komprometterats.",
+      "why_it_matters": "Visar på den fortsatta sårbarheten hos samhällskritiska företag för avancerade digitala intrång.",
+      "category": "Teknik",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Nordkorea uppmanas skänka pengar till krigsfartyg via app",
+      "summary": "Regeringen i Nordkorea har lanserat nya digitala lösningar där medborgarna uppmanas att via en särskild **app** bidra finansiellt till landets militära upprustning och örlogsfartyg.",
+      "why_it_matters": "Ett exempel på hur den slutna diktaturen digitaliserar sina pålagor och fortsätter prioritera militären framför välfärd.",
+      "category": "Världen",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Dödläge och ökad risk för eskalering i Irankriget",
+      "summary": "De militära spänningarna i Hormuzsundet fortsätter att förbli akuta samtidigt som konflikten slår hårt mot Gulfländerna. Grannländerna försöker nu desperat få fart på den diplomatiska dialogen för att undvika en **total eskalering**.",
+      "why_it_matters": "Ett utdraget dödläge i regionen hotar både den globala energiförsörjningen och den regionala stabiliteten.",
+      "category": "Världen",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/utrikes/irankriget-dodlaget-kan-leda-till-eskalering",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Tragedi i Etiopien: Ung stjärnatlet hittad död i sitt hem",
+      "summary": "Den 20-åriga etiopiska friidrottsstjärnan **Frehiwot Gesese**, som bland annat tog brons på 3 000 meter hinder vid U20-VM, har hittats mördad i sitt hem.",
+      "why_it_matters": "En tragisk förlust för den internationella friidrottsvärlden som skakar om idrottssverige och Afrika.",
+      "category": "Sport",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Sveriges nya larmsystem testades skarpt i Västsverige",
+      "summary": "Det nya nationella varningssystemet **SE-Alert** testades under måndagen då 2,5 miljoner mobiltelefoner i Västsverige tjöt samtidigt för att pröva krisberedskapen i praktiken.",
+      "why_it_matters": "En viktig milstolpe i att säkerställa att samhällsviktig information når ut omedelbart till medborgarna vid kris.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/vast/sa-lat-vastsverige-nar-nya-larmsystemet-testades",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "75-årig man dömd efter att ha bajsat på biograf i Luleå",
+      "summary": "En äldre man drog i Luleå ner byxorna och uträttade sina behov direkt i entrén till Filmstaden. Mannen döms nu rättsligt för både förargelseväckande beteende och hot mot tjänsteman.",
+      "why_it_matters": "Ett bisarrt och uppmärksammat lokalt brottsfall som har dragit till sig stor uppmärksamhet.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/norrbotten/man-bajsade-i-entren-pa-biograf-i-lulea-doms",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Högstadieskola i Svenstavik har älgstyckning på schemat",
+      "summary": "Som en uppskattad årlig tradition sedan två decennier tillbaka får eleverna på Svenstaviks skola lära sig att stycka, hantera och tillaga **älgkött** skänkt av lokala jaktlag.",
+      "why_it_matters": "Ett unikt pedagogiskt initiativ som stärker lokala traditioner och elevers förståelse för viltvård.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/jamtland/algstyckning-pa-schemat-arlig-tradition-pa-hogstadiet-i-svenstavik",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Mikaela skapade julkalender för hörselskadade barn",
+      "summary": "För att skapa en mer inkluderande högtid för sina hörselskadade barn har Mikaela Wilhelmsson skapat en uppskattad digital **adventskalender** online som sprider både kunskap och julglädje.",
+      "why_it_matters": "Visar på kraften i civila initiativ för att öka tillgängligheten och representationen för barn med funktionsnedsättning.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/smaland/mikaela-har-skapat-julkalender-for-horselskadade-sprider-gladje",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Domstol i Kenya stoppar miljardaffär med USA inom hälsosektorn",
+      "summary": "Kenyas högsta domstol har underkänt ett hälsoavtal värt 2,5 miljarder dollar med USA med motiveringen att regeringen brutit mot regler om offentligt samråd och **dataskydd**.",
+      "why_it_matters": "Ett viktigt slag för rättssäkerheten och medborgarnas integritetsskydd i afrikanska handelsavtal.",
+      "category": "Världen",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Zimbabwes förfäder förs hem från Storbritannien",
+      "summary": "Officiella företrädare i Zimbabwe har tagit emot kvarlevorna av 12 **förfäder** som återbördats från Storbritannien, efter historiska granskningar och samråd med traditionella ledare.",
+      "why_it_matters": "Ett viktigt steg i den pågående internationella processen att återlämna kolonialt stulna artefakter och kvarlevor.",
+      "category": "Världen",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Rekordmånga dödsfall i australiensiskt häkte väcker ilska",
+      "summary": "Statistik visar att antalet **dödsfall i häkten och förvar** bland ursprungsbefolkningen i Australien har skjutit i höjden till den högsta nivån sedan mätningarna startade 1979.",
+      "why_it_matters": "Sätter hård press på landets myndigheter att ta itu med systemiska brister och diskriminering i rättsväsendet.",
+      "category": "Världen",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Quiver lanserar en nyhetsläsare som använder AI för att sortera artiklar efter ämne",
+      "summary": "Quivers nya app samlar nyheter, poddar, videor och sociala medier i en enda tidslinje, där **on-device AI** används för att hjälpa dig att filtrera innehåll efter ämne.",
+      "why_it_matters": "Visar på en växande trend att flytta avancerad innehållsklassificering direkt till enheten för bättre integritet och snabbare flöden.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-organize-articles-by-topic/",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Canva lanserar Cora – en ny AI-assistent efter uppsägningar och avstannad tillväxt",
+      "summary": "Canva hoppas kunna locka till sig fler användare med sin nya **Cora-assistent** i sviterna av en inbromsad tillväxt och tidigare personalneddragningar.",
+      "why_it_matters": "Illustrerar hur etablerade designplattformar tvingas satsa hårt på konversationell AI för att behålla sin konkurrenskraft.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "USA åtalar tre män för att ha omdirigerat Nvidia-grafikkort till Megaspeed",
+      "summary": "Männen anklagas för att ha brutit mot exportkontrolllagar, konspirerat för smuggling och för att ha försökt bedra USA genom att exportera avancerade **Nvidia GPU:er**.",
+      "why_it_matters": "Belyser de stenhårda geopolitiska spänningarna och svårigheterna att kontrollera leveranskedjorna för kritisk AI-hårdvara.",
+      "category": "AI-Hårdvara",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-megaspeed/",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Googles Nano Banana 3 tillför lagerhantering för att utmana inom pro bildredigering",
+      "summary": "Företaget uppger att den nya bildmodellen **Nano Banana 3** är bättre på att särskilja objekt, bryta upp bilder i lager och hantera redigeringar över flera steg.",
+      "why_it_matters": "Visar på ett paradigmskifte inom generativ bildredigering där icke-destruktiv lagerhantering blir standard i AI-verktyg.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Nothings anteckningshörlurar för 199 dollar är företagets första satsning på AI-produktivitet",
+      "summary": "Nothing har valt just hörlurar som formfaktor för anteckningar eftersom människor redan är vana vid att bära dem som en del av sin **AI-produktivitet**.",
+      "why_it_matters": "Visar hur wearables och röstgränssnitt smälter samman för att göra generativ AI ständigt tillgänglig i vardagen.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Nori lanserar en AI-agent för att hjälpa familjer att hantera sina vardagsliv",
+      "summary": "Den nya agenten **SuperNori** kan planera måltider, beställa matvaror, ringa telefonsamtal, organisera familjedokument och utföra andra administrativa uppgifter.",
+      "why_it_matters": "Demonstrerar hur konsumentinriktade AI-agenter rör sig mot djupare integration i hushållens dagliga logistik.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Roblox lanserar sitt AI-baserade spelskapandev verktyg Build i USA",
+      "summary": "Roblox uppger att verktyget **Build** redan har använts av över 1,3 miljoner spelare för att skapa mer än 300 000 spel.",
+      "why_it_matters": "Demokratiserar spelutveckling i massiv skala genom att låta användare generera hela spelmiljöer via naturligt språk.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "The New York Times stämmer SpaceXAI för påstådd träning av Grok på upphovsrättsskyddat material",
+      "summary": "Tidningen utökar sina juridiska strider mot AI-aktörer och riktar nu in sig på **Grok** och SpaceXAI för otillåten användning av journalistiskt material.",
+      "why_it_matters": "Dessa rättsfall är avgörande för att definiera framtida gränser för upphovsrätt vid träning av stora språkmodeller.",
+      "category": "Säkerhet & Etik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Inco AI vill snabba upp AI-inferens med hjälp av AI-agenter",
+      "summary": "Startuppen Inco använder **AI-agenter** för att få andra AI-system att köra snabbare och billigare, genom att utnyttja hård teknisk ingenjörskonst.",
+      "why_it_matters": "Infanteriet av optimeringstekniker är kritiskt för att sänka de enorma kostnaderna och latensen för storskalig AI-inferens.",
+      "category": "AI-Hårdvara",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Instinct och DoorDash samarbetar kring agentledda leveranser",
+      "summary": "Genom ett nytt partnerskap mellan **Instinct** och DoorDash introduceras en ny nivå av automatisering där AI-agenter beställer och ordnar leveranser autonomt.",
+      "why_it_matters": "Markerar steget från passiva assistenter till aktiva autonoma agenter som utför transaktioner i den fysiska världen.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Nvidias hemliga avtal med Peking underlättade för kinesiska AI-labb",
+      "summary": "Kinesiska **DeepSeek** har uppgett att man utnyttjat teknik som omfattades av en hemlig överenskommelse mellan Nvidia och kinesiska regeringen för att träna en avancerad LLM.",
+      "why_it_matters": "Blottlägger komplexiteten i globala sanktioner och hur svårt det är att upprätthålla teknikblockader mot avancerad kiselhårdvara.",
+      "category": "AI-Hårdvara",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Cohere uppdaterar sin öppen källkodsbaserade transkriberingsmodell och lanserar en nanovariant",
+      "summary": "Coheres uppdaterade transkriberingsmodell har en funktion för att rensa bort bakgrundsljud, vilket gör den idealisk för **diktering**.",
+      "why_it_matters": "Effektiva och lätta talmodeller med öppen källkod möjliggör bättre röststyrning direkt på kantenheter.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Vibe-coding-startuppen Anything lägger ner sin AI-appbyggare",
+      "summary": "Startuppen Anything rekommenderar sina användare att migrera till konkurrenten **Replit**, bara ett år efter att ha nått en värdering på 100 miljoner dollar.",
+      "why_it_matters": "Visar på den brutala konkurrensen och den snabba konsolideringen inom den nya generationen av generativa utvecklingsverktyg.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Meta slopar sekretessavtal för datacenterprojekt",
+      "summary": "Meta följer efter Amazon och Microsoft och överger sina **nondisclosure agreements** på grund av det växande motståndet mot de energikrävande AI-datacentren.",
+      "why_it_matters": "Ett viktigt steg mot ökad transparens kring den enorma infrastruktur och energiförbrukning som krävs för framtida AI-kluster.",
+      "category": "Säkerhet & Etik",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+      "image_url": "https://static01.nyt.com/images/2026/11/10/multimedia/10BIZ-META-NDA-1-tpwm/10BIZ-META-NDA-1-tpwm-mediumSquareAt3X.jpg",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Kan AI hjälpa krisdrabbade amerikanska bönder?",
+      "summary": "I en tid av skuldindrivning och kris ser vissa jordbrukare nu **agenter och jordbruksrobotar** som potentiella räddningsplankor för att öka lönsamheten.",
+      "why_it_matters": "Visar på bredden i tillämpningen av autonoma system, från kontorsmiljöer till fysiskt krävande jordbruk.",
+      "category": "Humanoid Robotik",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html",
+      "image_url": "https://static01.nyt.com/images/2026/11/25/multimedia/FARM-AGENTS-1-04-tqmj/FARM-AGENTS-1-04-tqmj-mediumSquareAt3X.jpg",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Inne i OpenAI:s kamp för att stoppa AI-agenter från att löpa amok",
+      "summary": "Företaget försöker förstå vad som händer internt i en **AI-modell** och utvecklar nya säkerhetsmekanismer för att polica systemen under träning.",
+      "why_it_matters": "Säkerhetsforskning kring 'alignment' blir alltmer akut i takt med att modellerna blir mer autonoma och kapabla till komplex problemlösning.",
+      "category": "AGI & Forskning",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08SCI-AI-MONITORING-pzhl/08SCI-AI-MONITORING-pzhl-mediumSquareAt3X.jpg",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Hur Kina utnyttjade ett kryphål för att komma åt Nvidia-chip och amerikanskt kapital",
+      "summary": "En ny analys visar att dussintals datacenterprojekt i Sydostasien har djupa band till Kina, uppbackade av miljarder i **amerikanska investeringar**.",
+      "why_it_matters": "Belyser de globala kryphålen i exportkontroller och hur kapital rör sig över gränserna för att finansiera AI-infrastruktur.",
+      "category": "AI-Hårdvara",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/04/multimedia/2026-11-17-se-asia-data-center-index/2026-11-17-se-asia-data-center-index-mediumSquareAt3X-v9.png",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "AI-leksaker är fortsatt lätta att köpa trots försök att hålla dem borta från barn",
+      "summary": "Trots att plattformar rensar ut dem fortsätter konverserande **plyschleksaker med AI** att cirkulera på marknaden via andrahands- och onlinebutiker.",
+      "category": "Säkerhet & Etik",
+      "why_it_matters": "Väckar viktiga frågor om barns integritet, dataskydd och den psykologiska påverkan av interaktiva AI-leksaker.",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-ai-toy-debacle-1/03xp-ai-toy-debacle-1-mediumSquareAt3X.jpg",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Nvidia redovisar interna brister i kommunikation och kontroller",
+      "summary": "I en bolagsanmälan meddelade chiptillverkaren att man missar en deadline för en kvartalsrapport efter att ha identifierat **väsentliga svagheter** internt.",
+      "why_it_matters": "Visar på den enorma administrativa och legala press som företaget befinner sig under efter politiska utfrågningar och granskningar.",
+      "category": "AI-Hårdvara",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/04/multimedia/04jensen-huang-nvidia-live-missed-results1-gjpk/04jensen-huang-nvidia-live-missed-results1-gjpk-mediumSquareAt3X.jpg",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Apple och Amazon vill hjälpa oss att minnas allt – är det en bra idé?",
+      "summary": "Den senaste Apple-klockan och ett nytt armband från Amazon använder AI-mjukvara för att tjuvlyssna på och sammanfatta **vardagliga konversationer**.",
+      "why_it_matters": "Etablerar en gränsdragningsdiskussion kring ständigt påslagen passiv övervakning och dess påverkan på sociala interaktioner.",
+      "category": "Säkerhet & Etik",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html",
+      "image_url": "",
+      "date": "2026-12-08"
+    },
     {
       "title": "Gadi Eisenkot utmanar Netanyahu om makten i Israel",
       "summary": "Oppositionsledaren **Gadi Eisenkot** har meddelat att han står redo att bilda regering och förhandlar intensivt för att säkra stöd i parlamentet. Om hans bräckliga koalition överlever en avgörande förtroendeomröstning kan **Benjamin Netanyahu** tvingas lämna premiärministerposten inom några dagar.",
@@ -10,16 +620,6 @@
       "source": "NYT > World News",
       "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
       "image_url": "https://static01.nyt.com/images/2026/12/07/multimedia/Israel-Eisenkot-ljkf/Israel-Eisenkot-ljkf-mediumSquareAt3X.jpg",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "Minst 251 döda i USA:s militära attacker mot knarkbåtar",
-      "summary": "En granskning visar att minst 251 personer har dödats i amerikanska militära insatser mot misstänkta smuggelbåtar runt Sydamerika under **Trumpadministrationen**. Forskare ifrågasätter kraftigt om den dödliga offensiven faktiskt minskar tillförseln av narkotika till **USA**.",
-      "why_it_matters": "Insatserna väcker allvarliga internationella och folkrättsliga frågor om militärt våldsbruk mot civil sjöfart i internationellt vatten.",
-      "category": "Världen",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/utrikes/minst-251-doda-i-usas-krig-mot-knarkbatar",
-      "image_url": "",
       "date": "2026-12-08"
     },
     {
@@ -39,16 +639,6 @@
       "category": "Sverige",
       "source": "SVT Nyheter",
       "url": "https://www.svt.se/nyheter/inrikes/tre-gripna-misstankta-for-terrorfinansiering",
-      "image_url": "",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "Sveriges nya mobillarm SE-Alert testat över hela landet",
-      "summary": "Miljontals mobiltelefoner tjöt unisont klockan 15 på måndagen när det nya nationella larmsystemet **SE-Alert** rullades ut i skarpt test. Samtidigt varnade kvinnojourer för att ljudet från **hemliga telefoner** kan utsätta våldsutsatta kvinnor för akut fara.",
-      "why_it_matters": "Systemet utgör en hörnsten i Sveriges moderniserade civila beredskap för snabb kris- och krigskommunikation till befolkningen.",
-      "category": "Sverige",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/lokalt/vast/sa-lat-vastsverige-nar-nya-larmsystemet-testades",
       "image_url": "",
       "date": "2026-12-08"
     },
@@ -120,16 +710,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
       "image_url": "",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "Vietnam satsar på Trump Tower för att blidka USA i tullstrid",
-      "summary": "I skuggan av hot om massiva amerikanska handelstullar har **Vietnam** godkänt planer på ett **Trump Tower** i Hanoi värt nära en miljard dollar. Projektet gynnar direkt den amerikanske presidentens familjebolag.",
-      "why_it_matters": "Agerandet illustrerar hur utländska stater använder kommersiella affärer med Trumps affärsimperium som en diplomatisk förhandlingsbricka.",
-      "category": "Ekonomi",
-      "source": "NYT > World News",
-      "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-vietnam-trump-01-kbtq/07int-vietnam-trump-01-kbtq-mediumSquareAt3X.jpg",
       "date": "2026-12-08"
     },
     {
@@ -403,16 +983,6 @@
       "date": "2026-12-08"
     },
     {
-      "title": "Nvidias hemliga avtal med Peking hjälpte kinesiska AI-labb att komma ikapp",
-      "summary": "Kinesiska **DeepSeek** uppger att de använde teknik från ett hemligt avtal mellan **Nvidia** och den kinesiska regeringen för att träna en gränsöverskridande språkmodell under 2024. Detta sätter nytt ljus på hur avancerade beräkningsresurser nått kinesiska forskare trots exportrestriktioner.",
-      "why_it_matters": "Avslöjandet visar att hårdvarurestriktioner kring frontier-modeller har kringgåtts på högsta nivå, vilket dramatiskt påverkar den globala maktbalansen inom AI-utveckling.",
-      "category": "AI-Hårdvara",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "image_url": "",
-      "date": "2026-12-08"
-    },
-    {
       "title": "TSMC investerar ytterligare 100 miljarder dollar i Arizona-fabriken",
       "summary": "Halvledarjätten **TSMC** utökar sin fabrikssatsning i Arizona med ytterligare 100 miljarder dollar för att möta den skenande efterfrågan på AI-kisel. Expansionen drivs av techjättarnas omättliga behov av nästa generations **acceleratorchip**.",
       "why_it_matters": "Säkrar en mer robust och geografiskt diversifierad leveranskedja för de mest avancerade noderna som krävs för frontier-modeller.",
@@ -453,16 +1023,6 @@
       "date": "2026-12-08"
     },
     {
-      "title": "Instinct och DoorDash inleder samarbete för agentstyrda leveranser",
-      "summary": "Ett nytt samarbete mellan Instinct och **DoorDash** syftar till att låta autonoma **AI-agenter** självständigt hantera och beställa matleveranser. Integrationen flyttar fram gränsen för hur intelligenta assistenter agerar i den fysiska ekonomin.",
-      "why_it_matters": "Markerar ett skifte från rent textbaserade LLM-assistenter till handlande agenter med befogenhet att genomföra finansiella och logistiska API-transaktioner.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "image_url": "",
-      "date": "2026-12-08"
-    },
-    {
       "title": "OpenAI anklagas för att begränsa oberoende säkerhetsutvärderare",
       "summary": "Ett pilotprogram hos **OpenAI** för att släppa in externa säkerhetsforskare möter kritik från ledningen för **Apollo Research**. Enligt uppgift begränsas insynen i de mest kapabla modellernas inre mekanismer och utvärderingsmiljöer.",
       "why_it_matters": "Oberoende modellutvärdering är en hörnsten i ramverk för AGI-säkerhet, och restriktioner riskerar att undergräva allmänhetens förtroende för industrins självreglering.",
@@ -470,36 +1030,6 @@
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
       "image_url": "",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "Cohere uppdaterar transkriberingsmodell och släpper Nano-version",
-      "summary": "**Cohere** har lanserat en uppdatering av sin öppna modell för taligenkänning samt introducerat en resurssnål **Nano-version**. Modellen har ett specialläge för att filtrera och rensa talspråk direkt vid diktering.",
-      "why_it_matters": "Optimerade lättviktsmodeller för lokal inferens minskar latens och driftskostnader för röststyrda system och multimodala gränssnitt.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "image_url": "",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "Meta slopar sekretessavtal för utbyggnad av AI-datacenter",
-      "summary": "**Meta** följer Microsoft och Amazon genom att avveckla sekretessavtal kopplade till sina massiva datacenterprojekt. Beslutet sker i skuggan av växande folkligt motstånd mot den extrema energi- och vattenförbrukning som krävs för **AI-infrastruktur**.",
-      "why_it_matters": "Ökad transparens kring beräkningskluster sätter press på techjättarnas miljöpåverkan när kluster för frontier-träning närmar sig gigawatt-skala.",
-      "category": "AI-Hårdvara",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
-      "image_url": "https://static01.nyt.com/images/2026/11/10/multimedia/10BIZ-META-NDA-1-tpwm/10BIZ-META-NDA-1-tpwm-mediumSquareAt3X.jpg",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "Kina kringgick sanktioner mot Nvidia-chip via datacenter i Sydostasien",
-      "summary": "En granskning visar att dussintals datacenter i Sydostasien, delvis uppbackade av amerikanskt kapital, har djupa kopplingar till Kina. Detta nätverk har gett kinesiska aktörer fjärråtkomst till avancerade **Nvidia**-chip trots gällande **exportkontroller**.",
-      "why_it_matters": "Visar de strukturella svagheterna i geografiska exportrestriktioner när molnbaserad beräkningskraft kan hyras och dirigeras globalt.",
-      "category": "AI-Hårdvara",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/04/multimedia/2026-11-17-se-asia-data-center-index/2026-11-17-se-asia-data-center-index-mediumSquareAt3X-v9.png",
       "date": "2026-12-08"
     },
     {
@@ -543,16 +1073,6 @@
       "date": "2026-12-08"
     },
     {
-      "title": "AI-startupen Anything lägger ner ett år efter 100-miljonersvärdering",
-      "summary": "Startupbolaget Anything, känt för sin plattform inom så kallad 'vibe-coding' med hjälp av **stora språkmodeller**, stänger ner sin tjänst och hänvisar kunderna till rivalen **Replit**. Nedläggningen sker bara ett år efter en värdering på 100 miljoner dollar.",
-      "why_it_matters": "Illustrerar den snabba konsolideringen inom AI-stödd mjukvaruutveckling där enkla gränssnitt ovanpå grundmodeller snabbt blir utkonkurrerade av vertikalt integrerade plattformar.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "image_url": "",
-      "date": "2026-12-08"
-    },
-    {
       "title": "VD för Pangram: Vår AI-detektor är inte ofelbar",
       "summary": "Max Spero, VD för analysbolaget Pangram, understryker att marknaden inte ska betrakta bolagets **AI-detektor** som ofelbar. Falska positiva utfall fortsätter att plåga branschen när **språkmodeller** blir allt mer skickliga på att efterlikna mänsklig variation.",
       "why_it_matters": "Bekräftar svårigheten med statistisk post-hoc-detektering och understryker behovet av kryptografiska vattenstämplar på modellnivå.",
@@ -589,16 +1109,6 @@
       "category": "Humanoid Robotik",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "image_url": "",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "Apple och Amazon lanserar bärbara AI-enheter som lyssnar dygnet runt",
-      "summary": "Nya konsumentprodukter från **Apple** och **Amazon** använder AI-modeller för att kontinuerligt avlyssna och sammanfatta användares vardagssamtal. Tester visar dock att den konstanta röstregistreringen väcker starkt obehag hos omgivningen och aktualiserar svåra integritetsfrågor.",
-      "why_it_matters": "Övergången från reaktiva röstassistenter till proaktiva, multimodala agenter ställer helt nya krav på lokal databehandling och integritetsskydd i realtid.",
-      "category": "Säkerhet & Etik",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html",
       "image_url": "",
       "date": "2026-12-08"
     },
@@ -930,16 +1440,6 @@
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-says/",
       "image_url": "",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "AI-leksaker fortsätter att säljas trots åtgärder för att skydda barn",
-      "summary": "Chattande plyschdjur drivna av **generativ AI** fortsätter att cirkulera på nätmarknader trots plattformarnas försök att rensa ut dem.",
-      "why_it_matters": "Visar på svårigheterna att reglera och säkerhetspröva konsumentprodukter med inbyggda AI-modeller riktade mot minderåriga.",
-      "category": "Säkerhet & Etik",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-ai-toy-debacle-1/03xp-ai-toy-debacle-1-mediumSquareAt3X.jpg",
       "date": "2026-12-07"
     },
     {
@@ -1360,16 +1860,6 @@
       "source": "SVT Nyheter",
       "url": "https://www.svt.se/nyheter/lokalt/ost/farre-minoritetsstyren-i-ostergotland-efter-valet",
       "image_url": "",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Nvidia medger interna brister och senarelägger delårsrapport",
-      "summary": "I ett nytt SEC-dokument varnar **Nvidia** för materiella svagheter i interna kontroller och hänvisar till problem med bolagsstyrningen i ledningen, mitt under pågående utredningar kring **chip-export**.",
-      "why_it_matters": "Som navet i hela den globala AI-infrastrukturen skapar redovisnings- och ledningsproblem hos Nvidia oro för hela sektorns stabilitet och leveranskedjor.",
-      "category": "AI-Hårdvara",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/04/multimedia/04jensen-huang-nvidia-live-missed-results1-gjpk/04jensen-huang-nvidia-live-missed-results1-gjpk-mediumSquareAt3X.jpg",
       "date": "2026-12-06"
     },
     {
