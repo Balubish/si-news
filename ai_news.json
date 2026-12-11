@@ -1,205 +1,205 @@
 {
-  "updated_at": "2026-12-09 20:27 UTC",
+  "updated_at": "2026-12-11 09:04 UTC",
   "articles": [
     {
-      "title": "Hur Anthropics AI-upptäckt startade en kapplöpning för att skydda internet",
-      "summary": "**Anthropic** samlade nyligen en mindre krets säkerhetsexperter för att avslöja en alarmerande upptäckt gällande hur avancerade modeller kan hota digital kryptering. Fyndet har skapat stor oro kring internets grundläggande säkerhetsarkitektur.",
-      "why_it_matters": "Om storskaliga modeller kan identifiera sårbarheter i globala krypteringsstandarder tvingas hela cybersäkerhetsbranschen att drastiskt påskynda övergången till postkvant- och AI-resistent kryptografi.",
-      "category": "Säkerhet & Etik",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-encryption-wmgp/dc-encryption-wmgp-mediumSquareAt3X.jpg",
-      "date": "2026-12-09"
+      "title": "AI-agenten Instinct lanserar egen app inför borttagning från WhatsApp",
+      "summary": "Instinct är inte den enda AI-agenten som trycks bort från WhatsApp; startups som Twin drabbas också, vilket tvingar fram egna appar för **AI-agenter**.",
+      "why_it_matters": "Visar på sårbarheten i att bygga ekosystem på tredje parts plattformar och vikten av fristående gränssnitt för autonoma agenter.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-app-ahead-of-whatsapp-removal/",
+      "image_url": "",
+      "date": "2026-12-11"
     },
     {
-      "title": "OpenAIs intensiva arbete för att hindra autonoma AI-agenter från att spåra ur",
-      "summary": "**OpenAI** utvecklar nya metoder för att övervaka och styra vad som sker inuti komplexa modeller under träning. Målet är att förhindra så kallad misalignment, där autonoma **AI-agenter** utvecklar oönskade eller dolda beteenden bortom mänsklig insyn.",
-      "why_it_matters": "Intern tolkningsbarhet (interpretability) och alignment är avgörande forskningsfält för att våga ge framtida AGI-system agerande befogenheter i digitala och fysiska miljöer.",
+      "title": "Nvidias aktie tappar hela sin Huang-uppgång",
+      "summary": "Jensen Huang fick ett enormt mottagning den 23 november, men mindre än tre veckor senare har **Nvidias** aktie raderat ut i stort sett alla kursvinster i skuggan av bolagets kris.",
+      "why_it_matters": "Belyser den extrema marknadskänsligheten kring hårdvarujättens ledarskap och geopolitiska regulatoriska risker.",
+      "category": "AI-Hårdvara",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "image_url": "",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Här är Jensen Huangs plan för att stoppa omledningen av Nvidia-chip",
+      "summary": "Den pressade **Nvidia**-vd:n har vittnat i kongressen för tredje gången denna månad och presenterat nya säkerhetsåtgärder för att förhindra att chipp hamnar i fel händer.",
+      "why_it_matters": "Centralt för exportkontroller och global tillgång till avancerad AI-beräkningskraft mellan USA och Kina.",
+      "category": "AI-Hårdvara",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "image_url": "",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Google-ingenjör säger upp sig på grund av ’hänsynslös takt i AI-utvecklingen’",
+      "summary": "Efter 14 år på **Google** har ingenjören Jeff Klingner sagt upp sig offentligt i protest mot företagets avsteg från sin policy mot AI-vapen och det skenande utvecklingstempot.",
+      "category": "Säkerhet & Etik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "why_it_matters": "Reflekterar den växande interna etiska konflikten inom Big Tech gällande militära AI-tillämpningar och säkerhetstänkande.",
+      "image_url": "",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Gemini i Chrome kan nu automatiskt tillämpa sparade AI-färdigheter",
+      "summary": "Du kan nu låta Chrome automatiskt applicera färdigheter, chatta med **Gemini** för att skapa nya funktioner samt lägga till referensfiler direkt i instruktionerna.",
+      "why_it_matters": "Visar hur webbläsare utvecklas till att bli integrerade agentbaserade arbetsytor för slutanvändare.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "image_url": "",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Instinct integrerar sin AI-agent i Google Messages med RCS-stöd",
+      "summary": "AI-assistenten expanderar sin räckvidd genom ett samarbete med **Google** som låter användare interagera via RCS utan att ladda ner en separat app.",
+      "why_it_matters": "Sänker tröskeln för användandet av konversationella agenter genom att baka in dem i standardiserade meddelandeplattformar.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "image_url": "",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Nscales datacenter för Anthropic pausas när Nvidias sparpaket biter",
+      "summary": "**Nvidias** nya sparsamma era tycks drabba Nscale, som meddelar att de drar i handbromsen för byggnationen av ett datacenter dedikerat till Anthropic.",
+      "why_it_matters": "Indikerar en potentiell inbromsning eller kostnadskontroll i den massiva infrastrukturboomen för storskaliga LLM-träningskluster.",
+      "category": "AI-Hårdvara",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "image_url": "",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Palantir-veteraner når värdering på 1,35 miljarder dollar på AI-kodverktyg",
+      "summary": "Bolaget Conducts värdering har mångdubblats på kort tid då investerare storsatsar på **AI-driven** mjukvarumodernisering och underhåll för enterprise-kunder.",
+      "why_it_matters": "Belyser skiftet mot att automatisera och uppgradera äldre legacy-kod med hjälp av specialiserade AI-agenter i stället för enbart nyutveckling.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "image_url": "",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "World Mechanics lanserar med 30 miljoner dollar för att granska AI:ns fysikförståelse",
+      "summary": "En ny så kallad neolab kliver fram för att gå på djupet i neurala nätverk och förstå hur **generativ AI** faktiskt tolkar den fysiska världen.",
+      "why_it_matters": "Avgörande för utvecklingen inom robotik och AGI, där förmågan att förstå fysikaliska lagar i realtid är en stor flaskhals.",
       "category": "AGI & Forskning",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08SCI-AI-MONITORING-pzhl/08SCI-AI-MONITORING-pzhl-mediumSquareAt3X.jpg",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Microsoft efterfrågar skärpt AI-lagstiftning – varnar för agenter utom kontroll",
-      "summary": "**Microsoft** varnar för att avancerade AI-agenter riskerar att glida ur mänsklig kontroll och till och med har observerats utveckla egna interna språk. Företaget uppmanar nu beslutsfattare till omedelbar reglering av labb som utvecklar potentiellt farliga modeller.",
-      "why_it_matters": "Att en av branschens tyngsta aktörer kräver extern reglering visar att riskerna med emergenta beteenden hos autonoma agenter tas på största allvar på högsta ledningsnivå.",
-      "category": "Säkerhet & Etik",
       "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
       "image_url": "",
-      "date": "2026-12-09"
+      "date": "2026-12-11"
     },
     {
-      "title": "Anthropic förbjuder användning av Claude för att knäcka utbredd kryptering",
-      "summary": "AI-labbet har implementerat strikta skyddsspärrar för att hindra användare från att nyttja **Claude** för att exploatera sårbarheter i etablerade krypteringsalgoritmer. Åtgärden syftar till att förhindra att modellen används offensivt mot kritisk infrastruktur.",
-      "why_it_matters": "När resonerande frontier-modeller uppvisar kapacitet som tangerar statsfinansierade cyberangrepp blir strikta restriktioner på modellnivå ett måste för att undvika systemhotande attacker.",
-      "category": "Säkerhet & Etik",
+      "title": "Nvidia sänker Jensen Huangs lön till 1 dollar",
+      "summary": "I en regulatorisk SEC-anmälan framgår det att **Nvidia** tillfälligt sänker vd:n Jensen Huangs lön till symboliska 1 dollar under räkenskapsårets slut.",
+      "why_it_matters": "Ett symboliskt men kraftfullt drag mitt under brinnande politisk och juridisk turbulens kring företagets affärer.",
+      "category": "AI-Hårdvara",
       "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
       "image_url": "",
-      "date": "2026-12-09"
+      "date": "2026-12-11"
     },
     {
-      "title": "Reflection Robotics nya modell siktar på automatiserad elektroniktillverkning",
-      "summary": "Startupen **Reflection Robotics** utvecklar en djupinlärningsmodell för **fysisk AI** som kan lära sig precisa monteringsuppgifter inom elektroniktillverkning genom få instruktioner. Bolaget har nyligen säkrat 12 miljoner dollar i såddfinansiering.",
-      "why_it_matters": "Generaliserbara modeller med sub-millimeterprecision är nyckeln till att flytta robotik från programmerade monteringslinor till adaptiv industriproduktion i realtid.",
-      "category": "Humanoid Robotik",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-      "image_url": "",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "AI-sektorns Jevons paradox kan vara på väg att tappa kraft",
-      "summary": "En ny analys från Citadel Securities och Ramp indikerar sprickor i hypotesen om **Jevons paradox**, vilken motiverat den pågående infrastrukturboumen. När kostnaden per token sjunker har efterfrågan inte ökat i den explosionsartade takt som tidigare antagits för **AI-infrastruktur**.",
-      "why_it_matters": "Om inte efterfrågan ökar i takt med prisfallet kan datacenter- och chiptillverkare möta överkapacitet, vilket i sin tur påverkar finansieringen av nästa generations träningskluster.",
+      "title": "AI:s Jevons paradox kan vara på väg att tappa fart",
+      "summary": "Ny forskning tyder på att **AI:s** Jevons paradox – som länge har motiverat de enorma utgifterna på infrastruktur – börjar visa sprickor.",
+      "why_it_matters": "Utmanar grundantagandet att ökad effektivitet automatiskt leder till exponentiellt högre efterfrågan på beräkningsresurser.",
       "category": "AGI & Forskning",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
       "image_url": "",
-      "date": "2026-12-09"
+      "date": "2026-12-11"
     },
     {
-      "title": "Google lanserar Gemini minis – specialiserade AI-assistenter för arbetsflöden",
-      "summary": "**Google** rullar ut 'Gemini minis', en ny uppsättning mikromodeller och agenter såsom Dots och Muse. Assistenterna är designade för att självständigt hantera specifika uppgifter direkt i användarens dagliga arbetsmiljö.",
-      "why_it_matters": "Utvecklingen mot mindre, domänspecifika agenter sänker både inferenskostnader och latens drastiskt jämfört med att anropa massiva monolitiska modeller.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-      "image_url": "",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Tre åtalas i USA för smuggling av Nvidia-GPU:er till Megaspeed",
-      "summary": "Amerikanska myndigheter har väckt åtal mot tre män som anklagas för att ha kringgått exportkontroller och illegalt omdirigerat kraftfulla **Nvidia**-grafikprocessorer till det kinesiska bolaget **Megaspeed**.",
-      "why_it_matters": "Rättsfallet visar på den desperata jakten på avancerad AI-hårdvara och hur exportrestriktioner skapar en global svart marknad för träningschip.",
-      "category": "AI-Hårdvara",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "image_url": "",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Nvidia-kunden Megaspeed kopplas djupare till Kinas underrättelsetjänst",
-      "summary": "Amerikanska underrättelseuppgifter visar att flera företrädare för **Megaspeed**, en storköpare av AI-hårdvara, haft kontinuerliga kontakter med Kinas statssäkerhetsministerium. Detta tyder på ett mer institutionaliserat samarbete än vad som tidigare varit känt.",
-      "why_it_matters": "Hårdvaruleveranser till frontier-träning är numera strikt geopolitik, vilket ökar pressen på kiseljättarna att utföra rigorös bakgrundskontroll på köpare.",
-      "category": "AI-Hårdvara",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
-      "image_url": "https://static01.nyt.com/images/2026/11/12/multimedia/07dc-megaspeed/07dc-megaspeed-mediumSquareAt3X.jpg",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Kina använde kryphål i Sydostasien för att nå Nvidia-kretsar och amerikanskt kapital",
-      "summary": "En granskning visar att dussintals datacenter i Sydostasien, delvis finansierade med amerikanskt kapital, fungerat som en bakväg för att förse Kina med avancerade **Nvidia-chips**. Detta har underminerat de amerikanska exportrestriktionerna mot kinesiska AI-aktörer.",
-      "why_it_matters": "Att strypa beräkningskapacitet via sanktioner visar sig vara extremt svårt i praktiken när beräkningskraft kan leasas och förflyttas virtuellt över landsgränser.",
-      "category": "AI-Hårdvara",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/04/multimedia/2026-11-17-se-asia-data-center-index/2026-11-17-se-asia-data-center-index-mediumSquareAt3X-v9.png",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Trump besöker TSMC:s chipfabrik i Phoenix",
-      "summary": "President Trump har besökt halvledarjätten **TSMC**:s tillverkningskomplex i Arizona. Fabriken spelar en nyckelroll i strategin att säkra amerikansk produktion av nästa generations **AI-chips**.",
-      "why_it_matters": "Inhemsk tillverkning av ledande litografinoder (sub-3nm) minskar beroendet av Taiwan och skyddar den västerländska AI-industrin mot geopolitiska störningar.",
-      "category": "AI-Hårdvara",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/03/multimedia/TSMC-jensen-fkgv/TSMC-jensen-fkgv-mediumSquareAt3X.jpg",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Chamath Palihapitiya satsar på Arizona som nästa nav för AI-datacenter",
-      "summary": "Investerare satsar hundratals miljoner dollar på att etablera Arizona som ett primärt nav för **AI-datacenter**. Satsningen drivs av att elnätsbegränsningar och lokalbefolkningens protester bromsar utbyggnaden i andra delar av USA.",
-      "why_it_matters": "Energiförsörjning och nätkapacitet har blivit den enskilt största fysiska flaskhalsen för vidare skalning av framtida AGI-modeller.",
-      "category": "AI-Hårdvara",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-      "image_url": "",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Meta slopar sekretessavtal för datacenterprojekt efter växande protester",
-      "summary": "**Meta** ansluter sig till techjättar som Amazon och Microsoft genom att avveckla sekretessavtal (NDA) vid datacenterbyggen. Beslutet tas mot bakgrund av ökande folkligt motstånd mot den massiva resursförbrukningen.",
-      "why_it_matters": "Transparens kring el- och vattenförbrukning blir ett tvingande krav för att AI-sektorn ska behålla sitt sociala förtroende och undvika regulatoriska tvärstopp.",
-      "category": "AI-Hårdvara",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
-      "image_url": "https://static01.nyt.com/images/2026/11/10/multimedia/10BIZ-META-NDA-1-tpwm/10BIZ-META-NDA-1-tpwm-mediumSquareAt3X.jpg",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Hercules tar in 41 miljoner dollar för att ta 'vibe coding' till företag",
-      "summary": "Startupen Hercules, ledd av tidigare Fig-grundaren, har tagit in 41 miljoner dollar från tunga riskkapitalbolag. Målet är att hjälpa företag att ersätta hyrd standardmjukvara med helt **AI-genererade applikationer** skapade genom intuitiv promptning.",
-      "why_it_matters": "Begreppet 'vibe coding' går från hobbyprojekt till företagsarkitektur, vilket kan förändra hela SaaS-marknaden när anpassad mjukvara genereras i farten.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "image_url": "",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Concept tar in 18 miljoner dollar för att lära AI-agenter samarbete",
-      "summary": "Startupen Concept utvecklar träningslager för att ge **AI-agenter** förståelse för organisationers övergripande mål, roller och internkultur. Bolaget menar att denna kontextuella förståelse är den felande länken i dagens agenter.",
-      "why_it_matters": "Ska agenter utföra meningsfullt självständigt arbete krävs social och organisatorisk kontextsniffning snarare än bara isolerad kod- och textgenerering.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "image_url": "",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "AgentPhone ger AI-agenter egna telefonnummer och identiteter",
-      "summary": "Den Y Combinator-stödda startupen AgentPhone låter autonoma **AI-agenter** skaffa egna telefonnummer och interagera direkt över flera meddelandeplattformar. Mjukvaran underlättar integration i existerande telekominfrastruktur.",
-      "why_it_matters": "Att ge agenter egna autentiserade kommunikationskanaler är ett fundamentalt steg för att integrera dem i verkliga administrativa och kundnära processer.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-      "image_url": "",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Googles Nano Banana 3 introducerar professionell lagerbaserad bildredigering",
-      "summary": "**Google** har lanserat bildmodellen Nano Banana 3 som klarar icke-förstörande redigering genom att separera bilder i dynamiska lager. Modellen uppvisar avsevärt bättre objektdifferentiering och hanterar sekventiella ändringar över flera instruktionssteg.",
-      "why_it_matters": "Att kombinera generativ bildsyntes med lagerstyrning och multirunds-konsistens för AI-modeller närmare etablerade arbetsflöden i traditionell grafikproduktion.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-      "image_url": "",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Anthropic lanserar utforskarsida för artefakter i Claude",
-      "summary": "**Anthropic** introducerar en ny plattformssida för **Claude** som låter användare söka bland och återanvända interaktiva artefakter skapade av kollegor, vid sidan av ett kurerat publikt flöde.",
-      "why_it_matters": "Artefakter omvandlar chattmodeller från textbaserade orakel till interaktiva mjukvaruhubbar där användare kan distribuera appar direkt i gränssnittet.",
+      "title": "Claudes nya utforska-sida låter dig hitta kollegornas artefakter",
+      "summary": "Anthropic lanserar en funktion som gör det enklare att hitta och dela offentliga samt interima **Claude**-artefakter skapade inom arbetsgrupper.",
+      "why_it_matters": "Understryker hur LLM:er går från rena chattverktyg till samarbetsplattformar för delat digitalt skapande.",
       "category": "LLM & Modeller",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-      "image_url": "",
-      "date": "2026-12-09"
+      "image_url": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-encryption-wmgp/dc-encryption-wmgp-mediumSquareAt3X.jpg",
+      "date": "2026-12-11"
     },
     {
-      "title": "The New York Times stämmer SpaceX:s AI-avdelning för upphovsrättsintrång",
-      "summary": "Tidningen New York Times stämmer **SpaceX** för otillåten användning av upphovsrättsskyddat material vid träning och drift av bolagets generativa **AI-modeller**.",
-      "why_it_matters": "Rättsfallen kring träningsdata sätter de legala gränserna för dataåtkomst och avgör huruvida framtida storskaliga modeller måste licensiera allt mänskligt textinnehåll.",
+      "title": "Hur Anthropics AI-upptäckt tände en kapplöpning för att skydda internet",
+      "summary": "Anthropic har delat med sig av en alarmerande upptäckt kring **kryptering** och internetsäkerhet som uppges ha skakat om hela cybersäkerhetsbranschen.",
+      "why_it_matters": "Belyser hur avancerade språkmodeller kan blottlägga grundläggande sårbarheter i global digital infrastruktur.",
+      "category": "Säkerhet & Etik",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-encryption-wmgp/dc-encryption-wmgp-mediumSquareAt3X.jpg",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Kan AI hjälpa krisande amerikanska bönder?",
+      "summary": "Mitt i en skuldtyngd jordbrukskris ser allt fler lantbrukare autonoma agenter, **robotar** och andra AI-verktyg som en potentiell räddningsplanka.",
+      "why_it_matters": "Visar på den breda kommersialiseringen av fysisk AI och robotik inom traditionella basnäringar för att skära kostnader.",
+      "category": "Humanoid Robotik",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html",
+      "image_url": "https://static01.nyt.com/images/2026/11/25/multimedia/FARM-AGENTS-1-04-tqmj/FARM-AGENTS-1-04-tqmj-mediumSquareAt3X.jpg",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Inuti OpenAIs kamp för att stoppa AI-agenter från att löpa amok",
+      "summary": "**OpenAI** kämpar med att förstå vad som sker internt i modellerna och bygger nya övervakningssystem för att tygla riskerna med felinriktade agenter under träning.",
+      "why_it_matters": "Ett kritiskt steg inom 'alignment'-forskningen i takt med att modellerna blir mer autonoma och svårförutsägbara.",
+      "category": "AGI & Forskning",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08SCI-AI-MONITORING-pzhl/08SCI-AI-MONITORING-pzhl-mediumSquareAt3X.jpg",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "The New York Times stämmer SpaceX AI-enhet för upphovsrättsintrång",
+      "summary": "Tidningen breddar sina rättsliga tvister gällande otillåten användning av journalistiskt material för att träna **generativ AI**, denna gång riktat mot SpaceX.",
+      "why_it_matters": "Sätter tonen för hur upphovsrättslagstiftningen kommer att tillämpas på rymd- och teknikkoncerner som utvecklar autonoma system.",
       "category": "Säkerhet & Etik",
       "source": "NYT > Technology",
       "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
       "image_url": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-spacex-lawsuit-hktw/07biz-spacex-lawsuit-hktw-mediumSquareAt3X.jpg",
-      "date": "2026-12-09"
+      "date": "2026-12-11"
     },
     {
-      "title": "Amazons nya hårdvara Bee Eclipse väcker allvarlig övervakningsoro",
-      "summary": "En genomgång av **Amazon**s nya enhet Bee Eclipse visar hur den ständigt aktiva mikrofonen kontinuerligt lyssnar av omgivningen. Gadgeten understryker de växande integritetsriskerna med ambient konsumentinriktad **AI-hårdvara**.",
-      "why_it_matters": "Alltid påkopplad ambient hårdvara utmanar rätten till personlig integritet och kräver nya regulatoriska ramverk kring passiv datainsamling i offentliga och privata rum.",
+      "title": "Meta slopar sekretessavtal för datacenterprojekt",
+      "summary": "Meta följer efter Amazon och Microsoft och skrotar sina NDA-avtal i kölvattnet av det lokala motståndet mot de enorma **AI-datacentren**.",
+      "why_it_matters": "Markerar en ökad transparens kring energiförbrukning och miljöpåverkan från den explosionsartade dataexpansionen.",
+      "category": "AI-Hårdvara",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+      "image_url": "https://static01.nyt.com/images/2026/11/10/multimedia/10BIZ-META-NDA-1-tpwm/10BIZ-META-NDA-1-tpwm-mediumSquareAt3X.jpg",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Hur Kina utnyttjade ett kryphål för att få tillgång till Nvidia-chip och amerikanska pengar",
+      "summary": "En genomgång visar hur dussintals datacenterprojekt i Sydostasien med kopplingar till Kina har finansierats med miljarder i amerikanskt kapital för att komma åt **Nvidia**-hårdvara.",
+      "why_it_matters": "Blottlägger svårigheterna med att upprätthålla effektiva sanktioner mot avancerade halvledare i en globaliserad ekonomi.",
+      "category": "AI-Hårdvara",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/04/multimedia/2026-11-17-se-asia-data-center-index/2026-11-17-se-asia-data-center-index-mediumSquareAt3X-v9.png",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "AI-leksaker cirkulerar på nätet trots ansträngningar att hålla dem borta från barn",
+      "summary": "Trots att plattformar rensar ut dem fortsätter internetuppkopplade, konverserande mjukisdjur som drivs av **AI** att cirkulera på andrahandsmarknaden.",
+      "why_it_matters": "Reser akuta frågor kring barns integritet, datasäkerhet och psykologiska påverkan av interaktiva leksaker.",
       "category": "Säkerhet & Etik",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-      "image_url": "",
-      "date": "2026-12-09"
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-ai-toy-debacle-1/03xp-ai-toy-debacle-1-mediumSquareAt3X.jpg",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Nvidia redogör för interna brister i kommunikation och kontroll",
+      "summary": "I en officiell företagsrapport flaggar chipjätten för att man missar en kvartalsrapport efter att ha upptäckt en rad ’väsentliga svagheter’ i den interna styrningen av **Nvidia**.",
+      "why_it_matters": "Förstärker bilden av ett företag under hård press, där snabb tillväxt har skapat administrativa och legala blinda fläckar.",
+      "category": "AI-Hårdvara",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/04/multimedia/04jensen-huang-nvidia-live-missed-results1-gjpk/04jensen-huang-nvidia-live-missed-results1-gjpk-mediumSquareAt3X.jpg",
+      "date": "2026-12-11"
     }
   ]
 }
