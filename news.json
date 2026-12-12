@@ -1,410 +1,310 @@
 {
-  "updated_at": "2026-12-11 09:04 UTC",
+  "updated_at": "2026-12-12 05:40 UTC",
   "executive_briefing": [
-    "Historiskt maktskifte i Israel då Gadi Eisenkot ersätter Benjamin Netanyahu som premiärminister i spetsen för en bred koalitionsregering.",
-    "Australien skakas av omfattande cyberangrepp mot bankväsende och infrastruktur, vilket lyfter cybersäkerhet till högsta politiska nivå.",
-    "Rysslands president Vladimir Putin trappar upp krigsretoriken med nya kärnvapenvarningar mot Europa under sin årliga maratonpresskonferens."
+    "Rysslands president Vladimir Putin och USA:s president Donald Trump har presenterat planer på en tillfällig vapenvila i Ukraina över jul och nyår, samtidigt som Ryssland genomfört dödliga attacker mot civila mål och militära ledare i Kiev.",
+    "Maktskifte i Israel då tidigare militärchefen Gadi Eisenkot tillträder som ny premiärminister i en bred koalitionsregering som petat Benjamin Netanyahu från makten.",
+    "Ett allvarligt säkerhetshål i gränskontrollsystem har avslöjats där pass- och visumuppgifter för världsledare och kungligheter som prins Harry och Bill Gates läckt ut."
   ],
   "articles": [
     {
-      "title": "Gadi Eisenkot tar över som Israels premiärminister – Netanyahu petad",
-      "summary": "Tidigare överbefälhavaren **Gadi Eisenkot** har bildat en historiskt bred minoritetskoalition och avsatt Benjamin Netanyahu. Regeringsskiftet väntas få stora konsekvenser för Gazapolitiken, internationella relationer och Israels inrikespolitiska stabilitet.",
-      "why_it_matters": "Detta markerar slutet på Netanyahus långa era vid makten och kan förändra dynamiken kring kriget i Gaza samt relationerna med omvärlden.",
+      "title": "Trump och Putin utlyser tillfällig vapenvila i Ukraina över helgerna",
+      "summary": "Donald Trump och Vladimir Putin har kommit överens om en **tillfällig vapenvila** och ett omfattande fångutbyte under jul- och nyårshelgerna. Ukrainas president **Volodymyr Zelenskyj** uppger att även Ukraina stöder initiativet till eldupphör.",
+      "why_it_matters": "Ett eldupphör, om det håller, innebär den första formella pausen i striderna sedan invasionen inleddes och kan bana väg för fortsatta fredssamtal.",
       "category": "Världen",
       "source": "NYT > World News",
-      "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-israel-vote-leadall-vzcl/10int-israel-vote-leadall-vzcl-mediumSquareAt3X.jpg",
-      "date": "2026-12-11"
+      "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-putin-trump-jhkl/11int-putin-trump-jhkl-mediumSquareAt3X.jpg",
+      "date": "2026-12-12"
     },
     {
-      "title": "Australien under hård press efter omfattande våg av cyberattacker",
-      "summary": "Australiens premiärminister **Anthony Albanese** meddelar att han kommer att ta upp hotet från **cyberattacker** med techledare under det kommande G20-toppmötet. Angreppen har slagit brett mot banker, detaljhandel och offentlig förvaltning.",
-      "why_it_matters": "Angreppen visar hur sårbara moderna samhällskritiska system är och väcker global debatt om cybersäkerhet kopplat till AI.",
+      "title": "Dödliga attacker i Ukraina och misstänkt bilbomb i Kiev",
+      "summary": "Minst 29 människor har dödats i ryska anfall mot bland annat bussar i Ukraina, samtidigt som en **bilbomb i Kiev** krävde fyra människors liv, däribland tre höga militära profiler. President **Zelenskyj** fördömer dåden som vansinniga sabotageattacker.",
+      "why_it_matters": "Bilbomben inne i huvudstaden visar på en potentiellt ny taktisk eskaleringsnivå från rysk sida djupt bakom frontlinjen.",
+      "category": "Världen",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-ukraine-car-bomb-wbgp/11int-ukraine-car-bomb-wbgp-mediumSquareAt3X-v3.jpg",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Gadi Eisenkot tillträder som Israels nye premiärminister",
+      "summary": "Israels förre militärchef **Gadi Eisenkot** har svurits in som landets premiärminister i spetsen för en bred koalitionsregering. Samtidigt svär den avsatte ledaren **Benjamin Netanyahu** att fortsätta striden mot den nya regeringen.",
+      "why_it_matters": "Maktskiftet markerar slutet på Netanyahus långa dominans och väntas medföra snabba kursändringar i landets inrikes- och säkerhetspolitik.",
+      "category": "Världen",
+      "source": "NYT > World News",
+      "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-israel-eisenkot-issues-01-kwft/11int-israel-eisenkot-issues-01-kwft-mediumSquareAt3X.jpg",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Säkerhetsläcka exponerar passuppgifter för världsledare och kungligheter",
+      "summary": "En säkerhetsforskare har avslöjat allvarliga sårbarheter i sex länders migrationssystem som möjliggjort åtkomst till miljontals personuppgifter. Bland de drabbade finns **prins Harry**, **Bill Gates** samt flera nuvarande och tidigare statschefer.",
+      "why_it_matters": "Dataintrånget visar på akuta svagheter i internationella gränskontrollsystem och medför betydande säkerhetsrisker för högt uppsatta personer.",
+      "category": "Teknik",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-passports-tgwk/11xp-passports-tgwk-mediumSquareAt3X.jpg",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Putin stärker militären vid Östersjön – stödjer sig på falskt dokument",
+      "summary": "I sin årliga frågestund meddelade Vladimir Putin en kraftig upprustning av enklaven **Kaliningrad** under förevändning att Europa planerar att annektera området. Granskningar visar dock att de bevis och dokument som **Putin** åberopat är helt förfalskade.",
+      "why_it_matters": "En ökad rysk militär närvaro i Kaliningrad höjer spänningsläget i Sveriges omedelbara närområde i Östersjöregionen.",
+      "category": "Världen",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/utrikes/putin-satsar-militart-vid-ostersjon-hanvisar-till-fejkat-dokument",
+      "image_url": "",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "USA ökar trycket mot Kuba mitt under eskalerande energikris",
+      "summary": "Washington trappar upp sanktionerna och blockaden mot Havanna samtidigt som Trumpadministrationen uppmanar **Kubas ledning** att gå i exil. Den strypta oljeimporten har lett till akuta **strömavbrott** och en humanitär kris på ön.",
+      "why_it_matters": "Blockaden kan driva Kuba mot fullständig ekonomisk kollaps och utlösa en ny massiv migrationsvåg i Karibien.",
+      "category": "Världen",
+      "source": "NYT > World News",
+      "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-cuba-intel-qmbw/10dc-cuba-intel-qmbw-mediumSquareAt3X.jpg",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Ebba Busch riktar hård kritik mot Säpo efter intrång i hemmet",
+      "summary": "Efter att en obehörig man lyckats ta sig in i bostaden hos KD-ledaren **Ebba Busch** kritiserar hon nu öppet Säkerhetspolisen för bristande skyddsåtgärder. Analytiker menar att incidenten väcker allvarliga frågor kring **personskyddet** för ledande politiker.",
+      "why_it_matters": "Kritiken mot Säkerhetspolisen från ett statsråd är ytterst ovanlig och belyser sårbarheter i skyddet av rikets ledning.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/inrikes/politikreportern-efter-buschs-sapokritik-bagaren-rann-over",
+      "image_url": "",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Allvarliga fel i journalsystemet Cosmic upptäckta i Region Sörmland",
+      "summary": "En allvarlig brist har uppdagats i vårdens dikteringssystem **Cosmic** där ord faller bort eller förvrängs, exempelvis har formuleringen 'inga tecken på tumör' blivit 'tecken på tumör'. Chefläkare **Maria Björnstedt Bennermo** understryker patientsäkerhetsrisken.",
+      "why_it_matters": "Systemfel i journalföringen innebär en direkt fara för felbehandlingar och ställer tillitsproblem för vårdens IT-infrastruktur.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/sormland/lakaren-allvarliga-fel-med-anteckningar-i-cosmic-sormland-drabbat",
+      "image_url": "",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "USA:s senat godkänner budgetpaket och avvärjer nedstängning",
+      "summary": "Den amerikanska senaten har röstat igenom en ny **finansieringslag** som säkrar statens verksamhet och stoppar en hotande 'shutdown'. Förslaget har nu skickats vidare till **Donald Trump** för att undertecknas.",
+      "why_it_matters": "Ett budgethaveri i Washington undviks, vilket stabiliserar marknaderna och säkerställer statliga löneutbetalningar inför helgerna.",
+      "category": "Ekonomi",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Högerextrema AfD bildar sin första delstatsregering i Tyskland",
+      "summary": "För första gången sedan 1945 har **Alternative für Deutschland** tagit regeringsmakten i en tysk delstat. Partiet har presenterat en helmanlig ministeruppsättning som väckt starka reaktioner och **politiska protester** i landet.",
+      "why_it_matters": "Detta bryter det mångåriga tabut mot samarbete med ytterhögern och ritar om den politiska maktbalansen i Förbundsrepubliken.",
+      "category": "Världen",
+      "source": "NYT > World News",
+      "url": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-germany-1-tfbw/11int-germany-1-tfbw-mediumSquareAt3X.jpg",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Dödsskjutning vid moské i Milwaukee rubriceras som hatbrott",
+      "summary": "En person dödades i ett riktat attentat mot det muslimska samfundet vid en moské i **Milwaukee**. Den 19-årige gärningsmannen bar kroppsskydd försett med ett **hakkors** och sköts till döds av en beväpnad civilperson.",
+      "why_it_matters": "Dådet belyser det växande hotet från högerextrem våldsbejakande extremism riktad mot religiösa minoriteter i USA.",
+      "category": "Världen",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Hopp om dämpade elpriser inför julhelgen efter prischock i söder",
+      "summary": "Efter en period med extrema pristoppar i södra Sverige väntas viss lättnad då **Ringhals 4** återstartar i helgen. Lägre industriell elanvändning under julen kan dämpa trycket, även om en kommande **köldknäpp** utgör en riskfaktor.",
+      "why_it_matters": "Elpriserna påverkar hushållens ekonomi och industrins konkurrenskraft kraftigt under vintermånaderna.",
+      "category": "Ekonomi",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/inrikes/sa-kan-elpriset-bli-till-jul-forbi-de-dyraste-tiderna",
+      "image_url": "",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Olof Mellberg tar över som förbundskapten för U21-landslaget",
+      "summary": "Den tidigare landslagsikonen **Olof Mellberg** har utsetts till ny tränare för Sveriges herrlandslag i U21-fotboll. Mellberg tar över laget inför de förberedande samlingarna i **mars**.",
+      "why_it_matters": "Utnämningen är en central del i Svenska Fotbollförbundets satsning på återväxten till A-landslaget.",
+      "category": "Sport",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/sport/fotboll/olof-mellberg-tar-over-u21-landslaget",
+      "image_url": "",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Man hittad död efter brand i Kungsängen – en gripen för mord",
+      "summary": "En man påträffades avliden i samband med en lägenhetsbrand i **Kungsängen** nordväst om Stockholm under fredagskvällen. Polisen har gripit en misstänkt person och händelsen utreds som **mord** och mordbrand.",
+      "why_it_matters": "Händelsen ingår i en oroande trend av grova våldsbrott i Stockholmsregionen som kräver snabba polisiära utredningsresurser.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/stockholm/misstankt-mordbrand-i-kungsangen-en-gripen",
+      "image_url": "",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Åklagare ser liten chans för prövning av Brattåsmordet i HD",
+      "summary": "Senior åklagare **Hanna Flordal** bedömer att Högsta domstolen inte kommer att pröva det uppmärksammade dubbelmordet i **Brattås** från 2005. Detta efter att hovrätten nyligen frikände den mordåtalade mannen i brist på prejudicerande rättsfrågor.",
+      "why_it_matters": "Ett av Sveriges mest omtalade kalla fall ser därmed ut att förbli juridiskt olöst för de anhöriga.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/vasternorrland/brattasaklagaren-kan-inte-se-att-hd-tar-upp-malet-for-provning",
+      "image_url": "",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Australien drabbat av massiva cyberattacker var sjätte minut",
+      "summary": "Australiens myndigheter larmar om att landet träffas av en **cyberattack** var sjätte minut, många med koppling till avancerade AI-verktyg. Premiärminister **Anthony Albanese** avser att ta upp hotet med internationella teknikledare under G20-mötet.",
+      "why_it_matters": "Angreppen belyser hur artificiell intelligens sänker tröskeln för storskaligt sabotage mot kritisk nationell infrastruktur.",
       "category": "Teknik",
       "source": "NYT > World News",
       "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
       "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-oz-hack-pwmq/11int-oz-hack-pwmq-mediumSquareAt3X.jpg",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
-      "title": "Putin varnar Europa med kärnvapenretorik under presskonferens",
-      "summary": "Rysslands president **Vladimir Putin** hävdar att en rysk seger i östra Ukraina är oundviklig och riktar skarpa varningar till europeiska länder. Han understryker riskerna för ett bredare **krig** om stödet till Kiev fortsätter.",
-      "why_it_matters": "Uttalandena signalerar att Moskva inte har några intentioner att trappa ned konflikten utan fortsätter med eskalationshot mot väst.",
-      "category": "Världen",
-      "source": "NYT > World News",
-      "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-putin-news-conference-gqht/10int-putin-news-conference-gqht-mediumSquareAt3X.jpg",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Ursula von der Leyen ställer inte upp för en tredje mandatperiod",
-      "summary": "EU-kommissionens ordförande **Ursula von der Leyen** har meddelat att hon lämnar sitt uppdrag efter innevarande mandatperiod. Beslutet öppnar upp för ett intensivt politiskt **maktspel** inom unionens ledning.",
-      "why_it_matters": "Hennes avgång kommer att rita om den politiska maktbalansen i Bryssel under en mycket utmanande geopolitisk period.",
-      "category": "Världen",
-      "source": "NYT > World News",
-      "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-vonderleyen-1-zcqb/10int-vonderleyen-1-zcqb-mediumSquareAt3X.jpg",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Xi Jinping förbereder möte med Trump i Miami för att dämpa spänningar",
-      "summary": "Kinas ledare **Xi Jinping** reser till Miami för samtal med USA:s president. Pekings strategi uppges vara att etablera en pragmatisk dialog direkt med **Trump** för att undvika akuta handels- och säkerhetskonflikter.",
-      "why_it_matters": "Mötet mellan världens två största ekonomier sätter tonen för global handel, tullnivåer och säkerhetspolitik de kommande åren.",
-      "category": "Världen",
-      "source": "NYT > World News",
-      "url": "https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-china-us-diplo-htzj/12int-china-us-diplo-htzj-mediumSquareAt3X.jpg",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Kanada bygger upp sin första externa underrättelsetjänst",
-      "summary": "Kanada har hittills förlitat sig helt på allierades underrättelser men bygger nu upp en egen organisation för **utrikes spionage**. Premiärminister Mark Carney motiverar satsningen med ett förändrat **geopolitiskt läge** och svalare relationer till USA.",
-      "why_it_matters": "Det är en historisk omsvängning för Kanadas nationella säkerhet som tidigare varit den enda G7-nationen utan civil spiontjänst utomlands.",
-      "category": "Världen",
-      "source": "NYT > World News",
-      "url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/10/world/10int-canada-intelligence/10int-canada-intelligence-mediumSquareAt3X.jpg",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Droner i Svarta havet drabbar civila handelsfartyg och prövar Nato",
-      "summary": "Minst 40 civila har dödats efter att drönarattacker spillt över i internationellt vatten i **Svarta havet**. Attackerna hotar den civila **sjöfarten** och sätter hård press på Nato att säkra handelsrutterna.",
-      "why_it_matters": "En spridning av kriget till civila farleder riskerar att dra försvarsalliansen Nato djupare in i konflikten.",
-      "category": "Världen",
-      "source": "NYT > World News",
-      "url": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
-      "image_url": "",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Dario Amodei utsedd till Time Person of the Year",
-      "summary": "Anthropic-chefen **Dario Amodei** har utsetts till årets person av Time Magazine. Utmärkelsen speglar hur snabbt **artificiell intelligens** har omformat samhällsdebatten, säkerhetspolitiken och ekonomin.",
-      "why_it_matters": "Valet belyser AI-sektorns enorma inflytande och växande etiska och existentiella frågeställningar kring teknologins makt.",
-      "category": "Teknik",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-      "image_url": "",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Nvidia stuvar om chipförsäljningen efter oro för smuggling till Kina",
-      "summary": "Nvidias vd **Jensen Huang** meddelar amerikanska kongressledamöter att bolaget förändrar sina försäljningsmodeller för avancerade **AI-chip**. Beskedet kommer sedan det avslöjats att komponenter trots sanktioner smugglats till Kina.",
-      "why_it_matters": "Halvledare är epicentrum i det teknologiska kalla kriget mellan Washington och Peking med stora konsekvenser för hela techsektorn.",
+      "title": "USA:s kontroll över Venezuela formaliseras via oljeavtal",
+      "summary": "Ett år efter gripandet av Venezuelas president kontrollerar USA stora delar av landets statliga beslut och **oljeintäkter**. Samtidigt belönas affärsmän som hjälpt till att avsätta regimen med lukrativa **miljardavtal** inom energisektorn.",
+      "why_it_matters": "Utvecklingen visar hur amerikansk maktprojicering förändrat hela den geopolitiska kartan och råvarumarknaden i Latinamerika.",
       "category": "Ekonomi",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "image_url": "",
-      "date": "2026-12-11"
+      "source": "NYT > World News",
+      "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-Venezuela-WTK-ljbg/11int-Venezuela-WTK-ljbg-mediumSquareAt3X.jpg",
+      "date": "2026-12-12"
     },
     {
-      "title": "Giorgia Meloni återknyter band till Europas ytterhöger",
-      "summary": "Italiens premiärminister **Giorgia Meloni** söker sig åter närmare partier som spanska Vox och franska Nationell samling. Efter en period av pragmatisk mittensökande anpassar hon sig nu till **högervågen** i Västeuropa.",
-      "why_it_matters": "Omgrupperingen kan försvaga sammanhållningen inom EU i frågor som migration, klimat och bistånd till Ukraina.",
+      "title": "Indiens premiärminister Modi möter tusentals anhängare i Kanada",
+      "summary": "Indiens premiärminister **Narendra Modi** inledde sitt första officiella besök i Kanada sedan 2015 med ett massmöte i Toronto. Resan syftar till att lappa ihop **diplomatiska relationer** och förhandla fram ett nytt bilateralt handelsavtal i Ottawa.",
+      "why_it_matters": "Besöket markerar ett försök till nystart efter år av frostiga diplomatiska förbindelser mellan Ottawa och New Delhi.",
       "category": "Världen",
       "source": "NYT > World News",
-      "url": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/11italy-meloni-01-pzql/11italy-meloni-01-pzql-mediumSquareAt3X.jpg",
-      "date": "2026-12-11"
+      "url": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-canada-rally-top-modi-01-ckjb/11int-canada-rally-top-modi-01-ckjb-mediumSquareAt3X.jpg",
+      "date": "2026-12-12"
     },
     {
-      "title": "Hårda sanktioner slår ut Irans hälso- och sjukvård",
-      "summary": "Omfattande ekonomiska sanktioner och maritim blockad från USA har lett till akut brist på livsviktiga mediciner och vacciner i **Iran**. Landets tidigare välfungerande **sjukvårdssystem** beskrivs nu befinna sig i fritt fall.",
-      "why_it_matters": "Den humanitära krisen ökar det inre trycket på Teheran och riskerar att leda till ytterligare regional instabilitet.",
-      "category": "Världen",
-      "source": "NYT > World News",
-      "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-iran-medical-01-gqjv/10int-iran-medical-01-gqjv-mediumSquareAt3X.jpg",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Ukrainsk attack mot ryska Taganrog kräver 14 dödsoffer",
-      "summary": "Minst 14 personer har dödats och nio saknas efter en ukrainsk robotattack mot hamnstaden **Taganrog** i sydvästra Ryssland. Lokala myndigheter rapporterar om omfattande förödelse efter anfallet mot **militär infrastruktur**.",
-      "why_it_matters": "Ukrainas förmåga att utföra djupa precisionsanfall inne i Ryssland fortsätter att utmana Moskvas försvarslinjer och flygskydd.",
+      "title": "Kanada bygger upp sin första civila underrättelsetjänst för utlandet",
+      "summary": "Kanada har i hemlighet påbörjat uppbyggnaden av en egen **utrikes underrättelsetjänst** likt CIA eller MI6. Landet har hittills varit det enda inom **G7** som förlitat sig helt på underrättelseutbyte via Five Eyes-alliansen.",
+      "why_it_matters": "Egen spionkapacitet ger Kanada större självständighet och anpassningsförmåga i ett alltmer fragmenterat geopolitiskt landskap.",
       "category": "Världen",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
       "image_url": "",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
-      "title": "Cyklonen Kaani slår mot Maldiverna efter förödelse i Sri Lanka",
-      "summary": "Maldiverna har utlyst nationellt **katastrofläge** när den kraftiga cyklonen Kaani drar in över öriket. Ovädret har redan orsakat massiva översvämningar och svåra skador i **Sri Lanka**.",
-      "why_it_matters": "Låglandsländer i Indiska oceanen drabbas allt hårdare av extrema väderfenomen orsakade av klimatförändringar.",
+      "title": "Tropisk cyklon lamslår Maldiverna efter katastrofala översvämningar på Sri Lanka",
+      "summary": "Maldiverna har utlyst nationellt nödläge i väntan på att cyklonen Kaani ska dra in med full kraft. Extremvädret har redan orsakat massiva **översvämningar** och materiella skador i **Sri Lanka**.",
+      "why_it_matters": "Låglandsländer i Indiska oceanen är extremt sårbara för klimatförändringarnas intensifierade tropiska stormar.",
       "category": "Klimat",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
       "image_url": "",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
-      "title": "Dansk tv-kanal anklagas för manipulation efter uppmärksammat bluffprogram",
-      "summary": "Komikern **Rasmus Wallbridge** lurades att tro att han medverkade i en dokumentärfilm i ett Truman Show-liknande format. En oberoende utredning slår nu fast att tv-bolaget utsatte honom för otillbörlig **påtryckning** och kränkande behandling.",
-      "why_it_matters": "Skandalen har utlöst en skarp etisk debatt i Norden om gränserna för underhållnings-tv och arbetsmiljö.",
-      "category": "Kultur",
-      "source": "NYT > World News",
-      "url": "https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-denmark-1-vwpl/10int-denmark-1-vwpl-mediumSquareAt3X.jpg",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Singapores flygplats hackad – 1,7 miljoner passagerares uppgifter läckta",
-      "summary": "Ett massivt dataintrång mot storflygplatsen **Changi** i Singapore har exponerat personuppgifter för 1,7 miljoner resenärer. Myndigheterna varnar nu drabbade passagerare för potentiella **bedrägeriförsök**.",
-      "why_it_matters": "Det är en av de allvarligaste säkerhetsincidenterna hittills mot en internationell knutpunkt för global luftfart.",
-      "category": "Teknik",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-      "image_url": "",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "USA bekräftar: FBI-chefen Kash Patel har besökt Moskva i hemlighet",
-      "summary": "USA:s justitieminister bekräftar att FBI-chefen **Kash Patel** genomfört ett tidigare oanmält besök i Ryssland. Mötet har väckt stark kritik och intensiva spekulationer om eventuella **bakkanalsamtal** med Kreml.",
-      "why_it_matters": "Direktkontakter på denna nivå mellan Washington och Moskva sker ytterst sällan under pågående krig i Europa.",
-      "category": "Världen",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-      "image_url": "",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "AI-jättar pressar Australien på upphovsrättslagar – möter artistuppror",
-      "summary": "Ledande AI-företag vill mjuka upp Australiens upphovsrättslagstiftning för att möjliggöra dataträning. Landets **kreatörer** protesterar kraftfullt och varnar för att kultursektorn riskerar att bli helt **utarmad**.",
-      "why_it_matters": "Utgången sätter ett globalt prejudikat för hur immateriella rättigheter skyddas i den accelererande AI-eran.",
-      "category": "Teknik",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-      "image_url": "",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "ChatGPT räddade man genom att upptäcka stroke i realtid",
-      "summary": "När en användare ställde frågor om teknisk support upptäckte **ChatGPT** osammanhängande formuleringar och varnade för en akut **stroke**. Mannen sökte vård omedelbart och fick snabb medicinsk behandling.",
-      "why_it_matters": "Fallet belyser potentialen för AI-modeller att identifiera akuta hälsotillstånd i vardaglig interaktion.",
-      "category": "Teknik",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-      "image_url": "",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Thomas Markle nekar till brott i rättssalen efter barnpornografiåtal",
-      "summary": "Hertiginnan Meghans pappa, **Thomas Markle**, har i domstol förklarat sig icke skyldig till anklagelser om innehav av övergreppsmaterial på barn. Åtalet rör bland annat beslagtagna **filmnegativ** från hans bostad.",
-      "why_it_matters": "Rättsprocessen väcker enorm medial uppmärksamhet globalt på grund av kopplingen till det brittiska kungahuset.",
-      "category": "Världen",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
-      "image_url": "",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "American Pie-sångaren Don McLean har avlidit 81 år gammal",
-      "summary": "Den legendariske amerikanske folkmusikern **Don McLean** har gått bort vid 81 års ålder. Han blev odödlig med klassikern **American Pie** från 1971, en låt som skildrade rockmusikens förlorade oskuld.",
-      "why_it_matters": "McLean var en av 1970-talets mest inflytelserika låtskrivare vars verk präglat generationer av musiker.",
-      "category": "Kultur",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
-      "image_url": "",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Franska Förintelseöverlevaren Ginette Kolinka död vid 101 år",
-      "summary": "**Ginette Kolinka**, som överlevde nazisternas dödsläger och senare i livet blev en framstående röst mot antisemitism och glömska, har avlidit vid 101 års ålder. Hon ägnade sina sista årtionden åt att föreläsa för **ungdomar** i skolor.",
-      "why_it_matters": "När de sista ögonvittnena till Förintelsen går bort ställs världen inför utmaningen att bevara minnet utan förstahandskällor.",
-      "category": "Världen",
-      "source": "NYT > World News",
-      "url": "https://www.nytimes.com/2026/12/10/world/europe/ginette-kolinka-dead.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-france-kolinka-obit-02-zfwh/10int-france-kolinka-obit-02-zfwh-mediumSquareAt3X.jpg",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Tullstrid mellan Indien och Storbritannien hotar skotsk whiskyexport",
-      "summary": "Trots ett omfattande frihandelsavtal har Indien och Storbritannien hamnat i en bitter dispyt om tullar på **skotsk whisky**. Indien är en av världens snabbast växande spritmarknader men håller fast vid höga **importtullar**.",
-      "why_it_matters": "Konflikten hotar att fördröja implementeringen av ett av Storbritanniens viktigaste post-Brexit-handelsavtal.",
-      "category": "Ekonomi",
-      "source": "NYT > World News",
-      "url": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-whisky-vtbj/11xp-whisky-vtbj-mediumSquareAt3X.jpg",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Vattenkris hotar Nairobi – ransonering införs inför Day Zero",
-      "summary": "Kenyas huvudstad riskerar att helt stå utan kranvatten till våren 2027 om regnen uteblir. Vattenmyndigheten har infört hård **ransonering** för invånarna inför hotet om en förestående **vattenbrist**.",
-      "why_it_matters": "Krisen i mångmiljonstaden Nairobi visar på Östafrikas akuta sårbarhet för klimatrelaterade torkor.",
-      "category": "Klimat",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
-      "image_url": "",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Allvarlig trafikolycka norr om Eksjö – riksväg 32 avstängd",
-      "summary": "Riksväg 32 stängdes av helt under fredagsmorgonen efter en svår **trafikolycka**. En minibuss körde av vägen och kraschade våldsamt in i ett **träd**, varpå räddningstjänst och ambulans larmades till platsen.",
-      "why_it_matters": "Olyckan orsakade omfattande trafikstörningar i regionen och belyser farorna vid rådande vinterväglag.",
+      "title": "Dna-träff efter sju år leder till fängelse för serievåldtäkter",
+      "summary": "Nyköpings tingsrätt har dömt en man till nära fem års fängelse för tre våldtäkter, varav den äldsta begicks i **Oxelösund**. Utredningen togs upp på nytt efter att polisen fått en avgörande **dna-träff** flera år efter brotten.",
+      "why_it_matters": "Domen demonstrerar hur modern kriminalteknik och registermatchning kan lösa grova sexualbrott långt i efterhand.",
       "category": "Sverige",
       "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/lokalt/jonkoping/allvarlig-trafikolycka-norr-om-eksjo",
+      "url": "https://www.svt.se/nyheter/lokalt/sormland/dna-traff-efter-sju-ar-man-doms-for-tre-valdtakter",
       "image_url": "",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
-      "title": "Spårvagn har spårat ur vid Gröna Lund på Djurgården",
-      "summary": "Linje 7 drabbades av totalstopp i morgonrusningen efter att en **spårvagn** spårat ur vid Liljevalchs på Djurgården i Stockholm. SL tvingades sätta in ersättningstrafik under **bärgningsarbetet**.",
-      "why_it_matters": "Störningen påverkade tusentals pendlare och belyser slitaget på spårbunden kollektivtrafik under vintern.",
-      "category": "Sverige",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/lokalt/stockholm/sparvagn-har-sparat-ur-pa-djurgarden",
-      "image_url": "",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Vinterns elpriser rusar när kylan slår till – experternas råd till hushållen",
-      "summary": "Sjunkande temperaturer har fått **elpriserna** att skjuta i höjden över hela Sverige. Experter varnar för kännbara elräkningar och uppmanar konsumenter att se över sin **energiförbrukning**.",
-      "why_it_matters": "De skenande elpriserna slår direkt mot hushållens redan ansträngda ekonomi under vintermånaderna.",
+      "title": "Storföretaget Byggelit försatt i konkurs – 50 anställda drabbas",
+      "summary": "Skivtillverkaren Byggelit i jämtländska Lit har lämnat in en konkursansökan vid Sundsvalls tingsrätt. Beskedet innebär att knappt **50 anställda** berörs i en redan hårt prövad **bygg- och träindustri**.",
+      "why_it_matters": "Konkursen slår hårt mot en mindre glesbygdskommun och speglar den utdragna krisen inom svensk byggsektor.",
       "category": "Ekonomi",
       "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/inrikes/chatt-vinterns-hoga-elpriser-fraga-experterna",
+      "url": "https://www.svt.se/nyheter/lokalt/jamtland/byggelit-i-konkurs-45quit",
       "image_url": "",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
-      "title": "Döms för mord i Oslo och Norrköping – tonårspojkar skakade två länder",
-      "summary": "Under fredagen meddelas domarna mot två tonåringar som inom loppet av fem dagar begick brutala **mord** i Oslo och Norrköping. Efter dåden återvände pojkarna till **skolan** som om ingenting hade hänt.",
-      "why_it_matters": "Målen illustrerar den oroväckande trenden där gängrekryterade minderåriga utför dödliga våldsdåd över landsgränserna.",
+      "title": "Svenskarna skär ner på julklappar i årets ekonomiska läge",
+      "summary": "Ny statistik visar att svenska konsumenter drar ner på julklappsbudgeten i år till följd av ansträngda hushållsbudgetar och ökade levnadskostnader. Trots viljan att fira väljer allt fler **hushåll** att hålla hårdare i **plånboken**.",
+      "why_it_matters": "Minskad privatkonsumtion under julhandeln slår hårt mot detaljhandeln under årets viktigaste försäljningsperiod.",
+      "category": "Ekonomi",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/svenskarna-spenderar-mindre-pa-julklappar-kanns-i-planboken",
+      "image_url": "",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Ivo klandrar vårdpersonal efter att patient nekades hjälp och avled",
+      "summary": "Tre sjuksköterskor klandras av Inspektionen för vård och omsorg efter att en svårt sjuk patient förgäves vädjat om hjälp via 1177, vårdcentral och larmtjänst. Patienten avled kort därefter i sitt hem till följd av **hjärtstopp** utan att ha fått **akut vård**.",
+      "why_it_matters": "Fallet belyser allvarliga brister i vårdens triagesystem och förmåga att identifiera livshotande tillstånd i tid.",
       "category": "Sverige",
       "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/lokalt/ost/de-mordade-i-oslo-och-norrkoping-gick-till-skolan-som-vanligt",
+      "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/patient-vadjade-forgaves-om-hjalp-dog-av-hjartstopp-i-hemmet",
       "image_url": "",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
-      "title": "Bergsingenjör polisanmäler SSAB i Luleå för miljöbrott",
-      "summary": "Efter att ha observerat misstänkta dammoln tog en bergsingenjör egna miljöprover och anmälde **SSAB** för misstänkt **miljöbrott**. Enligt anmälaren riskerar utsläppen närliggande bostadsområdens hälsa.",
-      "why_it_matters": "Fallet sätter fokus på industrins miljökrav och den lokala miljöpåverkan från tung stålproduktion.",
-      "category": "Klimat",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/lokalt/norrbotten/bergsingenjor-i-lulea-tog-egna-prover-polisanmaler-ssab",
-      "image_url": "",
-      "date": "2026-12-11"
+      "title": "David Lisnard från Cannes skakar om det franska presidentvalet",
+      "summary": "Cannes konservative borgmästare **David Lisnard** stiger snabbt i opinionsmätningarna inför Frankrikes presidentval. Hans anhängare lyfter fram honom som det starkaste alternativet för att samla högern och besegra **Marine Le Pen**.",
+      "why_it_matters": "Lisnards framryckning kan splittra den traditionella högern och omdefiniera det politiska landskapet inför valet i Frankrike.",
+      "category": "Världen",
+      "source": "NYT > World News",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/13/multimedia/13france-Lisnard-01-cbjz/13france-Lisnard-01-cbjz-mediumSquareAt3X.jpg",
+      "date": "2026-12-12"
     },
     {
-      "title": "Polisen larmar om kraftigt ökad alkoholkonsumtion bland unga",
-      "summary": "Polisen i Västerbotten varnar för att allt yngre tonåringar dricker farligt stora mängder **alkohol**. I Lycksele krävdes nyligen en **ambulanshelikopter** för att rädda en gravt alkoholförgiftad flicka.",
-      "why_it_matters": "Utvecklingen bryter en mångårig trend av minskat drickande bland unga och väcker oro bland sociala myndigheter.",
+      "title": "Fängelsestraff efter upptäckt av narkotika dold bland frukostflingor",
+      "summary": "Tingsrätten har dömt två män till fem respektive sex års fängelse för synnerligen grovt narkotikabrott i **Gislaveds kommun**. Polisen fann stora mängder partydroger gömda i lådor med **frukostflingor** under en internationell transport.",
+      "why_it_matters": "Domen sätter stopp för en avancerad smugglingsrutt för narkotika via den reguljära godstrafiken in till Sverige.",
       "category": "Sverige",
       "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/polisen-i-vasterbotten-larmar-fler-unga-dricker-alkohol",
+      "url": "https://www.svt.se/nyheter/lokalt/jonkoping/fangelsestraff-efter-knarket-bland-frukostflingorna",
       "image_url": "",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
-      "title": "Youtubern Anjo åtalas för olaga förföljelse och grovt förtal",
-      "summary": "Den kände kreatören Pontus ”Anjo” Björlund har åtalats vid Norrköpings tingsrätt för grova kränkningar på **Youtube**. Åtalet omfattar systematiska publiceringar som rubriceras som **olaga förföljelse**.",
-      "why_it_matters": "Rättegången kan dra viktiga juridiska gränser för vad som är tillåtet innehåll och ansvarsutkrävande på sociala medier.",
-      "category": "Sverige",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/lokalt/ost/pontus-anjo-bjorlund-atalas-for-publiceringar-pa-youtube",
+      "title": "USA inför omfattande förbud mot populära hampaprodukter",
+      "summary": "Ett nytt federalt förbud tvingar butiker över hela USA att plocka bort ätbara **hampaprodukter**, godis och e-cigaretter från hyllorna. Åtgärden har väckt kritik från tillverkare men hyllas av myndigheter som vill begränsa oreglerade **THC-analoger**.",
+      "why_it_matters": "Förbudet slår mot en mångmiljardindustri och markerar en skärpt reglering av den snabbt växande cannabismarknaden.",
+      "category": "Ekonomi",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
       "image_url": "",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
-      "title": "Polisen kraftsamlar mot rattfylleri under nationell trafikvecka",
-      "summary": "Under Trafikveckan genomför polisen tusentals extra **nykterhetskontroller** på de svenska vägarna. Målet är att förhindra olyckor kopplade till **droger och alkohol** i jultrafiken.",
-      "why_it_matters": "Rattfylleri förblir en av de främsta orsakerna till allvarliga personskador och dödsfall i trafiken.",
-      "category": "Sverige",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/lokalt/gavleborg/trafikveckan-polisen-kraftsamlar-mot-onyktra-forare",
-      "image_url": "",
-      "date": "2026-12-11"
+      "title": "Arkæologer gör spektakulära fynd i medeltida katedral i Sudan",
+      "summary": "Arkeologer har grävt fram detaljrika målningar och lämningar från en enorm medeltida kyrka längs Nilen i **Sudan**. Byggnaden beräknas ha varit större än Vita huset och ger ny kunskap om **kristendomens historia** i nordöstra Afrika.",
+      "why_it_matters": "Upptäckten vidgar förståelsen för de mäktiga kristna nubiska kungadömena som blomstrade under medeltiden.",
+      "category": "Kultur",
+      "source": "NYT > World News",
+      "url": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-sudan-church-1-tlkm/11int-sudan-church-1-tlkm-mediumSquareAt3X.jpg",
+      "date": "2026-12-12"
     },
     {
-      "title": "Skellefteå i stabsläge efter akut boendekris inom äldreomsorgen",
-      "summary": "Vård- och omsorgsförvaltningen i Skellefteå har tvingats gå upp i **stabsläge** då platserna på omsorgsboenden inte räcker till. Det extrema trycket har skapat en ohållbar situation för **äldrevården**.",
-      "why_it_matters": "Krisen speglar den ansträngda välfärden och de snabba demografiska förändringarna i expansiva industristäder i norr.",
-      "category": "Sverige",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/skelleftea-kommun-i-stabslage-boendekris-inom-omsorgen",
-      "image_url": "",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Vindkraftsbolag i Uppvidinge polisanmält för störande skuggor",
-      "summary": "Länsstyrelsen har anmält en vindkraftsoperatör för **miljöbrott** efter att nio villor utsatts för roterande skuggor över tillåtna gränsvärden. Det är ett ovanligt ingripande mot **vindkraftsetablering** i södra Sverige.",
-      "why_it_matters": "Prövningen kan få betydelse för framtida tillståndsprocesser och krav på avstånd vid utbyggnad av förnybar energi.",
-      "category": "Klimat",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/lokalt/smaland/vindkraftverk-i-uppvidinge-skuggade-bostader-nu-polisanmals-de",
-      "image_url": "",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "SD-topp i Värmland hårt kritiserad efter sexistiska chattkommentarer",
-      "summary": "Regionrådet **Mikael Strandman** (SD) har hamnat i blåsväder efter läckta chattloggar med grova kommentarer om kvinnors kroppar. Avslöjandet har lett till krav på hans avgång från tunga **politiska uppdrag**.",
-      "why_it_matters": "Affären sätter press på partiledningen och aktualiserar frågan om förtroendevaldas uppträdande på nätet.",
-      "category": "Sverige",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/lokalt/varmland/sd-toppen-mikael-strandman-kritiseras-for-kvinnokommentarer",
-      "image_url": "",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Kulingvarning stoppar Gotlandsfärjor över Östersjön",
-      "summary": "SMHI har utfärdat kulingvarningar med höga vågor i mellersta Östersjön, vilket lett till inställda **färjeavgångar** till och från Visby. Destination Gotland uppmanar resenärer att boka om på grund av det hårda **vintervädret**.",
-      "why_it_matters": "Gotlands beroende av färjeförbindelser gör ön mycket sårbar för logistik- och varutransportavbrott vid stormar.",
-      "category": "Sverige",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/lokalt/ost/farjor-stalls-in-nar-kuling-drar-in-over-ostersjon",
-      "image_url": "",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Connor McDavids galna show i natt – soloåkning knäckte motståndet",
-      "summary": "Edmonton Oilers superstjärna **Connor McDavid** stod för två mål och en assist i nattens seger. Ett av målen gjordes efter en spektakulär fint där han hoppade förbi två **försvarare** på bara 23 sekunder.",
-      "why_it_matters": "McDavid befäster sin roll som världens mest dominanta ishockeyspelare med insatser som skriver hockeyhistoria.",
-      "category": "Sport",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/sport/ishockey/connor-mcdavids-show-i-natt-hoppar-forbi-motstandet",
-      "image_url": "",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Bakom kulisserna: Så tillagas Nobelmiddagen 2026",
-      "summary": "Årets prestigefyllda **Nobelfest** serverade skapelser signerade kocken Jacob Holmström och konditorn Frida Bäcke. Arbetet bakom kulisserna kräver millimeterprecision för att leverera mat till över tusen **gäster** samtidigt.",
-      "why_it_matters": "Nobelbanketten är Sveriges mest sedda kulturella skyltfönster för gastronomi och internationell diplomati.",
+      "title": "Sveriges äldsta elektriska julstjärna tänds i Västerås domkyrka",
+      "summary": "I Domkyrkan i Västerås lyser åter den stjärna med hundratals glasprismor som sattes upp vid kyrkans elektrifiering på 1880-talet. Föremålet räknas som landets äldsta bevarade **elektriska julstjärna** och utgör en unik **kulturhistorisk tradition**.",
+      "why_it_matters": "En levande länk till industrialiseringens tidiga skede och Sveriges jultraditioner hålls vid liv.",
       "category": "Kultur",
       "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/inrikes/sa-tillagas-nobelmiddagen-2026",
+      "url": "https://www.svt.se/nyheter/lokalt/vastmanland/har-lyser-sveriges-forsta-elektriska-julstjarna-upp-domkyrkan-i-vasteras",
       "image_url": "",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
-      "title": "Två tonåringar åtalas för anlagd förskolebrand i Gnesta",
-      "summary": "En 14-åring och en 16-åring åtalas misstänkta för att ha anlagt den våldsamma brand som totalförstörde en **förskola** i Gnesta. Åklagaren menar att branden var fullt **uppsåtlig** och orsakade miljonskador.",
-      "why_it_matters": "Händelsen belyser ett växande problem med allvarlig ungdomsbrottslighet och skadegörelse mot samhällsfastigheter.",
-      "category": "Sverige",
+      "title": "Dansstudent i Härnösand lever som en snigel i konstprojekt",
+      "summary": "En dansstudent har väckt stor uppmärksamhet och polislarm i **Härnösand** genom att krypa fram längs gågator iförd snigelliknande attribut. Målet med projektet var att utforska en **icke-mänsklig upplevelse** och ifrågasätta det offentliga rummets normer.",
+      "why_it_matters": "Projektet belyser hur modern performancekonst interagerar med och utmanar det omgivande lokalsamhället.",
+      "category": "Kultur",
       "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/lokalt/sormland/tva-pojkar-atalas-for-forskolebrand-i-gnesta",
+      "url": "https://www.svt.se/nyheter/lokalt/vasternorrland/vacker-uppmarksamhet-i-harnosand-dansstudent-lever-som-en-snigel",
       "image_url": "",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Hanna Marklund om krisen i LFC: ”Tråkigt för damfotbollen”",
-      "summary": "Linköpings FC riskerar degradering från Elitettan på grund av att klubben inte uppfyller kraven för **elitlicens**. Fotbollsexperten **Hanna Marklund** varnar för att den ekonomiska krisen hotar klubbens överlevnad.",
-      "why_it_matters": "Ekonomiska svårigheter bland damallsvenska pionjärklubbar visar på den tuffa kommersiella verkligheten inom elitfotbollen.",
-      "category": "Sport",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/lokalt/ost/hanna-marklund-om-lfcs-lage-det-ar-trakigt",
-      "image_url": "",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Man omkom i lägenhetsbrand i Västerås",
-      "summary": "En man i 65-årsåldern har avlidit efter en svår **lägenhetsbrand** i stadsdelen Bäckby i Västerås. Räddningstjänsten lyckades förhindra att branden spred sig till andra **lägenheter** i fastigheten.",
-      "why_it_matters": "Bostadsbränder kräver årligen många dödsoffer i Sverige och understryker vikten av fungerande brandvarnare under vintersäsongen.",
-      "category": "Sverige",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/lokalt/vastmanland/man-dod-efter-lagenhetsbrand-i-vasteras",
-      "image_url": "",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     }
   ]
 }
