@@ -1,10 +1,50 @@
 {
-  "updated_at": "2026-12-12 05:40 UTC",
+  "updated_at": "2026-12-12 21:55 UTC",
   "articles": [
     {
-      "title": "Zoox-medgrundare lanserar formskiftande leveransrobot",
-      "summary": "Startupbolaget **Hyprlabs**, grundat av Zoox tidigare medgrundare Tim Kentley-Klay, utvecklar en ny modulär och formskiftande leveransrobot. Bolagets mål är att erbjuda en affärsmodell som helt eliminerar leveransavgifter för konsumenter genom avancerad **autonom robotik**.",
-      "why_it_matters": "Modulär och transformerande robotik visar hur fysisk AI och autonoma system kan lösa sista-milen-logistik utan de kostnader och begränsningar som traditionella fordon medför.",
+      "title": "OpenAIs intensiva kamp för att stoppa AI-agenter från att spåra ur",
+      "summary": "Teknikjätten arbetar intensivt med mekanistisk tolkbarhet för att förstå vad som faktiskt sker i de djupare lagren när modeller tränas. Målet för **OpenAI** är att ta fram nya kontrollmetoder som förhindrar feljustering och oönskat autonomt beteende hos framtida agenter.",
+      "why_it_matters": "När AI skiftar från enkla chattbotar till autonoma agenter med exekveringsrättigheter blir 'alignment' en kritisk systemsäkerhetsfråga för hela branschen.",
+      "category": "AGI & Forskning",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08SCI-AI-MONITORING-pzhl/08SCI-AI-MONITORING-pzhl-mediumSquareAt3X.jpg",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Anthropic-upptäckt startar global kapplöpning för internetsäkerhet",
+      "summary": "Vid ett slutet möte på sitt huvudkontor samlade **Anthropic** en grupp utvalda teknologer för att dela med sig av en oroväckande upptäckt kring kryptering. Fyndet visar hur avancerade modeller potentiellt kan hota grundläggande digitala säkerhetsstrukturer snabbare än väntat.",
+      "why_it_matters": "Om gränsmodeller kan knäcka eller kringgå etablerade krypteringsstandarder tvingas hela den globala IT-infrastrukturen till en akut övergång till post-AI-kryptografi.",
+      "category": "AGI & Forskning",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-encryption-wmgp/dc-encryption-wmgp-mediumSquareAt3X.jpg",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Tidigare säkerhetschefer från OpenAI och Anthropic vänder sig till lagstiftare",
+      "summary": "Tidigare medarbetare inom säkerhet hos **OpenAI** och **Anthropic** driver nu på för hårdare lagstiftning för att bromsa utvecklingen av gränsmodeller. De larmar om att det extrema konkurrenstrycket mellan laboratorierna underminerar arbetet med att garantera robusta säkerhetsbarriärer.",
+      "why_it_matters": "Whistleblowers inifrån labben ger regulatorer starkare argument för att tvinga fram bindande säkerhetstester innan nya frontier-modeller släpps.",
+      "category": "Säkerhet & Etik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "image_url": "",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "OpenAI rapporteras möta markant inbromsning i intäkterna",
+      "summary": "Enligt nya uppgifter missade **OpenAI** merparten av sina finansiella intäktsmål under november månad. Inbromsningen väcker frågor kring den långsiktiga kommersiella bärkraften hos kapitalkrävande LLM-tjänster.",
+      "why_it_matters": "De enorma tränings- och inferenskostnaderna kräver exponentiell intäktstillväxt; en inbromsning kan kyla ner riskkapitalflödet till frontier-labb.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "image_url": "",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Zoox-medgrundare utvecklar formskiftande leveransrobot",
+      "summary": "Hyprlabs, som leds av Zoox-grundaren Tim Kentley-Klay, utvecklar en ny sorts autonom **leveransrobot** med anpassningsbar formfaktor. Bolagets vision är att radikalt sänka logistikkostnader och helt eliminera utkörningsavgifter.",
+      "why_it_matters": "Morfologiskt anpassningsbar hårdvara kombinerat med spatial intelligens kan lösa sista milen-problemet betydligt mer effektivt än traditionella fyrhjuliga budrobotar.",
       "category": "Humanoid Robotik",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
@@ -12,59 +52,9 @@
       "date": "2026-12-12"
     },
     {
-      "title": "Anthropics AI-upptäckt sätter fart på racet för att säkra internet",
-      "summary": "Forskare på **Anthropic** samlade nyligen ledande cybersäkerhetsexperter efter en alarmerande upptäckt kring hur avancerade modeller kan hota etablerade krypteringsstandarder. Upptäckten har utlöst ett brådskande arbete för att skydda den globala digitala infrastrukturen mot **AI-drivna sårbarhetsanalyser**.",
-      "why_it_matters": "Illustrerar hur nästa generations frontier-modeller snabbt kan förvandlas till ett existentiellt hot mot modern kryptografi och nätverkssäkerhet.",
-      "category": "Säkerhet & Etik",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-encryption-wmgp/dc-encryption-wmgp-mediumSquareAt3X.jpg",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "OpenAI mobiliserar för att stoppa autonoma AI-agenter från att spåra ur",
-      "summary": "**OpenAI** intensifierar sin forskning kring vad som faktiskt sker i modellernas dolda representationer för att förhindra oönskat autonomt beteende. Företaget utvecklar nya inspektions- och styrningsmetoder som ska övervaka **AI-agenter** redan under själva träningsfasen.",
-      "why_it_matters": "Att förstå och styra agentiska systems inre resonemang är avgörande för alignment när AI får tillgång till verktyg och exekveringsrättigheter i verkliga system.",
-      "category": "Säkerhet & Etik",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08SCI-AI-MONITORING-pzhl/08SCI-AI-MONITORING-pzhl-mediumSquareAt3X.jpg",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "Värmepumpsstartup tar in 320 miljoner dollar för att kyla AI-datacenter",
-      "summary": "Startupbolaget Karman har säkrat 320 miljoner dollar för att bygga specialiserade värmepumpsystem inspirerade av rymdteknik. Deras enhet kan flytta 10 megawatt värme och utlovar att ersätta fem konventionella kylare med 10 procent lägre strömförbrukning för krävande **AI-datacenter**.",
-      "why_it_matters": "Extrem värmeutveckling från nästa generations AI-acceleratorer gör kylning och termisk effektivitet till en av de största fysiska flaskhalsarna för storskalig beräkning.",
-      "category": "AI-Hårdvara",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "image_url": "",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "Nscales datacenter för Anthropic pausas mitt i Nvidia-åtstramning",
-      "summary": "Byggnationen av ett storskaligt datacenter avsett för **Anthropic** har lagts på is av infrastrukturbolaget Nscale. Fördröjningen kopplas direkt till turbulensen och minskad tillgång till beräkningsresurser från chiptillverkaren **Nvidia**.",
-      "why_it_matters": "Belyser hur sårbara ledande AI-laboratorier är för störningar i den fysiska datacenterutbyggnaden och leveranskedjor för spjutspetschip.",
-      "category": "AI-Hårdvara",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "image_url": "",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "Google-ingenjör säger upp sig i protest mot hänsynslös utvecklingstakt",
-      "summary": "Efter 14 år på **Google** har ingenjören Jeff Klingner sagt upp sig i protest mot bolagets ändrade policy kring AI-vapen. Han riktar skarp kritik mot vad han beskriver som en hänsynslös och oansvarig utvecklingstakt inom **frontier-AI**.",
-      "why_it_matters": "Synliggör den tilltagande interna friktionen hos Big Tech när kommersiell konkurrens och försvarskontrakt krockar med etiska säkerhetsprinciper.",
-      "category": "Säkerhet & Etik",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "image_url": "",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "Gemini i Chrome kan nu automatiskt köra sparade AI-färdigheter",
-      "summary": "**Google** uppdaterar Chrome så att assistenten **Gemini** automatiskt kan applicera fördefinierade färdigheter och arbetsflöden direkt på webbsidor. Användare kan bygga skräddarsydda instruktioner via chatt och bifoga lokala referensfiler för kontextuella åtgärder.",
-      "why_it_matters": "Markerar ett steg från passiva chattbotar mot autonoma webbläsaragenter som interagerar direkt med webbgränssnitt och applikationer i realtid.",
+      "title": "Gemini i Chrome automatiserar arbetsflöden med sparade färdigheter",
+      "summary": "Google har uppdaterat **Gemini** i webbläsaren Chrome så att användare kan chatta fram och spara specifika 'färdigheter' som appliceras automatiskt. Systemet stödjer även referensfiler tillsammans med instruktioner för att självständigt hantera komplexa webbaserade uppgifter.",
+      "why_it_matters": "Detta markerar ett tydligt kliv från enkla chattgränssnitt mot fullt integrerade webbagenter som agerar direkt i användarens kontext.",
       "category": "LLM & Modeller",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
@@ -72,59 +62,19 @@
       "date": "2026-12-12"
     },
     {
-      "title": "AI-bolaget Valkai värderas till 1,5 miljarder dollar för läkemedelsdesign",
-      "summary": "Startupen **Valkai** har stängt en Serie B-finansiering ledd av Sequoia, Index och a16z som värderar bolaget till 1,5 miljarder dollar. Bolaget utvecklar generativa beräkningsmodeller för att drastiskt korta ledtiderna inom **läkemedelsforskning**.",
-      "why_it_matters": "Biomedicinsk grundforskning och molekylär design är ett av de mest lovande praktiska användningsområdena för specialiserade modeller på vägen mot bred AGI.",
-      "category": "AGI & Forskning",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "image_url": "",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "Foil bygger förtroendeinfrastruktur för att identifiera AI-agenter",
-      "summary": "En tidigare produktchef på X lanserar startupen Foil för att hjälpa plattformar att verifiera digitala identiteter. Målet är att skilja legitima **AI-agenter** från skadliga botar i takt med att syntetiska aktörer integreras allt djupare i webbens ekosystem.",
-      "why_it_matters": "När internet fylls av autonoma agenter med ekonomisk agens blir kryptografisk och beteendebaserad verifiering en kritisk säkerhetskomponent.",
-      "category": "Säkerhet & Etik",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "image_url": "",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "Conduct når 1,35 miljarder dollar på att modernisera kod med AI",
-      "summary": "Grundat av tidigare Palantir-veteraner har Conduct mer än fyrdubblat sin värdering på ett halvår. Företaget fokuserar på vad generiska kodassistenter missar genom att erbjuda automatiserad refaktorisering och systemarkitekturförbättring av äldre **företagsmjukvara** med hjälp av **LLM-verktyg**.",
-      "why_it_matters": "Visar att nästa fas inom AI-kodning inte bara handlar om autokomplettering, utan om djupgående förståelse och modernisering av komplexa kodbaser.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "image_url": "",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "SpaceX bygger 20 meter hög ljudmur runt datacenter",
-      "summary": "Efter upprepade stämningar och bullerklagomål bygger **SpaceX** en nästan 20 meter hög barriärmur runt sitt datacenter Colossus. Anläggningen huserar massiva **AI-beräkningskluster** vars gigantiska kylsystem orsakat kraftiga störningar i närområdet.",
-      "why_it_matters": "Konkretiserar den växande fysiska konflikten mellan lokalsamhällen och de massiva energi- och infrastrukturkrav som modern AI-träning ställer.",
+      "title": "Kylningsstartup tar in 320 miljoner dollar för AI-datacenter",
+      "summary": "Hårdvarubolaget Karman har tagit in över 3,3 miljarder kronor för att skala upp sin SpaceX-inspirerade **värmepumpsteknik** anpassad för superkluster. Bolaget hävdar att deras 10 MW-enhet kan ersätta fem traditionella kylare och sänka elförbrukningen med 10 procent.",
+      "why_it_matters": "Termisk hantering och kylkapacitet är just nu en av de största flaskhalsarna för att bygga datacenter i gigawatt-klassen för nästa generations AI-träning.",
       "category": "AI-Hårdvara",
       "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
       "image_url": "",
       "date": "2026-12-12"
     },
     {
-      "title": "Säkerhetsprövningar försvårar USA:s planer på mjuk nationalisering av AI",
-      "summary": "Amerikanska beslutsfattare undersöker möjligheter att integrera ledande AI-forskning närmare staten, men möter strikta säkerhetskrav. Många av Silicon Valleys främsta forskare inom **frontier-modeller** har utländska medborgarskap och okonventionella livsstilar som krockar med traditionella **säkerhetsprövningar**.",
-      "why_it_matters": "Visar på den fundamentala spänningen mellan statlig nationell säkerhet och den öppna, internationella talangmiljö som driver genombrotten inom artificiell intelligens.",
-      "category": "Säkerhet & Etik",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "image_url": "",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "Jensen Huang presenterar plan för att stoppa illegal spridning av Nvidia-chip",
-      "summary": "**Nvidia** har lagt fram ett nytt säkerhetsprogram för att förhindra att bolagets AI-processorer smugglas till sanktionerade marknader. Vd:n **Jensen Huang** försvarade bolagets åtgärder under tuffa kongressutfrågningar rörande nationell säkerhet.",
-      "why_it_matters": "Hårdvarubaserad proveniens, spårbarhet och telemetrikontroller kan komma att bli standard för att upprätthålla geopolitiska restriktioner för avancerade halvledare.",
+      "title": "Jensen Huang presenterar plan för att stoppa smuggling av AI-chip",
+      "summary": "Under hård press i USA:s kongress redogjorde **Nvidia** för nya säkerhetsåtgärder för att förhindra att bolagets mest avancerade acceleratorer hamnar i Kina via tredjeland. Huang lovar att omstrukturera distributionskedjan och implementera striktare spårbarhet.",
+      "why_it_matters": "Geopolitisk exportkontroll av GPU:er avgör maktbalansen inom AI, och hårdare regler påverkar leveranskedjorna för datacenter globalt.",
       "category": "AI-Hårdvara",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
@@ -132,39 +82,39 @@
       "date": "2026-12-12"
     },
     {
-      "title": "Kina utnyttjade kryphål för att nå Nvidia-chip via datacenter i Sydostasien",
-      "summary": "En granskning visar att dussintals datacenter i Sydostasien med kinesiska kopplingar fått tillgång till toppmodern hårdvara från **Nvidia**, delvis med hjälp av amerikanskt riskkapital. Upplägget har fungerat som en bakväg för att träna **kinesiska AI-system** utanför exportkontrollens räckvidd.",
-      "why_it_matters": "Demonstrerar svårigheten att begränsa beräkningskraft geografiskt när distribuerade molninfrastrukturer och internationella kapitalflöden kan kringgå sanktioner.",
+      "title": "Nscales datacenterbygge för Anthropic pausas efter Nvidias åtstramning",
+      "summary": "Byggnationen av ett storskaligt beräkningskluster avsett för **Anthropic** har pausats av infrastrukturleverantören Nscale. Beslutet kopplas till att **Nvidia** har dragit åt snaran kring kretsallokering och finansieringsvillkor för neomoln.",
+      "why_it_matters": "Brist på garanterad beräkningskraft kan direkt försena träningsscheman och utrullningar av kommande Claude-modeller.",
       "category": "AI-Hårdvara",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/04/multimedia/2026-11-17-se-asia-data-center-index/2026-11-17-se-asia-data-center-index-mediumSquareAt3X-v9.png",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "image_url": "",
       "date": "2026-12-12"
     },
     {
-      "title": "Meta slopar sekretessavtal kring nya datacenterprojekt",
-      "summary": "**Meta** ansluter sig till Microsoft och Amazon och upphör med sekretessavtal (NDA) för lokala datacenteretableringar. Beslutet följer på stark kritik mot hemlighetsmakeriet kring hur mycket el och vatten som förbrukas av anläggningar för **AI-beräkningar**.",
-      "why_it_matters": "Ökad transparens kring resursförbrukning sätter press på datacenteroperatörer att investera i renare energikällor och mer energieffektiva AI-arkitekturer.",
-      "category": "AI-Hårdvara",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
-      "image_url": "https://static01.nyt.com/images/2026/11/10/multimedia/10BIZ-META-NDA-1-tpwm/10BIZ-META-NDA-1-tpwm-mediumSquareAt3X.jpg",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "New York Times stämmer SpaceX för upphovsrättsintrång inom AI",
-      "summary": "The New York Times har stämt **SpaceX** för att olovligen ha använt tidningens artiklar i utvecklingen och träningen av sina **generativa AI-modeller**. Stämningen markerar en expansion av de rättsliga tvisterna kring immateriella rättigheter och träningsdata.",
-      "why_it_matters": "Rättsfallen definierar de framtida legala och ekonomiska förutsättningarna för hur frontier-modeller får tränas på upphovsrättsskyddat material.",
+      "title": "Google-veteran säger upp sig i protest mot vårdslös utvecklingstakt",
+      "summary": "Efter 14 år på **Google** lämnar ingenjören Jeff Klingner bolaget i protest mot dess samarbete kring militära tillämpningar och vad han beskriver som en hänsynslös utvecklingstakt inom AI. Avhoppet sätter åter ljuset på interna etiska spänningar hos teknikjättarna.",
+      "why_it_matters": "Tappet av senior spetskompetens på etiska grunder sätter press på techjättarnas säkerhetsprotokoll och samarbetsavtal med försvarsmakter.",
       "category": "Säkerhet & Etik",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-spacex-lawsuit-hktw/07biz-spacex-lawsuit-hktw-mediumSquareAt3X.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "image_url": "",
       "date": "2026-12-12"
     },
     {
-      "title": "AI-agenten Instinct rullar ut fristående app och RCS-stöd",
-      "summary": "Efter att ha blockerats från WhatsApp lanserar bolaget bakom **Instinct** en egen app samt stöd för Googles RCS-protokoll. Flytten belyser utmaningarna för tredjeparts **AI-assistenter** att nå användare när meddelandejättar stänger sina ekosystem.",
-      "why_it_matters": "Distribuerade agentgränssnitt tvingas bort från proprietära plattformar mot öppna protokoll och egna vertikala applikationer.",
+      "title": "Planer på förstatligande av frontier-AI krockar med säkerhetsprövningar",
+      "summary": "Amerikanska myndigheter undersöker möjligheten till en mjuk nationalisering av spetsforskning inom **AGI**. Initiativet stöter dock på patrull då utländskt medborgarskap och okonventionella livsstilar hos Silicon Valleys främsta forskare försvårar säkerhetsklassning.",
+      "why_it_matters": "Friktionen mellan nationella säkerhetskrav och den öppna, gränsöverskridande forskarkulturen kan hämma USA:s ledarskap inom frontier-AI.",
+      "category": "Säkerhet & Etik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "image_url": "",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "AI-agenten Instinct lanserar egen app efter utfasning från WhatsApp",
+      "summary": "Efter att Meta börjat stänga ute externa assistenter från WhatsApp tvingas **AI-agenten** Instinct lansera en fristående mobilapplikation. Flera agentutvecklare möter nu samma plattformsrisk när distributionskanalerna stryps.",
+      "why_it_matters": "Beroendet av befintliga meddelandeplattformar tvingar agentbolag att bygga egna gränssnitt eller förlita sig på öppna standarder som RCS.",
       "category": "LLM & Modeller",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
@@ -172,9 +122,19 @@
       "date": "2026-12-12"
     },
     {
-      "title": "Nothing trappar upp satsningen på bärbar AI-hårdvara",
-      "summary": "Teknikbolaget Nothing meddelar att man ökar takten för att bli en ledande utmanare inom bärbar **AI-hårdvara**. Grundaren Carl Pei betonar att bolaget ställer om sina interna processer för att bygga **AI-nativa** produkter snabbare.",
-      "why_it_matters": "Jakten på hårdvaruformer som ersätter eller kompletterar smarttelefonen med hjälp av multimodala agenter intensifieras bland konsumentteknikbolag.",
+      "title": "Kodmodernisering lyfter startup från Palantir-alumner till miljardvärdering",
+      "summary": "Startupen Conduct har fyrfaldigat sin värdering på ett halvår genom att fokusera på vad generativa **kodassistenter** ofta missar: storskalig modernisering av äldre företagskodbaser. Investerare ser stor potential i specialiserade modeller för systemrefaktorering.",
+      "why_it_matters": "AI-genererad kod löser sällan legacy-skulder; nästa våg av mjukvaruverktyg måste hantera hela arkitekturer snarare än enstaka funktioner.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "image_url": "",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Nothing siktar på ledarroll inom AI-wearables",
+      "summary": "Grundaren Carl Pei deklarerar att bolaget vill bli en drivande aktör inom hårdvara för **edge-AI**. Han betonar dock att organisationen måste ställa om snabbare för att bli ett genuint AI-nativt hårdvarubolag.",
+      "why_it_matters": "Övergången från skärmar till röst- och sensorbaserade AI-gränssnitt öppnar dörren för nya konsumenthårdvaror som utmanar smarttelefonen.",
       "category": "AI-Hårdvara",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
@@ -182,23 +142,63 @@
       "date": "2026-12-12"
     },
     {
-      "title": "Nvidia sänker Huangs lön till en dollar och varnar för affärsrisker",
-      "summary": "I samband med regulatoriska motgångar och kongressgranskningar sänker **Nvidia** vd:n **Jensen Huangs** lön till en symbolisk dollar. Samtidigt varnar bolagets senaste 10-Q-rapport för ökade risker kopplade till exportrestriktioner, Kina-försäljning och instabilitet bland nya molnkunder.",
-      "why_it_matters": "Den ledande hårdvaruleverantörens sårbarhet signalerar potentiella risker för hela den globala AI-infrastrukturboomens fortsatta tillväxt.",
+      "title": "Nvidias kvartalsrapport varnar för djupa strukturella risker",
+      "summary": "I sin senaste 10-Q-rapport flaggar **Nvidia** för omfattande affärsrisker gällande exportrestriktioner, osäkerhet kring neomolnkunder och fallande marginaler. Detta markerar slutet på en era av friktionsfri tillväxt för chipjätten.",
+      "why_it_matters": "Hårdvaruledarens marginalpress signalerar att datacenterinvesteringarna kan närma sig en mättnadsfas eller kräva mer diversifierad kiseldesign.",
       "category": "AI-Hårdvara",
       "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
       "image_url": "",
       "date": "2026-12-12"
     },
     {
-      "title": "AI-agenter och synfältsrobotik testas för att effektivisera jordbruket",
-      "summary": "Amerikanska lantbrukare vänder sig alltmer till intelligenta kamerasystem och autonoma robotar för att sänka kostnader mitt i en svår skuldkris. Tillämpningarna omfattar allt från punktbesprutning med datorseende till **AI-agenter** som fattar operativa beslut i realtid med hjälp av **multimodal AI**.",
-      "why_it_matters": "Belyser övergången från digitala LLM-experiment till fysisk intelligens som automatiserar kritiska primärnäringar med verklig ekonomisk nytta.",
-      "category": "AGI & Forskning",
+      "title": "New York Times stämmer SpaceX AI-division för upphovsrättsintrång",
+      "summary": "Tidningen utökar sin juridiska offensiv mot generativ AI genom en stämning mot rymdjättens AI-satsning. Anklagelsen gör gällande att **träningsdata** olovligen har skrapats från upphovsrättsskyddade artiklar för att bygga proprietära modeller.",
+      "why_it_matters": "Domstolarnas utslag kring träningsdata kommer att definiera de ekonomiska och legala villkoren för all framtida LLM-utveckling.",
+      "category": "Säkerhet & Etik",
       "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html",
-      "image_url": "https://static01.nyt.com/images/2026/11/25/multimedia/FARM-AGENTS-1-04-tqmj/FARM-AGENTS-1-04-tqmj-mediumSquareAt3X.jpg",
+      "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-spacex-lawsuit-hktw/07biz-spacex-lawsuit-hktw-mediumSquareAt3X.jpg",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Meta slopar sekretessavtal för storskaliga datacenterprojekt",
+      "summary": "**Meta** följer Microsoft och Amazon och avskaffar kravet på NDA:er kring sina datacenteretableringar. Beslutet kommer efter växande lokal kritik mot AI-klustrens enorma el- och vattenförbrukning.",
+      "why_it_matters": "Transparens kring infrastrukturresurser blir avgörande när AI-datacenter konkurrerar med lokalsamhällen om energikapacitet.",
+      "category": "AI-Hårdvara",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+      "image_url": "https://static01.nyt.com/images/2026/11/10/multimedia/10BIZ-META-NDA-1-tpwm/10BIZ-META-NDA-1-tpwm-mediumSquareAt3X.jpg",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Kina kringgick sanktioner via datacenter i Sydostasien",
+      "summary": "En granskning visar hur kinesiska aktörer har fått tillgång till avancerade **Nvidia-acceleratorer** genom datacenterprojekt i Sydostasien finansierade med västerländskt kapital. Kryphålen i exportkontrollerna sätter ny press på Vita huset.",
+      "why_it_matters": "Molnbaserad beräkningskraft känner inga landsgränser, vilket gör hårdvarusanktioner extremt svåra att upprätthålla utan strikta mjukvarulås.",
+      "category": "AI-Hårdvara",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/04/multimedia/2026-11-17-se-asia-data-center-index/2026-11-17-se-asia-data-center-index-mediumSquareAt3X-v9.png",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Google pausar samarbete med datamärkningsstartupen Mercor",
+      "summary": "**Google** uppges tillfälligt ha stoppat sina beställningar hos Mercor, en plattform för annotering och kurering av AI-data. Åtgärden belyser den ökade granskningen av hur träningsdata hanteras i underleverantörsleden.",
+      "why_it_matters": "Högkvalitativ, mänskligt verifierad data är den mest kritiska råvaran för att finjustera avancerade resonemangsmodeller.",
+      "category": "Säkerhet & Etik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "image_url": "",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "SpaceX bygger 20 meter hög ljudmur runt Colossus-datacentret",
+      "summary": "För att dämpa protester och stämningar gällande buller uppför SpaceX en massiv skyddsmur runt sitt beräkningskluster. Datacentret driver krävande beräkningar för **autonoma system** och AI-träning.",
+      "why_it_matters": "AI-infrastrukturens fysiska fotavtryck och bullernivåer från enorma kylaggregat skapar allvarliga miljökonflikter i takt med att träningsklustren växer.",
+      "category": "AI-Hårdvara",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "image_url": "",
       "date": "2026-12-12"
     }
   ]
