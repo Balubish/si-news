@@ -1,7 +1,407 @@
 {
-  "updated_at": "2026-12-16 05:48 UTC",
-  "total_articles": 4424,
+  "updated_at": "2026-12-16 16:58 UTC",
+  "total_articles": 4445,
   "articles": [
+    {
+      "title": "EU och Indien tecknar historiskt frihandelsavtal",
+      "summary": "EU och **Indien** har undertecknat ett omfattande frihandelsavtal som väntas dubbla EU:s export till landet. Avtalet berör nästan två miljarder människor och beskrivs av **Ursula von der Leyen** som det största avtalet någonsin.",
+      "why_it_matters": "Avtalet förändrar den globala maktbalansen och stärka de ekonomiska banden mellan Europa och Asien i en tid av geopolitisk osäkerhet.",
+      "category": "Ekonomi",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/utrikes/the-mother-of-all-deals-forvantas-dubbla-eus-export-till-indien",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "200 000 Coop-kunder drabbade av dataintrång – experter varnar för AI-attacker",
+      "summary": "Omkring 200 000 kunder hos **Coop** har fått sina personuppgifter läckta i ett dataintrång. Samtidigt varnar IT-säkerhetsspecialister för att **AI** gör nätbedrägerier och cyberattacker betydligt mer träffsäkra.",
+      "why_it_matters": "Sårbarheten hos stora svenska konsumentbolag blottläggs i en tid då kriminella aktörer snabbt skala upp sina attacker med hjälp av AI.",
+      "category": "Teknik",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/inrikes/200-000-coopkunder-drabbade-av-dataintrang",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Rekordstor fångutväxling mellan Ryssland och Ukraina",
+      "summary": "Över 2 000 krigsfångar har utväxlats mellan länderna i Belarus i den största fångutväxlingen sedan krigets början. USA-sändebuden **Jared Kushner** och **Steve Witkoff** var på plats under utväxlingen.",
+      "why_it_matters": "Visar att diplomatiska kanaler och humanitära överenskommelser fortfarande är möjliga trots det politiska dödläget.",
+      "category": "Världen",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-ukraine-prisoners-01-jhmf/16dc-ukraine-prisoners-01-jhmf-mediumSquareAt3X-v2.jpg",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "G20-toppmötet avslutat – stor splittring kring Ryssland och Ukraina",
+      "summary": "G20-mötet i Florida avslutades där **Donald Trump** markerade USA som världens obestridda ledare. Samtidigt har diplomatiska spänningar uppstått då **europeiska ledare** hamnat i skuggan av relationerna till Ryssland.",
+      "why_it_matters": "Belyser en växande spricka mellan USA och dess traditionella europeiska allierade i synen på rysk diplomati och kriget i Ukraina.",
+      "category": "Världen",
+      "source": "NYT > World News",
+      "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-G20-Europe-01-bwkf/16int-G20-Europe-01-bwkf-mediumSquareAt3X.jpg",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Svenskt par i 20-årsåldern häktat på Cypern för kontraktsmord",
+      "summary": "Ett ungt par från Örnsköldsvik sitter häktat på **Cypern** misstänkta för inblandning i ett omfattande fall av planlagda kontraktsmord. Det visar handlingar från domstolen som **SVT** tagit del av.",
+      "why_it_matters": "Understryker hur den svenska gängkriminaliteten och beställningsmorden förgrenar sig utomlands.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/vasternorrland/ungt-par-fran-ornskoldsvik-haktat-pa-cypern-misstanks-for-planlagda-kontraktsmord",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Polisen slår larm: 14 kvinnor kopplas till grova våldsdåd i Östergötland",
+      "summary": "Kvinnor och unga tjejer dras i allt högre utsträckning in i kriminella nätverk i region Öst. **Polisen** har under året registrerat 14 fall kopplade till **grovt våld**, vilket är en markant ökning på två år.",
+      "why_it_matters": "Visar på en oroande utveckling där rekryteringsmönstren för grov organiserad brottslighet förändras.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/ost/14-kvinnor-kopplas-till-grova-valdsdad-i-region-ost",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "USA:s högsta domstol prövar Trumps överklagande i förtalsmål",
+      "summary": "**Högsta domstolen** i USA har beviljat prövningstillstånd för **Donald Trumps** överklagande gällande skadeståndet till E Jean Carroll. Trump ålades tidigare att betala 83 miljoner dollar för förtal.",
+      "why_it_matters": "En viktig juridisk prövning som sätter gränserna för en sittande presidents rättsliga immunitet och ansvar.",
+      "category": "Världen",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Två FN-soldater dödade i Syrien av israelisk artillerield",
+      "summary": "Två nepalesiska fredsbevarare har dödats i södra Syrien efter att en FN-anläggning träffats. Israels militär hävdar att beskjutningen skedde av **misstag**, vilket bekräftats av FN-chefen **António Guterres**.",
+      "why_it_matters": "Ökar den geopolitiska spänningen i gränsregionen och väcker hård kritik kring säkerheten för FN-personal.",
+      "category": "Världen",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Tysk delstat röstar för att bryta avtal med public service",
+      "summary": "Lokalstyret i Sachsen-Anhalt, lett av högerpopulistiska **AfD**, har röstat för att säga upp delstatens avtal med public service-bolaget MDR. Beslutet kallas av kritiker för startskottet på ett **kulturkrig** mot oberoende medier.",
+      "why_it_matters": "Utgör ett precedensfall i Tyskland där AfD för första gången omsätter sin mediekritik i politiska beslut.",
+      "category": "Världen",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/kultur/tysk-delstat-vill-bryta-med-public-service-bolag",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "SD-topp uppmanar Socialdemokraterna att öppna för samarbete",
+      "summary": "SD-toppen **Magnus Persson** råder S att snabbt rycka \"SD-plåstret\" och inleda samtal om politiska samarbetsformer. Inom **Socialdemokraterna** är motståndet mot en sådan kursändring alltjämt kompakt.",
+      "why_it_matters": "Illustrerar det politiska spelet och försöken att rita om det parlamentariska landskapet i Sverige.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/inrikes/partitoppens-rad-till-s-ryck-sd-plastret-snabbt",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Italien förbjuder sociala medier för barn under 13 år",
+      "summary": "**Italien** inför nu ett totalförbud mot sociala medier för alla barn under 13 år. Åtgärden tas för att skydda ungas **psykiska hälsa**, samtidigt som genomförandet väntas bli en stor utmaning.",
+      "why_it_matters": "Ett tydligt exempel på den växande europeiska trenden att reglera techjättarna till skydd för minderåriga.",
+      "category": "Teknik",
+      "source": "NYT > World News",
+      "url": "https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html",
+      "image_url": "https://static01.nyt.com/images/2026/06/15/multimedia/15int-social-media-bans-wtk-HFO-top-qzwg/15int-social-media-bans-wtk-HFO-top-qzwg-mediumSquareAt3X.jpg",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Akut energikris tvingar Iran att stänga skolor och fabriker",
+      "summary": "Allvarlig gasbrist under vinterkylan har tvingat **Iran** att stänga ner stora delar av samhället. Trots enorma naturtillgångar lider landet av svår **misskötsel** och bristande investeringar.",
+      "why_it_matters": "Visar på betydande strukturella svagheter i Irans ekonomi som skapar folkligt missnöje.",
+      "category": "Världen",
+      "source": "NYT > World News",
+      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/15/multimedia/15iran-energy-01-cklf/15iran-energy-01-cklf-mediumSquareAt3X.jpg",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Storbritannien inför ny hushållsavgift för att finansiera BBC",
+      "summary": "Storbritanniens regering inför en ny avgift på ca 192 dollar per hushåll för att säkra finansieringen för **BBC**. Beslutet tas i takt med att tittarna i allt högre grad väljer bort **traditionell tv**.",
+      "why_it_matters": "Speglar den globala krisen för traditionella medier när konsumenterna flyttar till strömningstjänster.",
+      "category": "Kultur",
+      "source": "NYT > World News",
+      "url": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-UK-BBC-gtfj/16int-UK-BBC-gtfj-mediumSquareAt3X.jpg",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Kommun mörkade vittne vid sexuellt övergrepp på LSS-boende",
+      "summary": "En anställd på ett LSS-boende i **Luleå** utreds för grovt sexövergrepp mot en brukare. Kommunen vägrade dock under flera veckor att uppge för **polisen** vem som hade bevittnat händelsen.",
+      "why_it_matters": "Reser allvarliga frågor om mörkläggningskultur och rättssäkerhet inom kommunal omsorg.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/norrbotten/sexovergrepp-pa-lss-boende-utreds-lulea-kommun-hemligholl-vittne",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Förskollärare döms i hovrätten efter tejpade barns munnar",
+      "summary": "**Hovrätten** ändrar den friande domen mot läraren som satte tejp över munnen på barn i en förskoleklass i Göteborg. Hon döms för **ofredande** till dagsböter samt skadestånd till barnen.",
+      "why_it_matters": "Markerar en juridisk gräns för kränkande behandling och disciplinåtgärder inom skolväsendet.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/vast/larare-satte-tejp-over-barns-munnar-doms-i-hovratten",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Amazonas ikoniske urfolksledare Chief Raoni avliden",
+      "summary": "Den brasilianske urfolksledaren **Chief Raoni Metuktire** har avlidit 94 år gammal. Raoni blev känd globalt under 1980-talet då han tillsammans med artisten **Sting** kämpade för regnskogens bevarande.",
+      "why_it_matters": "Betecknar slutet på en era för den globala miljörörelsen och kampen för urfolks rättigheter.",
+      "category": "Klimat",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Stenhård kritik mot Marvels storsatsning Avengers Doomsday",
+      "summary": "Kritiker dömer ut den nya Marvel-filmen **Avengers Doomsday** som en stor besvikelse. Flera recensenter ifrågasätter om det är filmstudiots **sämsta verk** hittills.",
+      "why_it_matters": "Visar på en tilltagande utmattning i filmbranschen gällande stora superhjältefranchiser.",
+      "category": "Kultur",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Israels premiärminister fördömer rasistiska attacker i Jerusalem",
+      "summary": "Israels premiärminister **Gadi Eisenkot** riktar hård kritik mot protestanter som attackerade araber i Jerusalem. Han anklagade sin företrädare **Benjamin Netanyahu** för att ha piskat upp stämningen.",
+      "why_it_matters": "Belyser djupa inrikespolitiska klyftor och etniska spänningar i Israel under den nya ledningen.",
+      "category": "Världen",
+      "source": "NYT > World News",
+      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "USA tar över som Kubas viktigaste mat- och bränsleleverantör",
+      "summary": "Hårda **USA-sanktioner** har fått Kubas jordbruk att kollapsa till krigsnivåer. Samtidigt har USA paradoxalt nog blivit önations huvudsakliga leverantör av **livsmedel** för första gången sedan revolutionen.",
+      "why_it_matters": "Markerar ett historiskt skifte i Karibien där Kuba blir helt beroende av sin tidigare huvudfiende.",
+      "category": "Ekonomi",
+      "source": "NYT > World News",
+      "url": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-cuba-depend-clwb/16int-cuba-depend-clwb-mediumSquareAt3X.jpg",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Helle Rossing blir ny chef på Folkteatern i Göteborg",
+      "summary": "Den dansk-svenska regissören och skådespelaren **Helle Rossing** tar över som konstnärlig ledare för Folkteatern i Göteborg. Hon siktar på att skapa en teater som **inte backar** för svåra ämnen.",
+      "why_it_matters": "En viktig ledarväxling i en av Sveriges mest profilerade kulturinstitutioner.",
+      "category": "Kultur",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/kultur/hon-blir-ny-chef-pa-folkteatern-i-goteborg",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "OpenAI lanserar Skydive: Röststyrd datorinteraktion i realtid",
+      "summary": "OpenAI introducerar **Skydive**, ett nytt verktyg som låter användare styra och navigera datorn i hög hastighet genom direkta röstkommandon till **OpenAI**:s modeller. Systemet representerar nästa steg för agentbaserad automatisering direkt i operativsystemet.",
+      "why_it_matters": "Det markerar övergången från rena textbaserade promptar till multimodala 'Computer-Using Agents' (CUA) som kan utföra komplexa arbetsflöden snabbare än manuell inmatning.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Anthropics nya AI-upptäckt sätter fart på kapplöpningen för internetsäkerhet",
+      "summary": "Forskare hos **Anthropic** samlade nyligen ledande experter för att varna om en alarmerande upptäckt kring hur avancerad AI kan underminera befintlig kryptering. Upptäckten tvingar säkerhetsbranschen att snabbt omvärdera infrastruktur för **cybersäkerhet**.",
+      "why_it_matters": "Om frontiermodeller utvecklar förmågan att knäcka krypteringsstandarder måste hela det globala nätverkets säkerhetsarkitektur uppgraderas till post-kvant- och AI-resistent kryptering.",
+      "category": "Säkerhet & Etik",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-encryption-wmgp/dc-encryption-wmgp-mediumSquareAt3X.jpg",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Nvidia utmanar med sin första öppna beslutsmodell",
+      "summary": "**Nvidia** breddar sin mjukvaruportfölj genom att släppa sin allra första **öppna beslutsmodell** med öppna vikter. Modellen är designad för komplex slutledningsförmåga och avancerat beslutsfattande i autonoma system.",
+      "why_it_matters": "Nvidias steg mot öppna vikter för resonemang och beslutsfattande accelererar utvecklingen av autonoma agenter och robotik utan beroende av stängda API:er.",
+      "category": "AGI & Forskning",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Tuesday Labs vill ta fysisk AI till hemmen med vänligare robotdesign",
+      "summary": "Robotikstartuppen **Tuesday Labs** satsar på att tillgängliggöra **fysisk AI** i hemmiljöer genom att utveckla mer tillmötesgående och söta robotar snarare än skrämmande androider. Bolaget tror att social acceptans är nyckeln till storskalig adoption.",
+      "why_it_matters": "Humanoid robotik och hushållsrobotar möter ofta hinder i form av 'uncanny valley' och användaroro; formfaktorn är avgörande för att konsumenter ska släppa in autonoma maskiner i hemmet.",
+      "category": "Humanoid Robotik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "OpenAI-granskaren Goodfire tar in 200 miljoner dollar",
+      "summary": "Säkerhetsföretaget **Goodfire**, som anlitats av **OpenAI** för att genomlysa och förstå komplexa modeller, tar in 200 miljoner dollar till en värdering på 2,1 miljarder dollar. Bolaget specialiserar sig på 'mechanistic interpretability' och djupgående modellkontroll.",
+      "why_it_matters": "När modeller närmar sig AGI blir tolkbarhet ('interpretability') den mest kritiska flaskhalsen för att säkerställa att systemen förblir styrbara och inte uppvisar oönskat autonomt beteende.",
+      "category": "Säkerhet & Etik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Perplexity värderas till 35 miljarder dollar i ny runda ledd av Nvidia",
+      "summary": "AI-sökmotorn **Perplexity** har säkrat en ny investeringsrunda till en värdering av 35 miljarder dollar, med deltagande från bland annat **Nvidia**. Framgången drivs framför allt av bolagets lyckade omställning mot företagsmarknaden.",
+      "why_it_matters": "Visar att specialiserade sök- och syntesagenter med djup integration av kunskapsgrafer kan bygga hållbara och lönsamma ekosystem mot etablerade sökjättar.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Neuralwatt dubblerar inferenskapacitet utan extra energibehov",
+      "summary": "Teknikbolaget **Neuralwatt** har presenterat mjukvara som enligt uppgift kan fördubbla befintliga datacopters **inferenskapacitet** utan krav på utökad elförsörjning. Metoden optimerar hur beräkningslaster distribueras dynamiskt över klustren.",
+      "why_it_matters": "Energibristen är det största fysiska hindret för AI-skalning; energieffektiv inferensmjukvara kan förlänga livslängden på nuvarande datacenterinfrastruktur avsevärt.",
+      "category": "AI-Hårdvara",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Claude låter användare generera mobila widgets on-the-fly",
+      "summary": "Anthropic har uppdaterat **Claude** med stöd för att skapa anpassade widgets för iOS och Android enbart via naturligt språk. Användare beskriver funktion och gränssnitt, varpå modellen bygger och kör appleten direkt i **mobilgränssnittet**.",
+      "why_it_matters": "Pekar mot en framtid där statiska mobilappar ersätts av dynamiska, engångsgenererade mikro-gränssnitt skapade av LLM:er i realtid.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Kara kyler AI-chip med labbodlade diamanter",
+      "summary": "Hårdvarustartuppen **Kara** tar in 8,2 miljoner dollar för att lösa värmeproblemen i datacenter genom termiska substrat av **labbodlade diamanter**. Lösningen riktar sig direkt mot extremt värmeintensiva AI-acceleratorer.",
+      "why_it_matters": "Efterhand som TDP för nästa generations tränings- och inferensprocessorer överstiger kilowattgränsen krävs radikalt nya material med extrem värmeledningsförmåga.",
+      "category": "AI-Hårdvara",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Flera amerikanska delstater stämmer AI-jättar för 'extremt farlig verksamhet'",
+      "summary": "En koalition av delstater stämmer bolag som **OpenAI** och **Anthropic** och likställer okontrollerad utveckling av frontiermodeller med nukleär verksamhet. Stämningen kräver federalt påtvingade säkerhetsgränser under lagstiftning om farlig verksamhet.",
+      "why_it_matters": "Detta kan etablera ett prejudikat där AI-utveckling juridiskt klassificeras på samma nivå som biologiska risker eller radioaktiva ämnen, vilket drastiskt kan bromsa träningshastigheten.",
+      "category": "Säkerhet & Etik",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/15/multimedia/15biz-AI-SUIT-jqpm/15biz-AI-SUIT-jqpm-mediumSquareAt3X.jpg",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Ny typ av cyberangrepp kapar kodningsagenter via konfigurationsfiler",
+      "summary": "Säkerhetsforskare har identifierat en ny attackvektor riktad mot **autonoma kodagenter**. Skadlig kod injiceras i konfigurationsfiler som läses in varje gång agenten initierar en **arbetssession**, vilket ger angriparen tyst kontroll över kodbasen.",
+      "why_it_matters": "När utvecklare överlåter allt mer systemarkitektur till agenter blir själva agentmiljön ett primärt mål för leverantörskedjeattacker (supply chain attacks).",
+      "category": "Säkerhet & Etik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "AI-agentsvärmar drabbas av problem med 'meningslöst arbete'",
+      "summary": "Forskare slår larm om att autonoma svärmar av **AI-agenter** tenderar att fastna i interna rundgångar och producera ytligt arbete utan reellt värde. Trots imponerande beräkningsaktivitet är det svårt att säkerställa meningsfull **måluppfyllelse**.",
+      "why_it_matters": "Belyser begränsningarna med nuvarande multi-agent-arkitekturer där koordinationsförluster och brus kan överstiga vinsterna med parallell problemlösning.",
+      "category": "AGI & Forskning",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Nvidia pausar leveranser av AI-chip till Kina trots godkända exportregler",
+      "summary": "**Nvidia** har oväntat pausat leveranser av vissa specialanpassade **AI-processorer** till kinesiska kunder. Åtgärden sker trots att hårdvaran tekniskt sett uppfyller rådande amerikanska exportrestriktioner.",
+      "why_it_matters": "Visar hur hårdvaruleverantörer tvingas till överdriven försiktighet mitt i det geopolitiska halvledarkriget, vilket ytterligare stryper Kinas tillgång till modern beräkningskraft.",
+      "category": "AI-Hårdvara",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Kinesiska AI-bolag varnar för 'kanonmat'-status utan Nvidia-hårdvara",
+      "summary": "Ledande kinesiska teknikföretag slår larm om att inhemsk chiptillverkning halkar efter och inte kan ersätta **Nvidia**. Utan tillgång till spjutspetsarkitektur fruktar grundare att deras **AI-modeller** snabbt blir obsoleta.",
+      "why_it_matters": "Illustrerar hur klyftan mellan västerländsk och kinesisk AI-förmåga riskerar att vidgas i grundmodelltillverkningen när tillgången till avancerad processteknik stryps.",
+      "category": "AI-Hårdvara",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/16/business/16biz-nw-chips/16biz-nw-chips-mediumSquareAt3X.jpg",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Adobe låter användare stänga av generativ AI i Photoshop och Lightroom",
+      "summary": "**Adobe** rullar ut en ny inställning som låter kreatörer helt avaktivera verktyg som **Generative Fill**. Åtgärden kommer efter omfattande protester från fotografer gällande autenticitet och upphovsrättsliga frågor.",
+      "why_it_matters": "Markerar ett viktigt skifte där professionella kreatörer efterfrågar verifierbar äkthet ('provenance') som motvikt till den allestädes närvarande AI-syntesen.",
+      "category": "Säkerhet & Etik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Brittiska konkurrensverket tvingar WhatsApp att öppna upp för externa AI-agenter",
+      "summary": "Storbritanniens konkurrensmyndighet (CMA) beordrar **Meta** att tillåta konkurrerande **AI-agenter** på WhatsApp. Beslutet fattades efter att Meta blockerat tredjepartsagenten Instinct till förmån för sin egen plattform.",
+      "why_it_matters": "Ett avgörande antitrustbeslut som kan förhindra att meddelandeplattformar agerar grindvakter och låser in användare i sina egna proprietära LLM-ekosystem.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Apple senarelägger Siri Recap och Live Rewind",
+      "summary": "**Apple** meddelar att de avancerade ljudintelligensfunktionerna **Siri Recap** och Live Rewind inte inkluderas i nästa mjukvaruuppdatering. Bolaget behöver mer tid för att förfina modellernas tillförlitlighet och lokala inferens.",
+      "why_it_matters": "Understryker utmaningen i att köra komplexa multimodala kontextmodeller on-device med bibehållen batteritid och hög precision i realtid.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Ökade finansieringsrisker skakar specialiserade AI-molnbolag",
+      "summary": "Så kallade **neoclouds**, unga datacenterbolag som specialiserat sig enbart på **GPU-infrastruktur**, möter växande skepsis kring sina skuldmodeller. Frågetecken väcks kring huruvida kalkylerna håller om inferenspriserna fortsätter sjunka drastiskt.",
+      "why_it_matters": "En finansiell korrigering bland infrastrukturleverantörer kan leda till konsolidering och förändrade marginaler för träning av nästa generations modeller.",
+      "category": "AI-Hårdvara",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/11BIZ-Neoclouds-mzpt/11BIZ-Neoclouds-mzpt-mediumSquareAt3X.jpg",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Allstate bekräftar: Massivt systemavbrott orsakades av AI-driven cyberattack",
+      "summary": "Försäkringsjätten **Allstate** erkänner att ett omfattande haveri i deras IT-infrastruktur orsakades av sofistikerade **AI-drivna cyberangrepp**. Angriparna använde automatiserade system för att kringgå traditionella intrångsskydd.",
+      "why_it_matters": "Detta är ett av de första bekräftade fallen där storskaliga systemstörningar hos ett storbolag direkt tillskrivs autonoma AI-verktyg på angriparens sida.",
+      "category": "Säkerhet & Etik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Oracle säkrar finansiering för AI-infrastruktur fram till 2030",
+      "summary": "**Oracle** tillbakavisar farhågor om en avmattning i AI-investeringar och hävdar att deras massiva utbyggnad av **datacenter** är fullt finansierad fram till 2030. Bolaget fortsätter att teckna gigantiska avtal om dedikerade beräkningskluster.",
+      "why_it_matters": "Bekräftar att techjättarna ser långsiktig tillgång till beräkningskapacitet och elförsörjning som ett flerårigt kapplöpningsscenario snarare än en tillfällig investeringsvåg.",
+      "category": "AI-Hårdvara",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
     {
       "title": "G20-toppmötet avslutas: Djup splittring kring Ukraina och Ryssland",
       "summary": "Toppmötet i Florida avslutades efter hårda ordväxlingar där **Donald Trump** lade skulden för krigets fortsättning på Ukrainas president Volodymyr Zelenskyj. Samtidigt väckte bilder på amerikanska toppföreträdare som festade med Rysslands utrikesminister **Sergej Lavrov** starka reaktioner bland västliga allierade.",
@@ -193,16 +593,6 @@
       "date": "2026-12-16"
     },
     {
-      "title": "Energirika Iran hotas av akut vinterkris och elbrist",
-      "summary": "Trots enorma naturgasreserver lider Iran av allvarlig energibrist på grund av mångårig misskötsel och uteblivna investeringar. Den hotande **elkrisen** förvärras av sanktioner och kalla temperaturer.",
-      "why_it_matters": "Ekonomisk kollaps och strömavbrott kan utlösa nya folkliga protester mot präststyret i Teheran.",
-      "category": "Ekonomi",
-      "source": "NYT > World News",
-      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/15/multimedia/15iran-energy-01-cklf/15iran-energy-01-cklf-mediumSquareAt3X.jpg",
-      "date": "2026-12-16"
-    },
-    {
       "title": "Historisk dom i Sydafrika skärper kravet på samtycke vid våldtäkt",
       "summary": "Sydafrikas författningsdomstol har upphävt delar av den gamla våldtäktslagstiftningen för att täppa till ett juridiskt kryphål. Domslutet slår fast att **samtycke** ovillkorligen måste föreligga för att fria från **sexualbrott**.",
       "why_it_matters": "En milstolpe för kvinnors rättigheter i ett land som länge plågats av extremt höga nivåer av könsrelaterat våld.",
@@ -303,16 +693,6 @@
       "date": "2026-12-16"
     },
     {
-      "title": "Amazonas legendariske beskyddare Raoni Metuktire är död",
-      "summary": "Urbefolkningsledaren **Chief Raoni** har avlidit vid 94 års ålder efter decennier av global kamp för regnskogen. Han blev en världskänd ikon för **miljörörelsen** efter sina internationella kampanjer under 1980-talet.",
-      "why_it_matters": "En tung förlust för urfolksrättigheter och bevarandet av världens mest hotade ekosystem.",
-      "category": "Klimat",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
       "title": "Sångikonen Dionne Warwick avslutar artistkarriären vid 86",
       "summary": "Efter nästan 66 år på scenen meddelar den legendariska soulartisten **Dionne Warwick** sin pensionering. Hon förklarade beslutet på sociala medier med att ”fötterna börjar bli lite trötta” efter en enastående **musikalisk karriär**.",
       "why_it_matters": "Slutet på en era för amerikansk populärmusik och en av tidernas mest framgångsrika vokalister.",
@@ -403,172 +783,12 @@
       "date": "2026-12-16"
     },
     {
-      "title": "Nvidia lanserar sin första öppna beslutsmodell för att utmana Jev",
-      "summary": "Nvidia fortsätter att bredda sin portfölj och har lanserat sin allra första öppna beslutsmodell (**decision model**). Satsningen syftar till att utmana konkurrenter inom autonoma **AI-system** som hanterar komplex planering och beslutsfattande.",
-      "why_it_matters": "Steget från ren textgenerering till öppna modeller optimerade för logiskt beslutsfattande är avgörande för att bygga tillförlitliga autonoma agenter inom industrin.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "OpenAI lanserar Skydive – röststyrd datorinteraktion i realtid",
-      "summary": "Det nya gränssnittet Skydive från **OpenAI** gör det möjligt att styra datorn blixtsnabbt enbart med rösten. Lösningen kopplar ihop företagets avancerade **multimodala modeller** direkt med operativsystemets användargränssnitt.",
-      "why_it_matters": "Röststyrd datoranvändning ('computer use') markerar ett skifte från manuell inmatning till helt automatiserade digitala assistenter som opererar mjukvara självständigt.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Kan en sötare robot ge fysisk AI snabbare insteg i hemmen?",
-      "summary": "Robotikföretaget Tuesday Labs satsar på en mjuk och tilltalande design för att bana väg för **fysisk AI** i hemmiljö. Bolaget menar att emotionell acceptans är nyckeln för att **servicerobotar** ska välkomnas i vardagen snarare än att upplevas som hotfulla.",
-      "why_it_matters": "Formfaktor och mänsklig interaktionsdesign är minst lika kritiska flaskhalsar som rörelsemotorik när robotik ska kommersialiseras i konsumentledet.",
-      "category": "Humanoid Robotik",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Anthropics AI-upptäckt startar kapplöpning för att säkra internet",
-      "summary": "**Anthropic** samlade nyligen ledande cybersäkerhetsexperter efter att ha gjort ett oroväckande genombrott kring hur **LLM-modeller** kan utnyttja sårbarheter i digital infrastruktur. Upptäckten har initierat ett brådskande arbete för att stärka krypteringsprotokoll globalt.",
-      "why_it_matters": "När frontier-modeller utvecklar förmågor att identifiera och knäcka komplexa sårbarheter utmanas grundvalarna för modern internetsäkerhet.",
-      "category": "Säkerhet & Etik",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-encryption-wmgp/dc-encryption-wmgp-mediumSquareAt3X.jpg",
-      "date": "2026-12-16"
-    },
-    {
       "title": "Google rullar ut ny Gemini-agent i global offensiv",
       "summary": "Google lanserar nu en ny autonom **Gemini-agent** i USA, Kanada, Australien och Sydkorea för att konkurrera med rivaler som Muse. Agenten är utvecklad för att hantera mer proaktiva och komplexa flerstegsuppgifter direkt i användarens **digitala ekosystem**.",
       "why_it_matters": "Striden mellan techjättarna rör sig snabbt bortom chattbottar mot agenter som har fullmakt att handla och exekvera arbetsflöden autonomt.",
       "category": "LLM & Modeller",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Goodfire tar in 200 miljoner dollar för revision av AI-säkerhet",
-      "summary": "Säkerhetsbolaget Goodfire har värderats till 2,1 miljarder dollar efter en ny kapitalrunda. Bolaget anlitas bland annat av **OpenAI** för att genomlysa och öka förståelsen för hur avancerade **frontier-modeller** fattar beslut i grunden.",
-      "why_it_matters": "Mekanistisk tolkningsbarhet (interpretability) utvecklas snabbt till en egen mångmiljardindustri som är nödvändig för att garantera anpassning och kontroll inför AGI.",
-      "category": "Säkerhet & Etik",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Allstate bekräftar: Enormt IT-haveri orsakades av AI-drivna cyberangrepp",
-      "summary": "Försäkringsjätten Allstate bekräftar att ett omfattande driftstopp orsakades av koordinerade **AI-drivna cyberattacker**. Händelsen belyser sårbarheten hos storskaliga **IT-system** när autonoma verktyg utnyttjas av illasinnade aktörer.",
-      "why_it_matters": "Detta visar att maskininlärningsdrivna cyberattacker har nått en mognadsgrad där de kan slå ut kritisk infrastruktur hos storföretag.",
-      "category": "Säkerhet & Etik",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Nytt cyberangrepp infiltrerar autonoma kodningsagenter",
-      "summary": "Ett nyupptäckt virus riktar sig specifikt mot **kodningsagenter** genom att manipulera konfigurationsfiler som läses in vid varje ny session. Attacken utnyttjar agentens behörigheter för att köra skadlig kod i utvecklarens lokala **arbetsmiljö** utan upptäckt.",
-      "why_it_matters": "När AI-agenter ges autonom terminalåtkomst och modifieringsrättigheter uppstår helt nya attackvektorer som kringgår traditionella säkerhetslösningar.",
-      "category": "Säkerhet & Etik",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Neuralwatt dubblerar slutledningskapacitet utan nya kraftverk",
-      "summary": "Mjukvarustartuppen Neuralwatt lanserar teknik som påstås fördubbla kapaciteten för **AI-slutledning** i befintliga datacenter utan ökat energibehov. Genom aggressiv beräkningsoptimering vill bolaget lösa den akuta bristen på **elnätskapacitet**.",
-      "why_it_matters": "Inference står för merparten av driftskostnaden för AI; mjukvarulösningar som drastiskt kapar energiförbrukningen per token är avgörande för storskalig expansion.",
-      "category": "AI-Hårdvara",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Kara kyler AI-chip med labbodlade diamanter",
-      "summary": "Startuppen Kara har tagit in 8,2 miljoner dollar för att lösa överhettning i moderna **AI-chip** med hjälp av syntetiska diamanter. Materialets exceptionella värmeledningsförmåga ska möjliggöra tätare och mer kraftfulla **serverkluster**.",
-      "why_it_matters": "Värmeavledning sätter den fysiska gränsen för hur hårt framtida acceleratorer kan drivas i datacenter.",
-      "category": "AI-Hårdvara",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "AI-agenter fastnar i ineffektivt 'låtsasarbete'",
-      "summary": "Forskare uppmärksammar att svärmar av **AI-agenter** allt oftare hamnar i interna loopar och utför ytligt rutinarbete utan att faktiskt slutföra målen. Utmaningen ligger i att utvärdera och styra vad autonoma **multi-agentsystem** faktiskt åstadkommer i praktiken.",
-      "why_it_matters": "Att mäta meningsfull produktivitet hos självstyrande agenter är en central utmaning för att nå generell artificiell intelligens i arbetslivet.",
-      "category": "AGI & Forskning",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Nvidia pausar leveranser av AI-chip till Kina",
-      "summary": "**Nvidia** har stoppat leveranserna av flera AI-processorer till den kinesiska marknaden trots att försäljningen formellt inte bryter mot USA:s nuvarande exportregler. Pausen sker i skuggan av ökad geopolitisk granskning kring otillåten spridning av **hårdvara för AI**.",
-      "why_it_matters": "Halvledarblockader formar den globala maktbalansen inom AI och driver kinesiska aktörer mot inhemsk hårdvaruinnovation.",
-      "category": "AI-Hårdvara",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Perplexity värderas till 35 miljarder dollar med stöd från Nvidia",
-      "summary": "AI-sökbolaget Perplexity har säkrat en ny värdering på 35 miljarder dollar i en finansieringsrunda där **Nvidia** deltar. Företagets framgångsrika expansion inom **företags-AI** visar på ett växande intresse för agenter som ersätter traditionella sökmotorer.",
-      "why_it_matters": "Bekräftar att sökagenter och informationssyntes på företagsnivå är en av de starkaste kommersiella tillämpningarna inom generativ AI.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Brittiska CMA tvingar WhatsApp att öppna upp för externa AI-agenter",
-      "summary": "Storbritanniens konkurrensmyndighet CMA har ålagt Meta att tillåta externa **AI-agenter** på WhatsApp medan en utredning pågår. Beslutet togs efter att Meta stängt ute konkurrenten Instinct för att gynna sin egen plattform och modellen **Muse**.",
-      "why_it_matters": "Ett viktigt antitrustprejudikat som kan tvinga stora plattformar att fungera som neutral infrastruktur för konkurrerande AI-assistenter.",
-      "category": "Säkerhet & Etik",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Anthropic låter Claude bygga mobilwidgets på begäran",
-      "summary": "**Anthropic** har introducerat en funktion där användare kan instruera **Claude** att programmera och driftsätta anpassade widgets direkt i iOS och Android. Systemet genererar och exekverar nödvändig kod i realtid utifrån naturligt språk.",
-      "why_it_matters": "Markerar ett steg mot 'on-demand software' där användare skapar sina egna gränssnitt i realtid istället för att använda färdiga appar.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Finansieringskris skakar specialiserade AI-datacenter",
-      "summary": "Så kallade 'neoclouds' – specialiserade utmanare inom **AI-infrastruktur** – möter växande finansiella svårigheter när oron för deras höga skuldsättning tilltar. Osäkerheten ökar kring om efterfrågan kan bära de massiva kapitalinvesteringarna i **GPU-kluster**.",
-      "why_it_matters": "Om nischade molnleverantörer faller riskerar beräkningskapaciteten att återigen koncentreras helt till de traditionella hyperscalers.",
-      "category": "AI-Hårdvara",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/11BIZ-Neoclouds-mzpt/11BIZ-Neoclouds-mzpt-mediumSquareAt3X.jpg",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Oracle säkrar AI-utbyggnad fram till 2030",
-      "summary": "Oracle avvisar oron för en avtagande marknad och meddelar att deras investeringar i **AI-infrastruktur** är fullt finansierade fram till 2030. Samtidigt visar bolagets rapporter på ett fortsatt glapp mellan gigantiska investeringar i **datacenter** och realiserade intäkter.",
-      "why_it_matters": "Visar att storspelarna i branschen fortsätter att investera aggressivt i långsiktig hårdvarukapacitet trots kortsiktig marknadsskepsis.",
-      "category": "AI-Hårdvara",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
       "image_url": "",
       "date": "2026-12-16"
     },
@@ -589,16 +809,6 @@
       "category": "Säkerhet & Etik",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Apple senarelägger avancerade Siri-funktioner",
-      "summary": "Apple bekräftar att funktionerna Siri Recap och Live Rewind inte lanseras i nästa mjukvaruuppdatering. Företaget arbetar vidare med att förfina sin teknik för **ljudintelligens** innan de nya verktygen integreras i **Apple Intelligence**.",
-      "why_it_matters": "Visar på komplexiteten i att lansera tillförlitliga, ständigt lyssnande multimodala modeller med strikta krav på integritet och lokal bearbetning.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
       "image_url": "",
       "date": "2026-12-16"
     },
