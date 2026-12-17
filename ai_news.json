@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17 05:28 UTC",
+  "updated_at": "2026-12-17 12:45 UTC",
   "articles": [
     {
-      "title": "Tidigare forskare larmar: OpenAI och Anthropic kompromissade med säkerheten",
-      "summary": "Edsvurna vittnesmål från tidigare forskare vid **OpenAI** och **Anthropic** hävdar att kommersiell press och intern konkurrens har urholkat företagens förmåga att upprätthålla sina egna säkerhetsstandarder.",
-      "why_it_matters": "När kapplöpningen mot frontier-modeller prioriterar lanseringstempo framför riskmitigering ökar risken för systemiska sårbarheter och bristande kontroll över framtida AGI-system.",
+      "title": "Tidigare forskare larmar: OpenAI och Anthropic kompromissade med säkerhetskrav",
+      "summary": "Edsvurna vittnesmål från tidigare forskare hos **OpenAI** och **Anthropic** hävdar att kommersiell press och intern konkurrens ledde till att bolagen sänkte sina interna säkerhetsstandarder. Forskarna menar att de ekonomiska incitamenten underminerar bolagens förmåga att själva reglera riskerna med avancerade modeller.",
+      "why_it_matters": "Visar på den växande intressekonflikten mellan kommersiell kapplöpning och ansvarsfull AGI-utveckling när självreglering fallerar under marknadstryck.",
       "category": "Säkerhet & Etik",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
@@ -12,9 +12,9 @@
       "date": "2026-12-17"
     },
     {
-      "title": "Google lanserar Titanium – sin första dedikerade cybersäkerhetsmodell på frontier-nivå",
-      "summary": "**Google** har avtäckt **Titanium**, en specialiserad frontier-modell utformad för cybersäkerhet som redan använts för att upptäcka noll-dagars-sårbarheter i kritiska system.",
-      "why_it_matters": "Modellen markerar ett teknikskifte där autonoma AI-system tar över avancerad sårbarhetsanalys och hotdetektering i realtid.",
+      "title": "Google lanserar Titanium – sin första renodlade cybersäkerhetsmodell på gränsnivå",
+      "summary": "Google har presenterat **Titanium**, en specialiserad frontier-modell inriktad på cybersäkerhet. Modellen har redan använts av säkerhetsforskare för att identifiera kritiska nolldagssårbarheter i komplex infrastruktur.",
+      "why_it_matters": "Markerar ett skifte där specialiserade frontier-modeller blir avgörande verktyg både för offensiv sårbarhetsanalys och storskaligt defensivt cyberskydd.",
       "category": "LLM & Modeller",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
@@ -22,9 +22,19 @@
       "date": "2026-12-17"
     },
     {
-      "title": "Amerikanska delstater stämmer AI-bolag för farlig verksamhet likställd med kärnvapen",
-      "summary": "Flera delstatsåklagare stämmer **OpenAI** och **Anthropic** under befintliga lagar om allmänfarlig verksamhet för att tvinga fram säkrare utvecklingsprocesser av avancerade AI-modeller.",
-      "why_it_matters": "Detta visar på en ny juridisk strategi där tillsynsmyndigheter kringgår långsamma lagstiftningsprocesser och använder praxis för 'ultrahazardous activities' mot frontier-AI.",
+      "title": "Robotkapplöpningen: Simulerad träning mot verklig data i jakten på allmän robotintelligens",
+      "summary": "Ledande robotiklaboratorier kämpar med frågan om **fysisk AI** bäst tränas genom massiv insamling av sensordata från verkligheten eller via syntetiska simulationer. Teknikvalet avgör hur snabbt manipulerande robotarmar och humanoida system kan generalisera i okända miljöer.",
+      "why_it_matters": "Att lösa datafrågan för spatial intelligens är den sista stora flaskhalsen innan humanoida och autonoma robotar kan agera tillförlitligt i mänskliga miljöer.",
+      "category": "Humanoid Robotik",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16SCI-ROBOTIC-REVOLUTION-still-promo/16SCI-ROBOTIC-REVOLUTION-still-promo-mediumSquareAt3X.jpg",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Amerikanska delstater stämmer AI-bolag för 'extremt farlig verksamhet'",
+      "summary": "Flera delstater i USA har stämt ledande utvecklare och likställer storskalig **frontier AI** med kärnvapen och annan ultrafarlig verksamhet. Delstaternas åklagare kräver rättsliga begränsningar med stöd i befintlig skadestånds- och allmänfarlighetslagstiftning utan att vänta på ny federal lag.",
+      "why_it_matters": "Ett prejudicerande juridiskt grepp som kan hålla AI-laboratorier strikt skadeståndsansvariga för oförutsedda skador orsakade av deras mest kapabla modeller.",
       "category": "Säkerhet & Etik",
       "source": "NYT > Technology",
       "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
@@ -32,9 +42,9 @@
       "date": "2026-12-17"
     },
     {
-      "title": "Nvidia utmanar konkurrenterna med sin första öppna beslutsmodell",
-      "summary": "**Nvidia** breddar sin mjukvaruportfölj genom att släppa sin allra första open-weight **beslutsmodell**, avsedd för komplex slutledning och strategisk planering.",
-      "why_it_matters": "Öppna vikter för resonerande beslutsmodeller demokratiserar utvecklingen av agentiska AI-system utanför de stängda ekosystemen.",
+      "title": "Nvidia släpper sin första öppna beslutsmodell för autonoma agenter",
+      "summary": "**Nvidia** har lanserat sin första modell med öppna vikter särskilt tränad för komplext beslutsfattande och resonemang. Lanseringen utmanar etablerade proprietära aktörer och ger utvecklare större insyn i agenters planeringskedjor.",
+      "why_it_matters": "Beslutsmodeller med öppna vikter möjliggör mer transparenta, lokalt körda autonoma system och minskar beroendet av slutna API-ekosystem.",
       "category": "LLM & Modeller",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
@@ -42,19 +52,9 @@
       "date": "2026-12-17"
     },
     {
-      "title": "Ny typ av cyberangrepp riktas direkt mot autonoma kodningsagenter",
-      "summary": "Säkerhetsforskare har upptäckt skadlig kod som manipulerar konfigurationsfiler som **AI-agenter** läser in inför varje arbetssession, vilket i smyg infekterar utvecklingsmiljöer.",
-      "why_it_matters": "När kodgenerering automatiseras blir agenternas arbetsminne och konfigurationsfiler nya, kritiska attackytor för automatiserad spionage och kodinjektion.",
-      "category": "Säkerhet & Etik",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "image_url": "",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Tuesday Labs satsar på 'söta' robotar för att föra fysisk AI till hemmen",
-      "summary": "Robotikstartupen Tuesday Labs lanserar ett mer tilltalande, sällskapligt designspråk för att introducera **fysisk AI** och **hemrobotar** hos konsumenter istället för traditionellt industriella humanoida chassin.",
-      "why_it_matters": "Acceptans och formfaktor är lika viktiga som motorik och spatial intelligens för att förverkliga storskalig konsumentrobotik i vardagsmiljöer.",
+      "title": "Kan gulligare design få fysisk AI och hemrobotar accepterade snabbare?",
+      "summary": "Startupbolaget Tuesday Labs utvecklar **fysisk AI** med en mjuk och tillgänglig estetik i stället för industriell eller terminatorkänsla. Strategin bygger på att social acceptans och trygghet är nyckeln till att konsumenter släpper in autonoma robotar i vardagen.",
+      "why_it_matters": "Formfaktor och mänsklig interaktionsdesign (HRI) är lika avgörande som modellkapacitet för att lyckas med konsumentrobotik i hemmiljö.",
       "category": "Humanoid Robotik",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
@@ -62,49 +62,19 @@
       "date": "2026-12-17"
     },
     {
-      "title": "AI-agenter drabbas av 'busywork'-syndrom i autonoma svärmar",
-      "summary": "Trots framsteg i samordning mellan **autonoma agenter** visar nya studier att agentsvärmar tenderar att fastna i repetitivt och skenbart meningslöst arbete utan verklig framdrift.",
-      "why_it_matters": "Belyser en fundamental flaskhals inom AGI-arkitektur: hur man hanterar långsiktig målorientering, effektiv kontextkontroll och undviker beräkningsmässigt slöseri.",
-      "category": "AGI & Forskning",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "image_url": "",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Cyera tar in 1 miljard dollar för att säkra företags AI-agenter",
-      "summary": "Startupen Cyera har säkrat 1 miljard dollar till en värdering på 20 miljarder dollar för sin plattform som övervakar, begränsar och validerar beteendet hos **företagsagenter** i realtid.",
-      "why_it_matters": "Styrning och begränsning av agenters behörigheter är en av decenniets snabbast växande infrastrukturella utmaningar i takt med att agenter får verktygsåtkomst.",
+      "title": "Ny cyberattack saboterar autonoma kodningsagenter via sessionsfiler",
+      "summary": "Säkerhetsforskare varnar för en ny skadlig kod som riktar sig mot **AI-agenter** för programmering genom att manipulera konfigurationsfiler som läses in vid sessionens start. Genom att förgifta dessa filer kan angripare manipulera modellens genererade kod och exekvera skadliga kommandon dolt.",
+      "why_it_matters": "När mjukvaruutveckling automatiseras blir själva verktygskedjan och agentmiljön ett primärt mål för sofistikerade 'supply chain'-attacker.",
       "category": "Säkerhet & Etik",
       "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
       "image_url": "",
       "date": "2026-12-17"
     },
     {
-      "title": "Cognition förvärvar cybersäkerhetsbolaget Zellic för att skydda AI-kodaren Devin",
-      "summary": "**Cognition**, utvecklaren bakom **Devin**, genomför sitt andra cybersäkerhetsförvärv på två månader för att bygga in automatiserad kodgranskning och härdning.",
-      "why_it_matters": "För att mjukvaruutvecklande AI-modeller ska kunna driftsätta produktionskod autonomt krävs integrerad, automatisk verifiering mot sårbarheter direkt i genereringsloopen.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "image_url": "",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "OpenAI-granskaren Goodfire tar in 200 miljoner dollar för tolkbarhetsforskning",
-      "summary": "Säkerhets- och forskningsbolaget Goodfire värderas till 2,1 miljarder dollar efter att ha anlitats för att analysera de inre mekanismerna och styra kraftfulla modeller från **OpenAI**.",
-      "why_it_matters": "Mekanistisk tolkbarhet (mechanistic interpretability) är avgörande för att avkoda 'svarta lådan'-modeller och förhindra alignment-haverier i framtida frontier-system.",
-      "category": "AGI & Forskning",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "image_url": "",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Kinas AI-sektor varnar för kris efter skärpta restriktioner på Nvidia-hårdvara",
-      "summary": "Kinesiska AI-företag varnar för att de halkar efter globalt på grund av skärpta exportkontroller av **Nvidia**-kretsar och bristande inhemsk produktion av avancerade halvledare.",
-      "why_it_matters": "Hårdvarumonopol och exportblockader omformar den geopolitiska kartan för vem som har beräkningsresurser nog att träna nästa generations AGI.",
+      "title": "Kinas AI-sektor pressas hårt av skärpta exportrestriktioner på avancerade kretsar",
+      "summary": "Kinesiska AI-företag uttrycker oro för att halka efter i den globala kapplöpningen efter att USA strypt exporten av avancerade halvledare från **Nvidia**. Då inhemska kretsalternativ inte nått motsvarande prestanda riskerar bolagens träningskluster att stagnera.",
+      "why_it_matters": "Belyser hur hårdvarumonopol och geopolitisk halvledarkontroll fortsätter att forma den globala maktbalansen inom frontier-forskning.",
       "category": "AI-Hårdvara",
       "source": "NYT > Technology",
       "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
@@ -112,9 +82,9 @@
       "date": "2026-12-17"
     },
     {
-      "title": "Texas expanderar som halvledarnav med TSMC och Samsung",
-      "summary": "Nya planerade fabriksanläggningar i Texas stärker USA:s inhemska kapacitet för avancerad tillverkning av **halvledare** och AI-hårdvara via **TSMC** och **Samsung**.",
-      "why_it_matters": "Att minska beroendet av asiatiska tillverkningskedjor är en kritisk nationell säkerhetsfråga för att säkra kretsförsörjningen till framtida superkluster.",
+      "title": "Texas växer som halvledarnav med expansioner från TSMC och Samsung",
+      "summary": "Nya jätteanläggningar från **TSMC** och **Samsung** i Texas markerar en viktig milstolpe i USA:s satsning på att flytta mer tillverkning av ledande mikroprocessorer till hemmaplan. Satsningen ska säkra komponentförsörjningen för framtida AI-acceleratorer.",
+      "why_it_matters": "Geografisk diversifiering av fabrikation av spjutspetskretsar minskar sårbarheten för globala leveranskedjor och stärker västerländsk AI-infrastruktur.",
       "category": "AI-Hårdvara",
       "source": "NYT > Technology",
       "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
@@ -122,9 +92,9 @@
       "date": "2026-12-17"
     },
     {
-      "title": "Ökande finansiell press mot unga datacenterbolag inom AI-infrastruktur",
-      "summary": "Så kallade 'neoclouds' som specialiserat sig på **AI-datacenter** och GPU-uthyrning möter hårdare finansieringsvillkor när marginalerna pressas och kapitalkostnaderna rusar.",
-      "why_it_matters": "En konsolidering bland infrastrukturleverantörer kan koncentrera beräkningskraften ytterligare till de traditionella techjättarna.",
+      "title": "Finansieringskris hotar nya datacenterbolag ('neoclouds')",
+      "summary": "Mindre datacenter- och infrastrukturbolag som specialiserat sig på beräkningskapacitet för AI möter allvarliga likviditets- och finansieringsutmaningar. De enorma kapitalkraven för nästa generations beräkningskluster skapar risk för konsolidering mot de traditionella molnjättarna.",
+      "why_it_matters": "Om oberoende molnutmanare slås ut ökar beräkningsmonopolet hos de största teknikjättarna, vilket kan hämma öppen forskning och mindre AI-labb.",
       "category": "AI-Hårdvara",
       "source": "NYT > Technology",
       "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
@@ -132,59 +102,49 @@
       "date": "2026-12-17"
     },
     {
-      "title": "Metas agent Muse uppgraderas med multimodal bild- och videogenerering",
-      "summary": "**Meta** har uppdaterat sin AI-assistent **Muse** med stöd för att skapa och bearbeta bilder samt video direkt inom företagets sociala ekosystem.",
-      "why_it_matters": "Multimodala konsumentmodeller blir integrerade standardverktyg för vardaglig innehållsproduktion och förändrar gränssnittet mellan användare och sociala plattformar.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "image_url": "",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Metas smarta glasögon integrerar AI-agenten Muse i USA",
-      "summary": "Uppgraderingen av **Meta AI-glasögon** ger användare i USA tillgång till **Muse**, vilket möjliggör sammanhängande röstinteraktion över enheter och anslutna tjänster i realtid.",
-      "why_it_matters": "Wearables utrustade med kontextmedvetna multimodala agenter utgör det viktigaste steget mot ambient computing efter smartphonen.",
-      "category": "AI-Hårdvara",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "image_url": "",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Higgsfield utmanar etablerade aktörer inom generativ AI-video",
-      "summary": "Videogenereringsstartupen **Higgsfield** accelererar sin tillväxt genom optimerade modeller som erbjuder mer finkornig kamerakontroll och realistisk rörelse än konkurrenterna.",
-      "why_it_matters": "Fysikaliskt konsekvent videogenerering är ett avgörande forskningsfält för både digital medieproduktion och träning av förkroppsligad AI i simulerade världar.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "image_url": "",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Google låter skolor stänga av AI i sökresultat efter FTC-uppgörelse på 1 miljard dollar",
-      "summary": "Efter tidigare påståenden om att det var tekniskt omöjligt gör **Google** det nu möjligt för utbildningsinstitutioner att helt inaktivera **generativ AI** i söktjänsten.",
-      "why_it_matters": "Understryker det växande regulatoriska motståndet mot påtvingad integration av icke-validerade LLM-svar i kritiska informationsflöden.",
+      "title": "Cyera tar in en miljard dollar för att säkra och styra autonoma AI-agenter",
+      "summary": "Cybersäkerhetsbolaget **Cyera** har säkrat 1 miljard dollar i en runda som värderar bolaget till 20 miljarder dollar. Bolagets plattform hjälper företag att övervaka, sätta behörighetsgränser och godkänna autonoma åtgärder som utförs av **AI-agenter**.",
+      "why_it_matters": "När agenter ges exekveringsrättigheter i produktionssystem blir 'agent governance' ett av de snabbast växande och mest kritiska säkerhetsfälten.",
       "category": "Säkerhet & Etik",
       "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
       "image_url": "",
       "date": "2026-12-17"
     },
     {
-      "title": "Adobe inför inställning för att stänga av generativa AI-funktioner i Photoshop",
-      "summary": "**Adobe** låter nu professionella kreatörer inaktivera funktioner som Generative Fill för att möta krav på autenticitet och verifierbart **mänskligt skapande**.",
-      "why_it_matters": "En motreaktion från yrkesanvändare tvingar mjukvarujättar att erbjuda deterministiska och AI-fria arbetsflöden för att bevara förtroende och copyright-integritet.",
-      "category": "Säkerhet & Etik",
+      "title": "Goodfire tar in 200 miljoner dollar för tolkningsbarhet och säkerhetsgranskning av modeller",
+      "summary": "Uppstarten **Goodfire**, som nyligen anlitats av **OpenAI** för mekanistisk tolkningsbarhet, har värderats till 2,1 miljarder dollar. Bolaget utvecklar verktyg för att avkoda representationer och förstå exakt vad som sker inuti djupa neurala nätverk.",
+      "why_it_matters": "Att förstå neurala modellers inre mekanismer är en förutsättning för att garantera 'alignment' och förhindra bedrägligt beteende i framtida AGI-system.",
+      "category": "AGI & Forskning",
       "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
       "image_url": "",
       "date": "2026-12-17"
     },
     {
-      "title": "Allstate bekräftar att omfattande driftstörning orsakades av AI-drivna cyberattacker",
-      "summary": "Försäkringsjätten Allstate medger att ett omfattande systemhaveri drevs av automatiserade **AI-angrepp**, vilka utnyttjat dynamiska attackvektorer mot företagets infrastruktur.",
-      "why_it_matters": "Autonoma offensiva cyberverktyg förändrar hotbilden i grunden genom att kunna hitta och exploatera sårbarheter i en hastighet som mänskliga team inte hinner parera.",
+      "title": "Skaparna av AI-kodaren Devin förvärvar säkerhetsbolaget Zellic",
+      "summary": "Cognition, bolaget bakom den autonoma mjukvaruingenjören **Devin**, har slutfört sitt andra cybersäkerhetsförvärv på två månader genom köpet av Zellic. Målet är att integrera avancerad kodgranskning och automatisk sårbarhetsreducering direkt i utvecklingsagenten.",
+      "why_it_matters": "Visar hur autonoma kodningsagenter snabbt evolverar från enkla kodgeneratorer till självständiga säkerhetsrevisorer.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "image_url": "",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Autonoma AI-svärmar brottas med 'busywork' och ineffektiva loopar",
+      "summary": "Färska rapporter visar att storskaliga svärmar av **AI-agenter** ofta fastnar i repetitiva planeringsloopar och genererar onödig overhead. Trots imponerande teoretisk kapacitet saknar många system robusta utvärderingsmått för att mäta reellt värdeskapande.",
+      "why_it_matters": "Understryker utmaningarna i multi-agent-arkitekturer där koordinationskostnader och kontextförluster kan äta upp effektivitetsvinsterna.",
+      "category": "AGI & Forskning",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "image_url": "",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Allstate bekräftar: Massivt systemavbrott orsakades av AI-drivna cyberattacker",
+      "summary": "Försäkringsjätten Allstate meddelar att ett omfattande systemhaveri drevs av automatiserade och intelligenta cyberattacker. Angripare använde **artificiell intelligens** för att sondera nätverket och snabbt hitta oskyddade integrationspunkter.",
+      "why_it_matters": "Ett tydligt bevis på att AI-drivna intrång flyttat från labbtester till att slå ut storskalig samhällskritisk infrastruktur i realtid.",
       "category": "Säkerhet & Etik",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
@@ -192,13 +152,53 @@
       "date": "2026-12-17"
     },
     {
-      "title": "Jensen Huang lovar att bygga om Nvidias kretsdistribution för att stoppa smuggling",
-      "summary": "**Nvidia**-chefen presenterar nya säkerhetsåtgärder och spårbarhet för sina **AI-chip** inför utfrågningar i den amerikanska kongressen om otillåten vidareexport.",
-      "why_it_matters": "Kryptografisk verifiering och spårbarhet på kisel- och mikrokodsnivå håller på att bli standardkrav för världens mest kraftfulla träningshårdvara.",
-      "category": "AI-Hårdvara",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-huang-hearing-bhkp/10biz-huang-hearing-bhkp-mediumSquareAt3X.jpg",
+      "title": "Meta lanserar multimodala agenten Muse i sina smarta glasögon",
+      "summary": "**Meta** rullar ut sin AI-assistent **Muse** till smarta glasögon i USA, vilket möjliggör kontinuerliga konversationer över enheter och integration med externa appar via röstkommandon. Uppgraderingen gör glasögonen till en multimodal sensorisk förlängning av användarens digitala miljö.",
+      "why_it_matters": "Ett konkret steg mot 'ambient computing' där lättviktsmodeller samverkar med moln-LLM:er i realtid via kroppsnära hårdvara.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "image_url": "",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Metas agent Muse får stöd för direkt video- och bildgenerering",
+      "summary": "Användare av **Meta** Muse kan nu skapa bilder och rörlig video direkt via agenten och distribuera dem över koncernens sociala plattformar. Tillskottet har samtidigt väckt diskussioner kring översvämning av automatgenererat syntetiskt innehåll i flödena.",
+      "why_it_matters": "Snabb multimodal diffusion direkt i konsumentappar sänker tröskeln för videogenerering till noll, men ökar trycket på innehållsmärkning och moderering.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "image_url": "",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Higgsfield utmanar videomonopolen med snabbväxande generativ plattform",
+      "summary": "Videogenereringsbolaget **Higgsfield** redovisar explosiv användartillväxt genom att fokusera på hög realism och finkornig rörelsekontroll för kreatörer. Grundarna menar att modulära videodiffusionsmodeller ger dem ett försprång framför mer trögrörliga jättar.",
+      "why_it_matters": "Konkurrensen inom generativ video intensifieras snabbt, där temporär koherens och exakt fysikstyrning nu avgör vem som vinner professionella marknader.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "image_url": "",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Google tvingas erbjuda AI-fri sökning till skolor efter FTC-förlikning på 1 miljard dollar",
+      "summary": "Efter en förlikning med FTC tillåter **Google** nu skolor att helt stänga av AI-genererade sammanfattningar i sin sökmotor. Bolaget hade tidigare hävdat att AI-funktionerna var för djupt integrerade för att kunna kopplas bort tekniskt.",
+      "why_it_matters": "Etablerar ett juridiskt prejudikat för rätten till deterministisk, ren sökinformation utan automatiska modellhallucinationer i utbildningsmiljöer.",
+      "category": "Säkerhet & Etik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "image_url": "",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Adobe låter kreatörer stänga av generativ AI i Photoshop och Lightroom",
+      "summary": "**Adobe** inför en ny inställning som låter fotografer och formgivare helt inaktivera funktioner som Generative Fill. Beslutet följer på omfattande kritik från proffsanvändare som vill säkerställa verkens autenticitet och undvika syntetiska artefakter.",
+      "why_it_matters": "Speglas en växande motreaktion bland professionella kreatörer som kräver kontroll över gränsdragningen mellan traditionell redigering och syntetiskt skapande.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "image_url": "",
       "date": "2026-12-17"
     }
   ]
