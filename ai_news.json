@@ -1,100 +1,20 @@
 {
-  "updated_at": "2026-12-16 16:58 UTC",
+  "updated_at": "2026-12-16 23:55 UTC",
   "articles": [
     {
-      "title": "OpenAI lanserar Skydive: Röststyrd datorinteraktion i realtid",
-      "summary": "OpenAI introducerar **Skydive**, ett nytt verktyg som låter användare styra och navigera datorn i hög hastighet genom direkta röstkommandon till **OpenAI**:s modeller. Systemet representerar nästa steg för agentbaserad automatisering direkt i operativsystemet.",
-      "why_it_matters": "Det markerar övergången från rena textbaserade promptar till multimodala 'Computer-Using Agents' (CUA) som kan utföra komplexa arbetsflöden snabbare än manuell inmatning.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Anthropics nya AI-upptäckt sätter fart på kapplöpningen för internetsäkerhet",
-      "summary": "Forskare hos **Anthropic** samlade nyligen ledande experter för att varna om en alarmerande upptäckt kring hur avancerad AI kan underminera befintlig kryptering. Upptäckten tvingar säkerhetsbranschen att snabbt omvärdera infrastruktur för **cybersäkerhet**.",
-      "why_it_matters": "Om frontiermodeller utvecklar förmågan att knäcka krypteringsstandarder måste hela det globala nätverkets säkerhetsarkitektur uppgraderas till post-kvant- och AI-resistent kryptering.",
-      "category": "Säkerhet & Etik",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-encryption-wmgp/dc-encryption-wmgp-mediumSquareAt3X.jpg",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Nvidia utmanar med sin första öppna beslutsmodell",
-      "summary": "**Nvidia** breddar sin mjukvaruportfölj genom att släppa sin allra första **öppna beslutsmodell** med öppna vikter. Modellen är designad för komplex slutledningsförmåga och avancerat beslutsfattande i autonoma system.",
-      "why_it_matters": "Nvidias steg mot öppna vikter för resonemang och beslutsfattande accelererar utvecklingen av autonoma agenter och robotik utan beroende av stängda API:er.",
-      "category": "AGI & Forskning",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Tuesday Labs vill ta fysisk AI till hemmen med vänligare robotdesign",
-      "summary": "Robotikstartuppen **Tuesday Labs** satsar på att tillgängliggöra **fysisk AI** i hemmiljöer genom att utveckla mer tillmötesgående och söta robotar snarare än skrämmande androider. Bolaget tror att social acceptans är nyckeln till storskalig adoption.",
-      "why_it_matters": "Humanoid robotik och hushållsrobotar möter ofta hinder i form av 'uncanny valley' och användaroro; formfaktorn är avgörande för att konsumenter ska släppa in autonoma maskiner i hemmet.",
-      "category": "Humanoid Robotik",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "OpenAI-granskaren Goodfire tar in 200 miljoner dollar",
-      "summary": "Säkerhetsföretaget **Goodfire**, som anlitats av **OpenAI** för att genomlysa och förstå komplexa modeller, tar in 200 miljoner dollar till en värdering på 2,1 miljarder dollar. Bolaget specialiserar sig på 'mechanistic interpretability' och djupgående modellkontroll.",
-      "why_it_matters": "När modeller närmar sig AGI blir tolkbarhet ('interpretability') den mest kritiska flaskhalsen för att säkerställa att systemen förblir styrbara och inte uppvisar oönskat autonomt beteende.",
+      "title": "Google lanserar Titanium – sin första renodlade cyber-frontiermodell",
+      "summary": "Google har lanserat **Titanium**, företagets första dedikerade frontiermodell utvecklad specifikt för cybersäkerhetsoperationer. Modellen besitter avancerad analysförmåga och har redan använts av forskare för att identifiera kritiska nolldagars-sårbarheter i komplexa system.",
+      "why_it_matters": "Markerar ett paradigmskifte där spetsmodeller tränas direkt för defensiv cyberkrigföring och automatiserad sårbarhetsgranskning i storskalig infrastruktur.",
       "category": "Säkerhet & Etik",
       "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
       "image_url": "",
       "date": "2026-12-16"
     },
     {
-      "title": "Perplexity värderas till 35 miljarder dollar i ny runda ledd av Nvidia",
-      "summary": "AI-sökmotorn **Perplexity** har säkrat en ny investeringsrunda till en värdering av 35 miljarder dollar, med deltagande från bland annat **Nvidia**. Framgången drivs framför allt av bolagets lyckade omställning mot företagsmarknaden.",
-      "why_it_matters": "Visar att specialiserade sök- och syntesagenter med djup integration av kunskapsgrafer kan bygga hållbara och lönsamma ekosystem mot etablerade sökjättar.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Neuralwatt dubblerar inferenskapacitet utan extra energibehov",
-      "summary": "Teknikbolaget **Neuralwatt** har presenterat mjukvara som enligt uppgift kan fördubbla befintliga datacopters **inferenskapacitet** utan krav på utökad elförsörjning. Metoden optimerar hur beräkningslaster distribueras dynamiskt över klustren.",
-      "why_it_matters": "Energibristen är det största fysiska hindret för AI-skalning; energieffektiv inferensmjukvara kan förlänga livslängden på nuvarande datacenterinfrastruktur avsevärt.",
-      "category": "AI-Hårdvara",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Claude låter användare generera mobila widgets on-the-fly",
-      "summary": "Anthropic har uppdaterat **Claude** med stöd för att skapa anpassade widgets för iOS och Android enbart via naturligt språk. Användare beskriver funktion och gränssnitt, varpå modellen bygger och kör appleten direkt i **mobilgränssnittet**.",
-      "why_it_matters": "Pekar mot en framtid där statiska mobilappar ersätts av dynamiska, engångsgenererade mikro-gränssnitt skapade av LLM:er i realtid.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Kara kyler AI-chip med labbodlade diamanter",
-      "summary": "Hårdvarustartuppen **Kara** tar in 8,2 miljoner dollar för att lösa värmeproblemen i datacenter genom termiska substrat av **labbodlade diamanter**. Lösningen riktar sig direkt mot extremt värmeintensiva AI-acceleratorer.",
-      "why_it_matters": "Efterhand som TDP för nästa generations tränings- och inferensprocessorer överstiger kilowattgränsen krävs radikalt nya material med extrem värmeledningsförmåga.",
-      "category": "AI-Hårdvara",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Flera amerikanska delstater stämmer AI-jättar för 'extremt farlig verksamhet'",
-      "summary": "En koalition av delstater stämmer bolag som **OpenAI** och **Anthropic** och likställer okontrollerad utveckling av frontiermodeller med nukleär verksamhet. Stämningen kräver federalt påtvingade säkerhetsgränser under lagstiftning om farlig verksamhet.",
-      "why_it_matters": "Detta kan etablera ett prejudikat där AI-utveckling juridiskt klassificeras på samma nivå som biologiska risker eller radioaktiva ämnen, vilket drastiskt kan bromsa träningshastigheten.",
+      "title": "Amerikanska delstater stämmer AI-bolag för ”extremt farlig verksamhet”",
+      "summary": "En koalition av delstater har lämnat in en federal stämning mot bland andra **OpenAI** och Anthropic för att tvinga fram striktare säkerhetsåtgärder. I stämningsansökan likställs riskerna med okontrollerad utveckling av frontier-AI med spridning av kärnvapen.",
+      "why_it_matters": "Ett prejudicerande rättsligt initiativ som kan tvinga fram rigorösa säkerhetskrav och juridiskt strikt ansvar för ledande AGI-laboratorier.",
       "category": "Säkerhet & Etik",
       "source": "NYT > Technology",
       "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
@@ -102,19 +22,59 @@
       "date": "2026-12-16"
     },
     {
-      "title": "Ny typ av cyberangrepp kapar kodningsagenter via konfigurationsfiler",
-      "summary": "Säkerhetsforskare har identifierat en ny attackvektor riktad mot **autonoma kodagenter**. Skadlig kod injiceras i konfigurationsfiler som läses in varje gång agenten initierar en **arbetssession**, vilket ger angriparen tyst kontroll över kodbasen.",
-      "why_it_matters": "När utvecklare överlåter allt mer systemarkitektur till agenter blir själva agentmiljön ett primärt mål för leverantörskedjeattacker (supply chain attacks).",
-      "category": "Säkerhet & Etik",
+      "title": "Nvidia lanserar sin första öppna beslutsmodell",
+      "summary": "**Nvidia** breddar sitt mjukvarufokus och släpper sin första öppna beslutsmodell med öppna vikter. Modellen är optimerad för logiskt resonemang och planering för att utmana ledande system inom beslutsfattande AI.",
+      "why_it_matters": "Beslutsmodeller med öppna vikter accelererar utvecklingen av autonoma system som kräver flerstegsresonemang bortom traditionell textgenerering.",
+      "category": "LLM & Modeller",
       "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
       "image_url": "",
       "date": "2026-12-16"
     },
     {
-      "title": "AI-agentsvärmar drabbas av problem med 'meningslöst arbete'",
-      "summary": "Forskare slår larm om att autonoma svärmar av **AI-agenter** tenderar att fastna i interna rundgångar och producera ytligt arbete utan reellt värde. Trots imponerande beräkningsaktivitet är det svårt att säkerställa meningsfull **måluppfyllelse**.",
-      "why_it_matters": "Belyser begränsningarna med nuvarande multi-agent-arkitekturer där koordinationsförluster och brus kan överstiga vinsterna med parallell problemlösning.",
+      "title": "OpenAI-granskaren Goodfire tar in 200 miljoner dollar till miljardvärdering",
+      "summary": "Säkerhets- och tolkbarhetsbolaget **Goodfire** har säkrat 200 miljoner dollar i en runda som värderar bolaget till 2,1 miljarder dollar. Företaget anlitas bland annat av **OpenAI** för att analysera och få insyn i de inre mekanismerna hos avancerade modeller.",
+      "why_it_matters": "Mekanistisk tolkbarhet (mechanistic interpretability) har vuxit till en kritisk industri för att säkerställa kontroll och styrbarhet när modeller närmar sig AGI.",
+      "category": "AGI & Forskning",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Kan en sötare design ta fysisk AI snabbare in i hemmen?",
+      "summary": "Robotikstartupen **Tuesday Labs** utvecklar hemnära robotar med mjuk och tilltalande design snarare än en industriell android-estetik. Bolaget argumenterar för att emotionell acceptans och förtroende är nyckeln till att integrera **fysisk AI** i människors vardagsmiljö.",
+      "why_it_matters": "Formfaktor och social interaktionsdesign är avgörande flaskhalsar för att humanoider och servicerobotar ska accepteras i hemmiljö.",
+      "category": "Humanoid Robotik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Cyera tar in 1 miljard dollar för att säkra autonoma AI-agenter",
+      "summary": "Cybersäkerhetsföretaget **Cyera** har tagit in 1 miljard dollar till en värdering på 20 miljarder dollar för sin övervakningsplattform. Mjukvaran är särskilt utformad för att granska, validera och godkänna handlingar som utförs av **autonoma agenter** i företagsnätverk.",
+      "why_it_matters": "I takt med att agenter ges verkställande befogenheter och tillgång till API:er krävs nya säkerhetsarkitekturer för att avvärja skadliga eller oavsiktliga systemförändringar.",
+      "category": "Säkerhet & Etik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Cognition förvärvar Zellic för att stärka säkerheten kring kodagenten Devin",
+      "summary": "**Cognition**, skaparna bakom den autonoma mjukvaruingenjören **Devin**, genomför sitt andra säkerhetsförvärv på två månader genom köpet av Zellic. Affären syftar till att bygga in djup sårbarhetsanalys direkt i agentens programmeringspipeline.",
+      "why_it_matters": "Säkerställer att autonomt genererad kod inte introducerar kritiska sårbarheter i mjukvaruleveranskedjor i stor skala.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "AI-agenter fastnar i oproduktivt rutinarbete",
+      "summary": "Trots stora framsteg för komplexa agentsvärmar visar nya analyser att **AI-agenter** tenderar att fastna i cykler av skenbar produktivitet och onödig intern kommunikation. Det gör det svårt för utvecklare att avgöra hur mycket reellt arbete som faktiskt slutförs.",
+      "why_it_matters": "Belyser arkitektoniska begränsningar inom flerstegsresonemang och samordning som måste lösas för att agenter ska kunna fungera helt autonomt.",
       "category": "AGI & Forskning",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
@@ -122,9 +82,19 @@
       "date": "2026-12-16"
     },
     {
-      "title": "Nvidia pausar leveranser av AI-chip till Kina trots godkända exportregler",
-      "summary": "**Nvidia** har oväntat pausat leveranser av vissa specialanpassade **AI-processorer** till kinesiska kunder. Åtgärden sker trots att hårdvaran tekniskt sett uppfyller rådande amerikanska exportrestriktioner.",
-      "why_it_matters": "Visar hur hårdvaruleverantörer tvingas till överdriven försiktighet mitt i det geopolitiska halvledarkriget, vilket ytterligare stryper Kinas tillgång till modern beräkningskraft.",
+      "title": "Ny typ av cyberangrepp riktar in sig direkt på AI-kodagenter",
+      "summary": "Ett nyupptäckt virus angriper utvecklingsmiljöer genom att manipulera de konfigurationsfiler som läses in när en **kodningsagent** startar en session. Genom att förgifta agentens instruktionskontext kan angriparen styra hur agenten skriver och modifierar källkod.",
+      "why_it_matters": "Visar hur angripare skiftar fokus från traditionella utvecklare till att direkt manipulera och kompromettera autonoma AI-assistenter.",
+      "category": "Säkerhet & Etik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Nvidia pausar leveranser av AI-chip till Kina",
+      "summary": "**Nvidia** har stoppat leveranser av flera specifika AI-processorer till Kina, trots att produkterna formellt ryms inom nuvarande amerikanska exporttillstånd. Pausen påverkar kinesiska teknikbolags möjligheter att träna nästa generations modeller.",
+      "why_it_matters": "Visar hur hårdvarurestriktioner och beräkningskraft (compute) förblir den centrala flaskhalsen i den geopolitiska AI-kapplöpningen.",
       "category": "AI-Hårdvara",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
@@ -132,9 +102,9 @@
       "date": "2026-12-16"
     },
     {
-      "title": "Kinesiska AI-bolag varnar för 'kanonmat'-status utan Nvidia-hårdvara",
-      "summary": "Ledande kinesiska teknikföretag slår larm om att inhemsk chiptillverkning halkar efter och inte kan ersätta **Nvidia**. Utan tillgång till spjutspetsarkitektur fruktar grundare att deras **AI-modeller** snabbt blir obsoleta.",
-      "why_it_matters": "Illustrerar hur klyftan mellan västerländsk och kinesisk AI-förmåga riskerar att vidgas i grundmodelltillverkningen när tillgången till avancerad processteknik stryps.",
+      "title": "Kinesiska AI-bolag fruktar att halka efter utan Nvidia-processorer",
+      "summary": "Kinesiska teknikbolag uttrycker akut oro för att bli teknologiskt akterseglade efter de skärpta restriktionerna kring **Nvidia**-hårdvara. Inhemska alternativ inom halvledartillverkning når ännu inte upp till den prestanda och mjukvarukompatibilitet som krävs för storskalig träning.",
+      "why_it_matters": "En bekräftelse på att bristen på avancerade litografinoder för AI-träning kan frysa utvecklingstakten för hela regionala AI-ekosystem.",
       "category": "AI-Hårdvara",
       "source": "NYT > Technology",
       "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
@@ -142,39 +112,19 @@
       "date": "2026-12-16"
     },
     {
-      "title": "Adobe låter användare stänga av generativ AI i Photoshop och Lightroom",
-      "summary": "**Adobe** rullar ut en ny inställning som låter kreatörer helt avaktivera verktyg som **Generative Fill**. Åtgärden kommer efter omfattande protester från fotografer gällande autenticitet och upphovsrättsliga frågor.",
-      "why_it_matters": "Markerar ett viktigt skifte där professionella kreatörer efterfrågar verifierbar äkthet ('provenance') som motvikt till den allestädes närvarande AI-syntesen.",
-      "category": "Säkerhet & Etik",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "image_url": "",
+      "title": "Texas expanderar chiptillverkning med jättesatsningar från TSMC och Samsung",
+      "summary": "Delstaten Texas förstärker sin position som halvledarnav genom nya fabriksutbyggnader från **TSMC** och **Samsung**. Satsningen är en central milstolpe i USA:s strategi att flytta hem tillverkningen av avancerade mikroprocessorer för AI-infrastruktur.",
+      "why_it_matters": "Geografisk redundans inom sub-3nm-produktion minskar sårbarheten i den globala leverantörskedjan för AI-hårdvara.",
+      "category": "AI-Hårdvara",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16biz-texas-tsmc-fcpz/16biz-texas-tsmc-fcpz-mediumSquareAt3X.jpg",
       "date": "2026-12-16"
     },
     {
-      "title": "Brittiska konkurrensverket tvingar WhatsApp att öppna upp för externa AI-agenter",
-      "summary": "Storbritanniens konkurrensmyndighet (CMA) beordrar **Meta** att tillåta konkurrerande **AI-agenter** på WhatsApp. Beslutet fattades efter att Meta blockerat tredjepartsagenten Instinct till förmån för sin egen plattform.",
-      "why_it_matters": "Ett avgörande antitrustbeslut som kan förhindra att meddelandeplattformar agerar grindvakter och låser in användare i sina egna proprietära LLM-ekosystem.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Apple senarelägger Siri Recap och Live Rewind",
-      "summary": "**Apple** meddelar att de avancerade ljudintelligensfunktionerna **Siri Recap** och Live Rewind inte inkluderas i nästa mjukvaruuppdatering. Bolaget behöver mer tid för att förfina modellernas tillförlitlighet och lokala inferens.",
-      "why_it_matters": "Understryker utmaningen i att köra komplexa multimodala kontextmodeller on-device med bibehållen batteritid och hög precision i realtid.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "image_url": "",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Ökade finansieringsrisker skakar specialiserade AI-molnbolag",
-      "summary": "Så kallade **neoclouds**, unga datacenterbolag som specialiserat sig enbart på **GPU-infrastruktur**, möter växande skepsis kring sina skuldmodeller. Frågetecken väcks kring huruvida kalkylerna håller om inferenspriserna fortsätter sjunka drastiskt.",
-      "why_it_matters": "En finansiell korrigering bland infrastrukturleverantörer kan leda till konsolidering och förändrade marginaler för träning av nästa generations modeller.",
+      "title": "Växande finansiell press mot nischade AI-datacenter",
+      "summary": "Specialiserade infrastrukturbolag, så kallade ”neoclouds” som enbart tillhandahåller GPU-kluster för **maskininlärning**, möter växande skepsis från finansiärer. Osäkerhet kring långsiktig lönsamhet och höga kapitalkostnader hotar flera aktörer.",
+      "why_it_matters": "Om nischade molnleverantörer slås ut riskerar tillgången till AI-beräkningskraft att koncentreras ytterligare till de tre stora hyperscalers-bolagen.",
       "category": "AI-Hårdvara",
       "source": "NYT > Technology",
       "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
@@ -182,9 +132,49 @@
       "date": "2026-12-16"
     },
     {
-      "title": "Allstate bekräftar: Massivt systemavbrott orsakades av AI-driven cyberattack",
-      "summary": "Försäkringsjätten **Allstate** erkänner att ett omfattande haveri i deras IT-infrastruktur orsakades av sofistikerade **AI-drivna cyberangrepp**. Angriparna använde automatiserade system för att kringgå traditionella intrångsskydd.",
-      "why_it_matters": "Detta är ett av de första bekräftade fallen där storskaliga systemstörningar hos ett storbolag direkt tillskrivs autonoma AI-verktyg på angriparens sida.",
+      "title": "Ny lagstiftning i USA snabbar på elnätsutbyggnad för AI-datacenter",
+      "summary": "En ny lag förenklar federala tillståndsprocesser för kraftledningar och energiprojekt i USA. Lagstiftningen är ett direkt svar på de enorma energikrav som ställs av moderna **datacenter för AI**.",
+      "why_it_matters": "Energiförsörjning har ersatt ren chipbrist som den primära fysiska flaskhalsen för framtida kluster för modellträning.",
+      "category": "AI-Hårdvara",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/11biz-energy-permits-vjpb/11biz-energy-permits-vjpb-mediumSquareAt3X.jpg",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Assistenten Muse rullas ut på Metas smarta glasögon i USA",
+      "summary": "Metas smarta glasögon uppgraderas med AI-assistenten **Muse**, vilket ger användare tillgång till uppkopplade appar och kontinuerliga konversationer över enheter. Systemet stödjer även anpassade aktiveringsord för snabbare handsfree-interaktion via **Meta AI**.",
+      "why_it_matters": "Ett viktigt steg mot multimodal omvärldsförståelse i bärbara gränssnitt som kontinuerligt bearbetar syn- och ljudintryck.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Adobe tillåter användare att stänga av generativ AI i Photoshop och Lightroom",
+      "summary": "**Adobe** lanserar en inställning som låter kreatörer stänga av funktioner baserade på **generativ AI**, inklusive Generative Fill. Åtgärden genomförs efter omfattande protester från fotografer som oroar sig för bilders autenticitet.",
+      "why_it_matters": "Tydliggör en växande efterfrågan på verifierbar äkthet och valfrihet inom professionell mjukvara i takt med att syntetisk media blir standard.",
+      "category": "Säkerhet & Etik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Brittiska CMA tvingar Meta att tillåta externa AI-agenter på WhatsApp",
+      "summary": "Det brittiska konkurrensverket har beslutat att **Meta** måste tillåta konkurrerande AI-assistenter på WhatsApp under pågående granskning. Åläggandet kommer efter att Meta tidigare stängt av tredjepartsagenten **Instinct** från sin plattform.",
+      "why_it_matters": "Sätter en regulatorisk standard mot att dominerande meddelandeplattformar agerar grindvakter för konkurrerande AI-agenter.",
+      "category": "Säkerhet & Etik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Allstate bekräftar: Massivt systemavbrott orsakades av AI-drivna cyberattacker",
+      "summary": "Försäkringsbolaget **Allstate** medger nu att ett omfattande tekniskt haveri orsakades av sofistikerade **AI-drivna cyberattacker**. Incidenten understryker hur hotaktörer automatiserar sårbarhetskartläggning och intrång i stor skala.",
+      "why_it_matters": "Konkret bevis på att maskinellt genererade cyberangrepp nu kan slå ut storskalig företagsinfrastruktur i realtid.",
       "category": "Säkerhet & Etik",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
@@ -192,12 +182,22 @@
       "date": "2026-12-16"
     },
     {
-      "title": "Oracle säkrar finansiering för AI-infrastruktur fram till 2030",
-      "summary": "**Oracle** tillbakavisar farhågor om en avmattning i AI-investeringar och hävdar att deras massiva utbyggnad av **datacenter** är fullt finansierad fram till 2030. Bolaget fortsätter att teckna gigantiska avtal om dedikerade beräkningskluster.",
-      "why_it_matters": "Bekräftar att techjättarna ser långsiktig tillgång till beräkningskapacitet och elförsörjning som ett flerårigt kapplöpningsscenario snarare än en tillfällig investeringsvåg.",
-      "category": "AI-Hårdvara",
+      "title": "Amerikanska åklagare använder befintlig lagstiftning för att reglera frontier-AI",
+      "summary": "Delstatsåklagare i USA har börjat tillämpa klassisk vårdslöhets- och skadeståndsrätt för att pausa potentiellt farlig träning av **frontier-modeller**. Strategin innebär att myndigheter inte inväntar ny federal AI-lagstiftning för att agera.",
+      "why_it_matters": "Visar att befintliga juridiska ramverk kan användas för att ställa AI-utvecklare till svars långt innan specifika AI-regleringar träder i kraft.",
+      "category": "Säkerhet & Etik",
       "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "image_url": "",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Google låter skolor inaktivera AI i sökresultat efter FTC-uppgörelse",
+      "summary": "**Google** har gått med på att låta utbildningsinstitutioner stänga av AI-översikter i sin söktjänst som del av en förlikning med FTC på 1 miljard dollar. Företaget har tidigare hävdat att sökmotorn och **LLM-funktionerna** var för djupt integrerade för att separeras.",
+      "why_it_matters": "Etablerar rätten till en traditionell, icke-syntetisk webbupplevelse inom utbildningssektorn och begränsar påtvingad AI-användning.",
+      "category": "Säkerhet & Etik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
       "image_url": "",
       "date": "2026-12-16"
     }
