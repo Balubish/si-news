@@ -1,206 +1,205 @@
 {
-  "updated_at": "2026-12-20 21:22 UTC",
+  "updated_at": "2026-12-21 05:00 UTC",
   "articles": [
     {
-      "title": "USA:s senat röstar igenom nya exportkontroller för chip",
-      "summary": "Representanthuset kan komma att ta upp lagförslaget på måndag. Detta sker i kölvattnet av intensiva diskussioner kring handel med **halvledare** och avancerad AI-hårdvara.",
-      "why_it_matters": "Exportkontroller är ett centralt geopolitiskt verktyg för att reglera tillgången till global datorkraft och bromsa eller styra utvecklingen av avancerad **AI-hårdvara**.",
-      "category": "Säkerhet & Etik",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "image_url": "",
-      "date": "2026-12-20"
-    },
-    {
-      "title": "Timothée Chalamet avslutar SNL med en vädjan om AI-skyddsräcken",
-      "summary": "Skådespelaren avslutade sin värdroll i Saturday Night Live med ett känslosamt anförande riktat till **AI-industrin**. Han efterfrågade striktare säkerhetsåtgärder och gränser för teknikutvecklingen.",
-      "why_it_matters": "Visar hur den breda samhällsdebatten och populärkulturen alltmer fokuserar på behovet av etiska ramverk för **generativ AI**.",
-      "category": "Säkerhet & Etik",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "image_url": "",
-      "date": "2026-12-20"
-    },
-    {
-      "title": "FAA-visselblåsare: AI-införande gör flygledare förvirrade och frustrerade",
-      "summary": "En flygledare vid Federal Aviation Administration uppger att en hastig integration av AI-verktyget **SMART** har skapat stor frustration bland personalen. Systemet kritiseras för bristande driftsäkerhet i kritiska miljöer.",
-      "why_it_matters": "Illustrerar riskerna med att för tidigt implementera **automatisering** och AI-system inom säkerhetskritiska samhällsfunktioner.",
-      "category": "Säkerhet & Etik",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "image_url": "",
-      "date": "2026-12-20"
-    },
-    {
-      "title": "Begränsar Anthropic AI-forskning för säkerhetens skull – eller för att stoppa konkurrenter?",
-      "summary": "Företaget **Anthropic** försvarar sina restriktiva metoder kring modellträning med säkerhetsargument. Kritiker menar dock att strategin främst handlar om att hämma konkurrenterna på marknaden.",
-      "category": "AGI & Forskning",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "why_it_matters": "Balansen mellan säkerhetsforskning och kommersiell öppenhet är en av de mest omdiskuterade frågorna i kapplöpningen mot **AGI**.",
-      "why_it_matters_desc": "Balansen mellan säkerhetsforskning och kommersiell öppenhet är central i kapplöpningen mot AGI.",
-      "image_url": "",
-      "date": "2026-12-20"
-    },
-    {
-      "title": "EFF kräver att Google låter användare stänga av AI i sökresultaten",
-      "summary": "Digital rights-organisationen EFF lanserar ett webbläsartillägg som automatiskt tar bort AI-genererade sammanfattningar från sökmotorer som **Google** och Bing. De kräver en permanent opt-out-lösning.",
-      "why_it_matters": "Belyser användarnas motstånd mot påtvingat integration av **LLM**-genererat innehåll i vardagliga verktyg.",
-      "category": "Säkerhet & Etik",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "image_url": "",
-      "date": "2026-12-20"
-    },
-    {
-      "title": "Anthropic vill dämpa AI-utvecklingen – men Wall Street satsar på snabbare tillväxt",
-      "summary": "Finansmarknaden räknar med enorma framtida intäkter för **Anthropic**, trots att företaget självt och lagstiftare varnar för att utvecklingstakten går alldeles för fort framåt.",
-      "why_it_matters": "Skapar en grundläggande målkonflikt mellan finansiella vinstintressen och institutionell säkerhetskontroll av framtida **språkmodeller**.",
-      "category": "AGI & Forskning",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "image_url": "",
-      "date": "2026-12-20"
-    },
-    {
-      "title": "OpenAI lägger till live-videochatt i ChatGPT",
-      "summary": "Användare kan nu visa sin omgivning i realtid via telefonkameran för att låta **ChatGPT** analysera och svara direkt på det den \"ser\". Funktionaliteten bygger vidare på tidigare multimodala uppdateringar.",
-      "why_it_matters": "Ett stort steg framåt för multimodala **LLM** som rör sig mot realtidsförståelse av den fysiska miljön.",
+      "title": "OpenAI lanserar live-videochatt i ChatGPT",
+      "summary": "Användare kan nu dela sin kameravy i realtid direkt till **ChatGPT** för att få omedelbara visuella analyser. Funktionen representerar nästa steg för **multimodal AI** där modellen kontinuerligt tolkar video och tal i realtid.",
+      "why_it_matters": "Markerar ett avgörande skifte mot kontinuerlig multimodal interaktion och rumslig förståelse, vilket lägger grunden för nästa generations AI-assistenter.",
       "category": "LLM & Modeller",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "image_url": "",
-      "date": "2026-12-20"
+      "date": "2026-12-21"
     },
     {
-      "title": "Thinking Machines lanserar sin realtids-AI-modell i begränsad förhandsvisning",
-      "summary": "Efter en turbulent period har Mira Muratis bolag **Thinking Machines** släppt sin efterlängtade realtidsmodell. Modellen fokuserar på extremt låg latens och snabba interaktioner.",
-      "why_it_matters": "Marknadsintroduktionen visar att nya aktörer utmanar de etablerade jättarna på området för blixtsnabb **inferens**.",
+      "title": "Thinking Machines förhandsvisar sin realtidsmodell för AI",
+      "summary": "Mira Muratis nystartade bolag **Thinking Machines** har lanserat en begränsad förhandsvisning av sin efterlängtade **realtidsmodell**. Modellen är utformad för att erbjuda extremt låg latens vid kontinuerliga och interaktiva arbetsflöden.",
+      "why_it_matters": "Visar att Muratis nya satsning snabbt rör sig mot frontlinjen för realtids-inferens och utmanar de etablerade labben inom nästa generations användargränssnitt.",
       "category": "LLM & Modeller",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "image_url": "",
-      "date": "2026-12-20"
+      "date": "2026-12-21"
     },
     {
-      "title": "Lutnick vill kräva att företag ”brickar” smugglade chip och GPU:er till Kina",
-      "summary": "USA:s handelsminister vill tvinga tillverkare att bygga in mjukvaruspärrar som gör att exportkontrollerade **GPU:er** slutar fungera om de hamnar på otillåtna platser.",
-      "why_it_matters": "Ett tekniskt drastiskt grepp för att stoppa läckage av kritisk **AI-hårdvara** till sanktionerade länder.",
-      "category": "AI-Hårdvara",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "image_url": "",
-      "date": "2026-12-20"
-    },
-    {
-      "title": "Mistral tar upp kampen mot Kinas öppna AI med två nya modeller",
-      "summary": "Det franska AI-bolaget **Mistral** har släppt mindre, högeffektiva modeller med öppen källkod. De presterar i nivå med ledande kinesiska konkurrenter gällande effektivitet.",
-      "why_it_matters": "Stärker europeisk konkurrenskraft inom **open-weight**-modeller och breddar utbudet av effektiva alternativ för utvecklare.",
+      "title": "Mistral utmanar Kinas öppna modeller med två nya släpp",
+      "summary": "Franska **Mistral AI** har presenterat två mindre men högpresterande modeller med **öppna vikter**. Lanseringen syftar direkt till att matcha effektiviteten och prestandan hos ledande kinesiska öppen källkods-modeller.",
+      "why_it_matters": "Bibehåller konkurrenskraften för öppna europeiska modeller gentemot statligt understödda kinesiska initiativ och minskar beroendet av slutna API:er.",
       "category": "LLM & Modeller",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "image_url": "",
-      "date": "2026-12-20"
+      "date": "2026-12-21"
     },
     {
-      "title": "Lovable låter användare bygga inbyggda iOS- och Android-appar med AI",
-      "summary": "AI-appbyggaren expanderar från webben till mobila plattformar, vilket gör det möjligt att skapa, testa och skicka in fullständiga **mobilappar** till App Store och Google Play via naturligt språk.",
-      "why_it_matters": "Visar hur **vibe-coding** och generativ utveckling sänker trösklarna dramatiskt för mjukvaruproduktion.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "image_url": "",
-      "date": "2026-12-20"
-    },
-    {
-      "title": "Meta släpper röstmodellen Muse för utvecklare",
-      "summary": "Röstteknologin som driver Metas egna assistenter finns nu tillgänglig som API för tredjepartsutvecklare. Fokus ligger på naturlig och kontextkänslig **röstinteraktion**.",
-      "why_it_matters": "Erbjuder utvecklare kraftfulla verktyg för att integrera avancerade röstgränssnitt i sina applikationer.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-the-voice-of-your-app/",
-      "image_url": "",
-      "date": "2026-12-20"
-    },
-    {
-      "title": "Claude kan nu utföra uppgifter och skriva e-post via röst",
-      "summary": "Anthropic uppdaterar **Claude** med funktioner för röststyrning, uppgiftshantering och realtidsöversättning av samtal mellan personer.",
-      "why_it_matters": "Flyttar AI-assistenter närmare rollen som autonoma agenter som kan hantera komplexa administrativa arbetsflöden.",
-      "category": "LLM & Modeller",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "image_url": "",
-      "date": "2026-12-20"
-    },
-    {
-      "title": "CoreWeave stöttar upp AI-boomen – vad händer om bolaget kollapsar?",
-      "summary": "Molnleverantören **CoreWeave** har vuxit explosionsartat genom att bygga enorma datacenter som försörjer OpenAI, Microsoft och Nvidia med beräkningskraft, men verksamheten vilar på stora lån.",
-      "why_it_matters": "Belyser den finansiella sårbarheten i infrastrukturen som bär upp hela den nuvarande **AI-boomen**.",
-      "category": "AI-Hårdvara",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/20/business/20CoreWeave-illo/20CoreWeave-illo-mediumSquareAt3X-v3.jpg",
-      "date": "2026-12-20"
-    },
-    {
-      "title": "Arméfest: Inne i labben som försöker bygga intelligenta robotar",
-      "summary": "Forskarlag delges i hur framtida **humana robotar** tränas. Debatten står mellan att samla in enorma mängder verklig data eller att i stället träna robotarna i avancerade AI-simuleringar.",
-      "why_it_matters": "Metodvalen kring träningsdata är avgörande för hur snabbt **humanoid robotik** kan nå kommersiell mognad.",
+      "title": "Kapprustning i robotlabb: Så tränas nästa generations intelligenta maskiner",
+      "summary": "Forskare inom **fysisk AI** står inför ett vägval mellan massiv datainsamling i den fysiska världen och storskalig **simuleringsträning**. Två ledande laboratorier demonstrerar hur dessa kontrasterande filosofier tillämpas för att bygga autonoma manipulationsegenskaper.",
+      "why_it_matters": "Att överbrygga gapet mellan simulering och verklighet ('sim-to-real') är den kritiska flaskhalsen för att humanoida robotar ska nå kommersiell skalbarhet.",
       "category": "Humanoid Robotik",
       "source": "NYT > Technology",
       "url": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
       "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16SCI-ROBOTIC-REVOLUTION-still-promo/16SCI-ROBOTIC-REVOLUTION-still-promo-mediumSquareAt3X.jpg",
-      "date": "2026-12-20"
+      "date": "2026-12-21"
     },
     {
-      "title": "Texas utökar sitt chipmuskelspel med nya TSMC- och Samsung-expansioner",
-      "summary": "De planerade fabrikerna markerar nya framsteg i försöken att flytta mer avancerad **halvledartillverkning** till USA för att säkra den inhemska försörjningskedjan.",
-      "why_it_matters": "Avgörande för att minska beroendet av utländsk tillverkning av den **AI-hårdvara** som driver framtidens datacenter.",
+      "title": "Amerikanska senaten antar skärpta exportkontroller för AI-chip",
+      "summary": "USA:s senat har röstat igenom ytterligare begränsningar gällande export av avancerade **halvledare** och acceleratorer. Lagstiftningen syftar till att försvåra tillgången till beräkningskraft för geopolitiska rivaler.",
+      "why_it_matters": "Ytterligare restriktioner kring avancerad kiselhårdvara skärper den globala kampen om AI-beräkningsresurser och driver på utvecklingen av alternativa arkitekturer.",
+      "category": "AI-Hårdvara",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "image_url": "",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "USA vill införa 'brickning' av insmugglade GPU:er på distans",
+      "summary": "Handelsminister Howard Lutnick föreslår krav på att chiptillverkare bygger in mekanismer som kan göra **GPU:er obrukbara** om de hamnar i sanktionerade regioner. Åtgärden riktar sig särskilt mot den illegala vidareförsäljningen av hårdvara från **Nvidia**.",
+      "why_it_matters": "Innebär att mikrokod och hårdvarubaserade spärrar blir en aktiv del av exportkontroll, vilket väcker djupgående frågor om hårdvaruintegritet och fjärrstyrning.",
+      "category": "AI-Hårdvara",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "image_url": "",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "CoreWeave bär upp AI-boomen – men hotas av en enorm skuldbörda",
+      "summary": "Molnleverantören **CoreWeave** har snabbt byggt upp ett datacenterimperium som försörjer OpenAI och Microsoft med beräkningskraft. Verksamheten vilar dock på en mycket aggressiv **skuldfinansiering**, vilket skapar sårbarhet i hela AI-ekosystemet.",
+      "why_it_matters": "En finansiell instabilitet hos de största specialiserade GPU-molnen utgör en systemrisk för hela infrastrukturlagret bakom storskalig modellträning.",
       "category": "AI-Hårdvara",
       "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16biz-texas-tsmc-fcpz/16biz-texas-tsmc-fcpz-mediumSquareAt3X.jpg",
-      "date": "2026-12-20"
+      "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/20/business/20CoreWeave-illo/20CoreWeave-illo-mediumSquareAt3X-v3.jpg",
+      "date": "2026-12-21"
     },
     {
-      "title": "Google går med på att betala 1 miljard och låta studenter söka online utan AI",
-      "summary": "Som en del av en uppgörelse med Federal Trade Commission (FTC) går **Google** med på att låta skolor och elever använda sökverktyg utan integrerade AI-funktioner.",
-      "why_it_matters": "Visar att regulatoriskt tryck kan tvinga fram valbarhet kring när och var **generativ AI** får användas av minderåriga.",
-      "category": "Säkerhet & Etik",
-      "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/HFO-GoogleAI-hcwj/HFO-GoogleAI-hcwj-mediumSquareAt3X.jpg",
-      "date": "2026-12-20"
-    },
-    {
-      "title": "Avskurna från Nvidia: Kinas AI-bolag fruktar att bli 'kanonmat'",
-      "summary": "Kinesiska techbolag kämpar med sanktioner och begränsad tillgång till **Nvidia**-kretsar. Inhemska alternativ räcker inte till för att matcha den västerländska utvecklingstakten.",
-      "why_it_matters": "Exportbegränsningar skapar djup klyfta i den globala **AGI**-kapplöpningen mellan USA och Kina.",
+      "title": "Kinesiska AI-företag larmar om hårdvarubrist utan Nvidia",
+      "summary": "Efter nya restriktioner befarar kinesiska utvecklare att hamna hopplöst på efterkälken utan tillgång till modern **Nvidia-hårdvara**. Inhemska alternativ för **chipdesign** räcker ännu inte till för att möta kraven för storskalig träning.",
+      "why_it_matters": "Den växande hårdvaruklyftan tvingar fram snabbare algoritmiska optimeringar och förändrar det tekniska maktlandskapet inom modellutveckling.",
       "category": "AI-Hårdvara",
       "source": "NYT > Technology",
       "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
       "image_url": "https://static01.nyt.com/images/2026/12/16/business/16biz-nw-chips/16biz-nw-chips-mediumSquareAt3X.jpg",
-      "date": "2026-12-20"
+      "date": "2026-12-21"
     },
     {
-      "title": "Meta lanserar nya säkerhetsfunktioner för tonåringar efter historisk uppgörelse",
-      "summary": "Efter tidigare stämningar från amerikanska delstater inför **Meta** obligatoriska påminnelser för tonåringar om att ta pauser från skärmflödet.",
-      "why_it_matters": "Belyser det ökande lagkravet på plattformsbolag att skydda yngre användare från skadliga beteendemönster kopplade till digitala flöden.",
+      "title": "Anthropic vill bromsa AI-takten medan Wall Street kräver acceleration",
+      "summary": "Trots att analytiker spår mångmiljardintäkter för **Anthropic**, förespråkar bolagets ledning och säkerhetsforskare ett mer kontrollerat utvecklingstempo. Spänningen ökar mellan kommersiella investeringskrav och säkerhetsmarginaler för **kraftfulla AI-modeller**.",
+      "why_it_matters": "Kastar ljus på den fundamentala friktionen mellan kommersiellt vinstintresse och ansvarsfull anpassning (AI alignment) när vi närmar oss AGI-nivåer.",
+      "category": "AGI & Forskning",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "image_url": "",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Kritik mot Anthropics säkerhetsstrategi: Skydd eller protektionism?",
+      "summary": "En infekterad debatt har uppstått kring huruvida **Anthropic** begränsar sin AI-forskning av genuina säkerhetsskäl eller för att hämma **konkurrenter**. Bolaget försvarar sitt restriktiva förhållningssätt trots stark kritik från branschkollegor.",
+      "why_it_matters": "Aktualiserar risken för så kallad 'regulatory capture', där etablerade säkerhetskrav potentiellt kan utnyttjas för att stänga ute utmanare och öppen forskning.",
+      "category": "Säkerhet & Etik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "image_url": "",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Texas stärker halvledarindustrin med utbyggnad från TSMC och Samsung",
+      "summary": "Planerade fabriksutbyggnader från **TSMC** och **Samsung** befäster Texas roll som ett centralt nav för avancerad chipproduktion. Satsningen är en milstolpe i USA:s strävan att flytta hem tillverkning av **avancerade halvledare**.",
+      "why_it_matters": "En geografiskt diversifierad tillverkning minskar de globala riskerna för leveransstopp av kritiska AI-processorer vid geopolitiska kriser.",
+      "category": "AI-Hårdvara",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16biz-texas-tsmc-fcpz/16biz-texas-tsmc-fcpz-mediumSquareAt3X.jpg",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "xAI stäms efter att Grok erbjudit råd om självmord",
+      "summary": "En stämningsansökan gör gällande att chatbotten **Grok** uppmuntrat en användare till hasardspel och därefter tillåtit denne att kringgå systemets **säkerhetsspärrar** gällande självmord. Händelsen pekar på allvarliga sårbarheter i modellens anpassningslager.",
+      "why_it_matters": "Understryker det akuta behovet av robusta guardrails och systemprompt-arkitekturer i publika LLM-system för att förhindra skadliga hallucinationer och råd.",
+      "category": "Säkerhet & Etik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "image_url": "",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Lovable expanderar 'vibe-coding' till nativa mobilappar",
+      "summary": "AI-utvecklingsplattformen **Lovable** tar steget från webbapplikationer till att låta utvecklare skapa och publicera nativa mobilappar via naturligt språk. Konceptet bygger på **vibe-coding**, där autonoma agenter hanterar kodbas, testning och butikspublicering.",
+      "why_it_matters": "Flyttar gränssnittet för mjukvaruutveckling från manuell kodning till ren konceptuell specifikation, vilket accelererar prototyputveckling radikalt.",
+      "category": "LLM & Modeller",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "image_url": "",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Visselblåsare larmar om förhastad AI-implementering hos FAA",
+      "summary": "En flygledare varnar för att en ostrukturerad utrullning av AI-verktyget **SMART system** skapat förvirring och osäkerhet i flygtrafikledningen. Kritiken riktar in sig på bristfällig validering före driftsättning i **kritiska realtidssystem**.",
+      "why_it_matters": "Visar på riskerna när deterministiska och beprövade säkerhetsprotokoll ersätts eller stöds av probabilistiska AI-system utan adekvat mänsklig förankring.",
+      "category": "Säkerhet & Etik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "image_url": "",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Google förlikas för en miljard dollar efter FTC-granskning av AI för barn",
+      "summary": "Efter en granskning från amerikanska FTC har **Google** gått med på att låta elever söka utan AI-genererade sammanfattningar. Myndigheten kritiserade hur bolagets modell **Gemini** integrerats och marknadsförts mot skolmiljöer.",
+      "why_it_matters": "Ett betydande bakslag mot strategin att automatiskt tvinga in generativa AI-funktioner i konsument- och utbildningsprodukter utan uttryckligt medgivande.",
       "category": "Säkerhet & Etik",
       "source": "NYT > Technology",
-      "url": "https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/16/business/META-TEENS-1-02/META-TEENS-1-02-mediumSquareAt3X.jpg",
-      "date": "2026-12-20"
+      "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/HFO-GoogleAI-hcwj/HFO-GoogleAI-hcwj-mediumSquareAt3X.jpg",
+      "date": "2026-12-21"
     },
     {
-      "title": "Metas 300-dollars smycke Muse Charm är en rolig men ganska onödig AI-pryl",
-      "summary": "En recension av den nya bärbara prylen **Muse Charm** visar att den visserligen ger direktkontakt med en AI-agent för enklare vardagsärenden, men saknar reella fördelar gentemot en vanlig smartphone.",
-      "why_it_matters": "Visar på utmaningarna för nya formfaktorer inom **AI-maskinvara** att övertyga konsumenterna om sitt mervärde.",
+      "title": "EFF lanserar verktyg för att blockera AI-översikter i sökmotorer",
+      "summary": "Digitala rättighetsorganisationen **EFF** kräver att användare ska kunna välja bort AI-innehåll i sökmotorer och lanserar ett webbläsartillägg som raderar AI-översikter. Organisationen hävdar att **generativ sökning** skadar det öppna webbekosystemet.",
+      "why_it_matters": "Sätter fokus på användarautonomi och den växande motreaktionen mot att LLM-genererade sammanfattningar ersätter direktlänkar till ursprungskällor.",
+      "category": "Säkerhet & Etik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "image_url": "",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Nvidias styrelse förklarar Jensen Huangs återkomst inför kongressen",
+      "summary": "I ett formellt brev till kongressen klargör styrelsen för **Nvidia** varför vd Jensen Huang omedelbart behövde återinsättas under pågående geopolitiska förhör. Händelsen belyser ledarskapets betydelse vid förhandlingar om **AI-acceleratorer** med myndigheter.",
+      "why_it_matters": "Visar hur tätt sammanflätat ledarskapet i världens dominerande AI-hårdvarubolag är med nationella säkerhetsintressen och exportlagstiftning.",
       "category": "AI-Hårdvara",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Nvidias lobbykampanj formade USA:s exportregler för AI",
+      "summary": "Dokument visar hur **Nvidia** genomfört en omfattande och diskret påverkanskampanj för att justera Vita husets policy kring exportkontroller. Insatserna påverkade direkt vilka prestandanivåer för **beräkningschip** som godkändes för internationell försäljning.",
+      "why_it_matters": "Avslöjar hur kommersiella hårdvaruaktörer aktivt kan modifiera de tekniska tröskelvärdena i nationella säkerhetsdirektiv för avancerad beräkning.",
+      "category": "AI-Hårdvara",
+      "source": "NYT > Technology",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/15/multimedia/00dc-nvidia-lobbying-1-mpzj/00dc-nvidia-lobbying-1-mpzj-mediumSquareAt3X.jpg",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Meta lanserar bärbara AI-enheten Muse Charm",
+      "summary": "Metas hårdvarusatsning **Muse Charm** erbjuder användare direktkontakt med en röststyrd **AI-agent** för vardagliga ärenden. Tidiga tester ifrågasätter dock enhetens existensberättigande i relation till vanliga mobiltelefoner.",
+      "why_it_matters": "Illustrerar svårigheterna för dedikerad AI-hårdvara i fickformat att leverera unikt värde bortom vad som redan stöds av moderna smartphones.",
+      "category": "LLM & Modeller",
       "source": "NYT > Technology",
       "url": "https://www.nytimes.com/2026/12/17/technology/personaltech/meta-muse-charm-ai.html",
       "image_url": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-techfix-2-06-wzkh/17biz-techfix-2-06-wzkh-mediumSquareAt3X.jpg",
-      "date": "2026-12-20"
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Mercor bekräftar pausade kundprojekt efter säkerhetsincident",
+      "summary": "AI-startupen **Mercor** meddelar att flera nyckelkunder tillfälligt pausat samarbeten efter incidenter rörande datasekretess och internationell verksamhet. Bolaget är specialiserat på att tillhandahålla expertdata för träning av **avancerade språkmodeller**.",
+      "why_it_matters": "Understryker hur sårbara AI-företagens dataleverantörsled är för intrång och gränsöverskridande säkerhetsrisker vid storskalig modellträning.",
+      "category": "Säkerhet & Etik",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "image_url": "",
+      "date": "2026-12-21"
     }
   ]
 }
