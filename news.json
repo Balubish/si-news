@@ -1,410 +1,210 @@
 {
-  "updated_at": "2026-12-25 22:40 UTC",
+  "updated_at": "2026-12-26 12:45 UTC",
   "executive_briefing": [
-    "Finlands försvarsdepartement och president Alexander Stubb bekräftar att en rysk kryssningsrobot kränkt och skjutits ner över finskt luftrum.",
-    "Julhelgen präglas av det internationella omvärldsläget med bland annat julvapenvila mellan Ryssland och Ukraina samt säkerhetsvarningar och påvliga vädjanden.",
-    "Svenska nyheter innefattar bland annat att Lotta Lundgren och Erik Haag vinner På Spåret 2026 samt uppmärksammade inrikeshändelser."
+    "Ryssland har återupptagit omfattande robotanfall mot ukrainska städer direkt efter att den tillfälliga julvapenvilan löpt ut.",
+    "Finland utreder en allvarlig incident där en rysk kryssningsrobot misstänks ha skjutits ner över finskt luftrum.",
+    "I Mellanöstern fortsätter den bräckliga gisslanutväxlingen mellan Israel och Hamas samtidigt som politiska spänningar ökar i Tel Aviv."
   ],
   "articles": [
     {
-      "title": "Finland: Rysk kränkning av luftrummet över Finska viken",
-      "summary": "Finlands försvarsdepartement uppger att en misstänkt rysk kränkning av **finskt luftrum** har upptäckts över Finska viken. President Alexander Stubb menar att det är mycket sannolikt att den nedskjutna farkosten var en rysk **kryssningsrobot**.",
-      "why_it_matters": "Händelsen markerar en allvarlig säkerhetspolitisk eskalering och tydlig kränkning i närområdet under fredstid.",
+      "title": "Ryssland återupptar robotanfall mot Ukraina efter avslutad vapenvila",
+      "summary": "**Ryssland** har återupptagit storskaliga robot- och drönarattacker mot ukrainska städer, inklusive Kiev, direkt efter att en kortvarig julvapenvila löpt ut. Minst en person har dödats och flera skadats i de nya anfallen.",
+      "why_it_matters": "Det snabba återupptagandet av striderna visar på den extrema skörheten i tillfälliga fredsinitiativ och att krigets intensitet kvarstår oförminskad.",
+      "category": "Världen",
+      "source": "NYT > World News",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-ukraine-strike-hmlg/25int-ukraine-strike-hmlg-mediumSquareAt3X.jpg",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Finland sköt ner misstänkt rysk kryssningsrobot i finskt luftrum",
+      "summary": "Finlands försvarsmakt och president **Alexander Stubb** uppger att en nedskjuten robot över Finska viken sannolikt var rysk. Militära experter betecknar kränkningen av ett Nato-lands luftrum i fredstid som synnerligen allvarlig.",
+      "why_it_matters": "Incidenten ökar spänningen i Östersjöregionen och reser frågor om risken för direkt eskalering mellan Nato och Ryssland.",
       "category": "Världen",
       "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/utrikes/finland-rysk-krankning-av-luftrummet-over-finska-viken",
-      "image_url": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X-v2.jpg",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "De vinner På Spåret 2026",
-      "summary": "**Lotta Lundgren** och **Erik Haag** tar hem segern i På Spåret 2026 efter en spännande final. Duon besegrade förra årets vinnare i sin gemensamma tävlingsdebut.",
-      "why_it_matters": "Det är en av Sveriges mest folkkära tv-tävlingar och finalen drar stor publik och engagemang.",
-      "category": "Kultur",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/inrikes/de-vinner-pa-sparet-2026",
+      "url": "https://www.svt.se/nyheter/utrikes/experterna-om-nedskjutna-ryska-roboten-valdigt-allvarligt",
       "image_url": "",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     {
-      "title": "Ex-topp i Assads regim gripen i Syrien",
-      "summary": "Syriens tidigare biträdande försvarsminister **Talal Mustafa Tlass**, som tjänstgjorde under diktatorn Bashar al-Assads styre, har gripits av landets säkerhetsstyrkor.",
-      "why_it_matters": "Gripandet är ett viktigt steg i efterspelet till regimförändringen och uppgörelsen med det tidigare styret i Syrien.",
-      "category": "Världen",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/utrikes/ex-topp-i-assads-regim-gripen-i-syrien",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "En person misstänkt för hets mot folkgrupp i centrala Stockholm",
-      "summary": "Polisen har upprättat en anmälan om **hets mot folkgrupp** efter att en person heilat i samband med att ett tiotal unga män skrikit slagord i centrala Stockholm.",
-      "why_it_matters": "Händelsen belyser fortsatta problem med högerextrema yttringar och hatbrott i det offentliga rummet.",
-      "category": "Sverige",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/lokalt/stockholm/en-person-gripen-for-hets-mot-folkgrupp",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Love Härenstam om dramatiska JVM-straffläggningen",
-      "summary": "Målvaktshjälten **Love Härenstam** berättar om den nervkittlande semifinalen i JVM mot Finland. Han valde att titta ner i isen i stället för på den avgörande straffen.",
-      "why_it_matters": "Ger en unik inblick i känslorna hos en svensk nyckelspelare under ett brinnande mästerskap.",
-      "category": "Sport",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/sport/ishockey/love-harenstam-om-strafflaggningen-i-jvm-mot-finland-jag-tittade-ner-i-isen-och-horde-alla-jubla",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Allt fler svenskar väljer att fira jul på hotell",
-      "summary": "Antalet bokade hotellrum på julafton har ökat med 93 procent på tio år, enligt Visita. Flera anläggningar rapporterar om **fullbokade hotell** under helgen.",
-      "why_it_matters": "Visar på en förändrad svensk tradition kring högtidsfirande och ökad efterfrågan på färdiga helglösningar.",
-      "category": "Sverige",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/lokalt/vastmanland/allt-fler-firar-jul-pa-hotell-antalet-bokade-rum-har-nastan-fordubblats",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Kungens jultal: Medkänsla och humanitet förenar oss",
-      "summary": "I sitt årliga jultal lyfter **Kung Carl XVI Gustaf** det svåra omvärldsläget, säkerhetsfrågor och vikten av internationellt samarbete samt långsiktighet.",
-      "why_it_matters": "Monarkens tal är en tradition som sätter ord på samhällsstämningen och årets viktigaste nationella frågor.",
-      "category": "Sverige",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/inrikes/se-kungens-arliga-jultal-medkansla-och-humanitet-forenar-oss",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Fridolina Rolfö berättar om missfallen och kampen för att bli mamma",
-      "summary": "Landslagsstjärnan **Fridolina Rolfö** delar med sig av sin tuffa resa mot att bli mamma, efter att ha drabbats av missfall mitt under elitkarriären.",
-      "why_it_matters": "Sätter ljuset på elitidrottares personliga prövningar och balansen mellan familjeliv och professionell fotboll på högsta nivå.",
-      "category": "Sport",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/sport/fotboll/fridolina-rolfo-om-missfallen-och-kampen-for-att-blimamma",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Umeåforskare vill införa AI-skam för minskad miljöpåverkan",
-      "summary": "Datavetaren Paul Townend varnar för att överdriven **AI-användning** och videoscrollande drar enorma mängder el och förespråkar en form av miljömässig skam kring digital konsumtion.",
-      "why_it_matters": "Belyser den dolda, men snabbt växande, miljöbelastningen från digital teknik och datacenter.",
-      "category": "Teknik",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/umeaforskaren-vill-ge-folk-ai-skam-ger-mindre-miljopaverkan",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Kvinna hittad död i Västerås – man anhållen för mord",
-      "summary": "En kvinna i 30-årsåldern hittades avliden i en bostad i Västerås på julaftonsmorgonen. En man i 40-årsåldern sitter anhållen skäligen **misstänkt för mord**.",
-      "why_it_matters": "Ett allvarligt våldsbrott under helgdagarna som nu utreds intensivt av polisen.",
-      "category": "Sverige",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/lokalt/vastmanland/kvinna-hittad-dod-i-bostad-i-vasteras-polisen-utreder-misstankt-mord",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Julvapenvila mellan Ryssland och Ukraina har avslutats",
-      "summary": "Den kortvariga **julvapenvilan** som förhandlats fram av USA mellan Ryssland och Ukraina har löpt ut utan rapporter om några mer omfattande storskaliga flyganfall.",
-      "why_it_matters": "Erbjöd en sällsynt stunds lugn för civilbefolkningen i ett annars djupt förhärjat krigsområde.",
-      "category": "Världen",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Kina varnar för globalt ekonomiskt kaos med anledning av USA:s chip-lag",
-      "summary": "Kina utfärdar skarpa varningar om att USA:s nya lagstiftning kring halvledare riskerar att leda till ett **storskaligt handelskrig** och allvarlig ekonomisk turbulens.",
-      "why_it_matters": "Konflikten kring teknologi och handel hotar att destabilisera den globala ekonomiska tillväxten.",
-      "category": "Ekonomi",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Vinterstormar slår ut elen och skapar resekaos i USA på juldagen",
-      "summary": "Kraftiga **vinterstormar** har drabbat USA:s nordöstra delar och orsakat tusentals förseningar samt hundratals inställda flyg, samtidigt som tusentals hushåll blivit strömlösa.",
-      "why_it_matters": "Drabbar resenärer hårt under en av årets mest intensiva helgresor.",
-      "category": "Klimat",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Påven ber för barn i konflikthärdar under julsändning",
-      "summary": "I sin traditionella julvädjan uppmärksammar **påven** den svåra situationen för barn som drabbats av konflikter i bland annat Ukraina, Gaza och Sudan.",
-      "why_it_matters": "Ger globalt fokus åt humanitära katastrofer och civila offer i pågående krig.",
-      "category": "Världen",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Efter säkerhetsvarning: Efterfrågan på kontanter ökar i Kanada",
-      "summary": "Kanadensiska medborgare uppmanas att ha **fysiska kontanter** till hands på grund av risken för cyberattacker mot landets digitala bank- och betalsystem.",
-      "why_it_matters": "Visar hur sårbara moderna digitala samhällen är för hot mot kritisk infrastruktur.",
-      "category": "Ekonomi",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Dödliga översvämningar i DR Kongo kräver över 100 liv",
-      "summary": "Kraftiga skyfall och översvämningar i Kinshasa har lett till att minst 115 personer mist livet genom drunkning, elolyckor eller rasande byggnader.",
-      "why_it_matters": "En humanitär katastrof som understryker städernas extremt sårbara infrastruktur vid extremväder.",
-      "category": "Klimat",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Meta-smarta glasögon förbjuds i Nederländerna av integritetsskäl",
-      "summary": "Nederländska myndigheter förbjuder försäljningen av **Metas smarta glasögon** efter bedömningen att produkten bryter mot rådande lagar för personlig integritet.",
-      "category": "Teknik",
-      "why_it_matters": "Sätter ett prejudicerande exempel för hur integritetslagstiftning kan begränsa nya bärbara tech-produkter i Europa.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=URL",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "King Charles varnar för farorna med AI i sitt jultal",
-      "summary": "I sitt julbudskap varnar **King Charles** för att snabbt framväxande teknologier som artificiell intelligens aldrig får överskugga den mänskliga värmen och medmänskligheten.",
-      "why_it_matters": "Visar att statschefer i högre grad adresserar teknikens etiska och existentiella utmaningar.",
-      "category": "Världen",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-uk-king-message-tlkh/25int-uk-king-message-tlkh-mediumSquareAt3X.jpg",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Japan går med på att betala hälften mer för amerikansk truppnärvaro",
-      "summary": "Under hårt tryck från USA har Japan gått med på att avsevärt höja sina ekonomiska bidrag för den **amerikanska militärnärvaron** i landet under de kommande fem åren.",
-      "why_it_matters": "Påverkar den säkerhetspolitiska maktbalansen och landets ansträngda statsfinanser i Asien.",
-      "category": "Världen",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-japan-us-troops-bmlz/25int-japan-us-troops-bmlz-mediumSquareAt3X.jpg",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Explosioner i Serbien väcker oro kring ryska påtryckningar",
-      "summary": "En serie sprängattentat i Serbien riktar strålkastarljuset mot det pressade säkerhetsläget för länder med historiskt nära band till Moskva.",
-      "why_it_matters": "Ökar spänningarna i regionen och ställer utsatta nationer inför svåra geopolitiska vägval.",
-      "category": "Världen",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/25/multimedia/25in-russia-new-cpzh/25in-russia-new-cpzh-mediumSquareAt3X.jpg",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Kina använder frontbolag och spioneri i jakten på Taiwans chip",
-      "summary": "Enligt uppgifter förlitar sig Kina på sofistikerade metoder med **smuggling, spioneri och poaching** för att komma över Taiwans avancerade halvledarteknologi.",
-      "why_it_matters": "Sätter fokus på det känsliga teknologikriget som avgör framtiden för den globala digitala infrastrukturen.",
-      "category": "Teknik",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-china-taiwan-chips-01-kczm/25int-china-taiwan-chips-01-kczm-mediumSquareAt3X-v2.jpg",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Självmordsbombning vid begravning i Pakistan skördar flera offer",
-      "summary": "Minst 19 till 21 personer har dödats i en **förödande självmordsbombning** i samband med en begravningsceremoni i nordvästra Pakistan.",
-      "why_it_matters": "Visar på en oroväckande ökning av militant våld och instabilitet i landet.",
-      "category": "Världen",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/24/multimedia/24int-pakistan-bombing-new1-wcvg/24int-pakistan-bombing-new1-wcvg-mediumSquareAt3X.jpg",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Skärpt säkerhet i Bangladesh efter avsatta ledarens löfte om återkomst",
-      "summary": "Myndigheterna i Bangladesh har skärpt säkerheten avsevärt sedan den landsflyktiga, tidigare premiärministern **Sheikh Hasina** meddelat att hon tänker återvända trots att hon dömts till döden.",
-      "why_it_matters": "Detta riskerar att utlösa nya omfattande oroligheter och politiskt våld i landet.",
-      "category": "Världen",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/24/multimedia/24int-bangladesh-hasina-vpcf/24int-bangladesh-hasina-vpcf-mediumSquareAt3X.jpg",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Tysklands ekonomiska modell hackar och saknar plan B",
-      "summary": "Tysklands traditionella exportdrivna modell möter stark motvind i takt med att Kina dämpar sin import och hoten om amerikanska handelstullar ökar.",
-      "why_it_matters": "Kan få allvarliga konsekvenser för hela den alleuropeiska ekonomiska tillväxten.",
-      "category": "Ekonomi",
-      "source": "WSJ.com: World News",
-      "url": "https://www.wsj.com/articles/germany-economic-model-broken-exports-095a488d",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Misstänkt sabotage av djuphavskabel utlöser första Natogemensamma svaret",
-      "summary": "Alliansen har sjösatt en koordinerad insats efter att ännu en undervattenskabel kapats i Östersjön, vilket misstänks vara **medvetet sabotage**.",
-      "why_it_matters": "Markerar en ny säkerhetspolitisk fas för skyddet av kritisk europeisk infrastruktur.",
-      "category": "Världen",
-      "source": "WSJ.com: World News",
-      "url": "https://www.wsj.com/articles/suspected-sabotage-of-deep-sea-cable-triggers-first-nato-led-response-337119ba",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Rwanda-stödda rebeller bryter sig in i staden Goma i Kongo",
-      "summary": "Strider och granatbeskjutning har brutit ut i Kongo efter att **M23-rebellerna** avancerat in i den humanitära tillflyktsorten Goma.",
-      "why_it_matters": "Försätter miljontals internflyktingar i en akut livshotande situation.",
-      "category": "Världen",
-      "source": "WSJ.com: World News",
-      "url": "https://www.wsj.com/articles/rwanda-backed-rebels-enter-congo-safe-haven-city-aid-hub-09fdccb8",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Kanada blir en fentanyl-exportör och hamnar i fokus för tullar",
-      "summary": "Tillverkning och smuggling av **fentanyl** ökar i Kanada, vilket drar till sig uppmärksamhet från USA och riskerar att utlösa handelskriser.",
-      "why_it_matters": "Utvidgar den nordamerikanska narkotikakrisen till nya gränser och pressar de bilaterala relationerna.",
-      "category": "Världen",
-      "source": "WSJ.com: World News",
-      "url": "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Flygplanskrasch i Sydkorea: Fokus på motorskada efter fågelkollision",
-      "summary": "Utredningen av Jeju Air-kraschen koncentrerar sig på hur en kraftig **fågelkollision** kan ha skadat flygplanets motorer strax före olyckan.",
-      "why_it_matters": "Säkerhetsaspekter kring flygtrafik och fågelstrejker granskas nu i detalj av internationella experter.",
-      "category": "Världen",
-      "source": "WSJ.com: World News",
-      "url": "https://www.wsj.com/articles/jeju-air-crash-probe-focuses-on-engine-damage-after-bird-strike-3bafc2ff",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Kriget i Ukraina begränsar inte kulturen: Julbalett har premiär trots bombhot",
-      "summary": "Kyjvs operahus sätter upp en påkostad balett kort efter att ryska räder skadat byggnaden och dödat en medlem ur orkestern.",
-      "why_it_matters": "Ett starkt symboliskt exempel på Ukrainas kulturella motståndskraft under krigets plågor.",
-      "category": "Kultur",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/24/multimedia/24int-ukraine-christmas-ballet-promo/24int-ukraine-christmas-ballet-001-jphg-mediumSquareAt3X.jpg",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Arkeologiskt fynd: Jättemosaik grävs ut vid skola där Aristoteles kan ha undervisat",
-      "summary": "En unik antik mosaik som föreställer ett paradisiskt trädgårdlandskap har upptäckts i norra Grekland på en historisk plats.",
-      "why_it_matters": "Ett exceptionellt historiskt fynd som kastar ljus över den klassiska grekiska antiken.",
-      "category": "Kultur",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html",
-      "image_url": "https://static01.nyt.com/images/2026/12/23/multimedia/23xp-mosaic1/23xp-mosaic1-mediumSquareAt3X.jpg",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Kinesisk fastighetsjätte redovisar jätteförlust",
-      "summary": "Allvarliga ekonomiska problem hos den ledande utvecklaren Vanke understryker att krisen i den kinesiska **fastighetssektorn** fortsätter att fördjupa sig.",
-      "why_it_matters": "Ökar pressen på statliga insatser för att förhindra systemkollaps i den bredare ekonomin.",
-      "category": "Ekonomi",
-      "source": "WSJ.com: World News",
-      "url": "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Colombia går med på att ta emot utvisade migranter",
-      "summary": "Efter en hotfull tullkonflikt har Colombia kommit överens med USA om att acceptera deportationsflyg, vilket sätter fart på den nya administrationens **migrationspolitik**.",
-      "why_it_matters": "Visar effektiviteten i hårda handelspolitiska påtryckningar för att nå diplomatiska mål.",
-      "category": "Världen",
-      "source": "WSJ.com: World News",
-      "url": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Hamas släpper fyra kvinnliga israeliska soldater under vapenvila",
-      "summary": "Som ett led i ett bräckligt avtal har fyra tillfångatagna soldater frigivits av Hamas, vilket tänt ett svagt hopp om en mer permanent fred.",
-      "why_it_matters": "Ett viktigt humanitärt framsteg i en utdragen och blodig konflikt.",
+      "title": "Gisslan frisläpps i Gaza under fortsatt bräckligt avtal",
+      "summary": "Ytterligare en grupp ur den israeliska gisslan har frisläppts av **Hamas** i utbyte mot palestinska fångar. Samtidigt har tusentals fördrivna palestinier börjat återvända till norra Gaza till fots under hård bevakning.",
+      "why_it_matters": "Gisslanavtalets genomförande ger ett tillfälligt humanitärt andrum men sätter hård press på parterna inför framtida förhandlingssteg.",
       "category": "Världen",
       "source": "WSJ.com: World News",
       "url": "https://www.wsj.com/articles/israel-hamas-four-hostages-release-gaza-3ffd66f6",
       "image_url": "",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     {
-      "title": "Nordkorea mobiliserar ungdomar för att stänga ute omvärlden",
-      "summary": "Diktatorn Kim Jong Un sätter in stora ungdomsbrigader i återuppbyggnadsarbete för att hålla hårt grepp om den yngre generationen och stoppa **K-pop** och utländska influenser.",
-      "why_it_matters": "Belyser regimen desperata åtgärder för att skydda sin ideologiska kontroll.",
+      "title": "Protesterna växer i Israel mot Netanyahus styre",
+      "summary": "Stora demonstrantskaror väntas samlas i Tel Aviv efter uppmaningar från politiska ledare. Protesterna riktas mot före detta premiärminister **Benjamin Netanyahu** och hantering av kriget samt gisslanfrågan.",
+      "why_it_matters": "Den inrikespolitiska splittringen i Israel fördjupas i takt med att missnöjet över krigets långsiktiga konsekvenser växer.",
       "category": "Världen",
-      "source": "WSJ.com: World News",
-      "url": "https://www.wsj.com/articles/kim-jong-un-is-doing-everything-he-can-to-keep-north-koreas-youth-in-line-0866a1de",
-      "image_url": "",
-      "date": "2026-12-25"
+      "source": "NYT > World News",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-jbcm/26int-israel-protests-jbcm-mediumSquareAt3X.jpg",
+      "date": "2026-12-26"
     },
     {
-      "title": "Italien ställer sig bakom Saudiarabiens deltagande i jaktplansprojekt",
-      "summary": "Italien, Storbritannien och Japan förhandlar om att inkludera Saudiarabien i det gemensamma **GCAP-programmet** för att utveckla nästa generations stridsflyg.",
-      "why_it_matters": "Förändrar det strategiska och industriella försvarssamarbetet på internationell nivå.",
+      "title": "Påve Leo XIV manar till fred och humanitet i sitt jultal",
+      "summary": "Under juldagsmässan i Rom riktade **Påve Leo XIV** ett starkt budskap om fred i världen och betonade lidandet för barn i konfliktområden som Gaza och Ukraina. Han varnade även för de etiska utmaningarna med artificiell intelligens.",
+      "why_it_matters": "Vatikanens uttalande sätter globalt fokus på de humanitära kostnaderna av pågående krig och teknologisk utveckling utan etiska spärrar.",
       "category": "Världen",
-      "source": "WSJ.com: World News",
-      "url": "https://www.wsj.com/articles/italy-supports-saudi-arabia-joining-gcap-fighter-jet-program-pm-meloni-says-bbd9cec1",
-      "image_url": "",
-      "date": "2026-12-25"
+      "source": "NYT > World News",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-pope-xmas-qhbv/25int-pope-xmas-qhbv-mediumSquareAt3X.jpg",
+      "date": "2026-12-26"
     },
     {
-      "title": "Sjöfart i Röda havet fortsatt avvaktande trots löften om fred",
-      "summary": "Världens största containerrederier väljer att fortsätta undvika **Röda havet** på grund av den kvarstående höga säkerhetsrisken i regionen.",
-      "why_it_matters": "Håller de globala fraktkostnaderna uppe och stör internationella leveranskedjor.",
-      "category": "Ekonomi",
-      "source": "WSJ.com: World News",
-      "url": "https://www.wsj.com/articles/shippers-wary-of-red-sea-routes-despite-houthi-pledge-to-end-targeting-4dde35c2",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Sydafrikansk influerare hittad knivhuggen till döds",
-      "summary": "Fitnessprofilen och tv-stjärnan Sbahle Mpisane har hittats mördad i Johannesburg efter att ha utsatts för **knivvåld**, uppger polis.",
-      "why_it_matters": "Ett tragiskt våldsbrott som väcker starka reaktioner och sorg i Sydafrika.",
-      "category": "Världen",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Nasa delar rymdbild av stjärnhopen 'Julgranen'",
-      "summary": "Chandra-observatoriet har fångat färgstarka kosmiska strukturer som liknar blinkande julgransprydnader i en avlägsen gas- och stoftmolnformation.",
-      "why_it_matters": "Visar på rymdforskningens förmåga att kombinera vetenskap med spektakulära visuella upptäckter.",
-      "category": "Teknik",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Kulturnyheterna möter de nya skådespelarna i kommande Harry Potter-serien",
-      "summary": "HBO:s storsatsning på en ny **Harry Potter-serie** har premiär och SVT:s kulturredaktion har träffat ensemblen på inspelningsplatsen utanför London.",
-      "why_it_matters": "Markerar nystarten för ett av världens största moderna popkulturella fenomen.",
-      "category": "Kultur",
-      "source": "SVT Nyheter",
-      "url": "https://www.svt.se/kultur/kulturnyheterna-traffar-de-nya-harry-potter-skadespelarna",
-      "image_url": "",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Blinda Ida i Strömsund jublar över fri ledsagning",
-      "summary": "Från årsskiftet blir ledsagning avgiftsfritt i Strömsund, vilket underlättar vardagen avsevärt för synskadade som tidigare tvingats avstå på grund av kostnaden.",
-      "why_it_matters": "Ett välkommet kommunalt beslut för ökad tillgänglighet och jämlikhet för personer med funktionsnedsättning.",
+      "title": "Kung Carl XVI Gustaf betonar samarbete i sitt jultal",
+      "summary": "I sitt årliga jultal lyfte **Kung Carl XVI Gustaf** vikten av medkänsla och nordisk sammanhållning i ett osäkert omvärldsläge. Kungen underströk att klimatförändringar och säkerhetsfrågor kräver långsiktigt ansvarstagande.",
+      "why_it_matters": "Det svensk-kungliga jultalet sätter ramarna för nationell samling och reflekterar Sveriges officiella prioriteringar inför det nya året.",
       "category": "Sverige",
       "source": "SVT Nyheter",
-      "url": "https://www.svt.se/nyheter/lokalt/jamtland/blinda-ida-i-stromsund-far-fri-ledsagning-kande-mig-inte-valkommen",
+      "url": "https://www.svt.se/nyheter/inrikes/se-kungens-arliga-jultal-medkansla-och-humanitet-forenar-oss",
       "image_url": "",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
+    },
+    {
+      "title": "HBO:s nya Harry Potter-serie har premiär",
+      "summary": "Den högt emotsedda TV-serien om **Harry Potter** har nu lanserat sina första avsnitt med en ny uppsättning skådespelare. Mottagandet från fans och kritiker har varit intensivt med både hård granskning och stort beröm.",
+      "why_it_matters": "Lanseringen är en av årets största satsningar i den globala strömningsbranschen och testar bärkraften i en av världens mest kända varumärken.",
+      "category": "Kultur",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Pakistan stänger ner Al Jazeeras kontor i Islamabad",
+      "summary": "Myndigheterna i Pakistan har stoppat tv-kanalen **Al Jazeera** från att sända och stängt dess lokalredaktion. Beslutet följer på regeringens missnöje med kanalens rapportering om en dödlig attack mot ett gruvprojekt.",
+      "why_it_matters": "Åtgärden drar hård kritik från pressfrihetsorganisationer och markerar ett hårdare tänk gentemot utländska medier i landet.",
+      "category": "Världen",
+      "source": "NYT > World News",
+      "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+      "image_url": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-pakistan-al-jazeera-gvhl/26int-pakistan-al-jazeera-gvhl-mediumSquareAt3X.jpg",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Kina varnar USA för globalt ekonomiskt kaos efter nya chip-lagar",
+      "summary": "Handelsspänningarna mellan stormakterna stiger efter att USA infört skärpta lagar kring halvledare. Kinesiska myndigheter och president **Donald Trump** har båda varnat för att åtgärderna kan utlösa ett omfattande handelskrig.",
+      "why_it_matters": "Halvledarkomponenter är avgörande för den globala teknologisektorn, och en fördjupad konflikt hotar leveranskedjor över hela världen.",
+      "category": "Ekonomi",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Nederländerna förbjuder försäljning av Metas smarta glasögon",
+      "summary": "Holländska myndigheter har stoppat försäljningen av smarta glasögon från **Meta** på grund av integritets- och dataskyddsbrister. Teknikjätten uppger att de kommer överklaga beslutet som de anser bygga på felaktiga grunder.",
+      "why_it_matters": "Beslutet sätter en viktig rättslig praxis i Europa vad gäller bärbar kamerateknik och personlig integritet i det offentliga rummet.",
+      "category": "Teknik",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Fridolina Rolfö berättar om kampen mot missfall",
+      "summary": "Landslagsstjärnan **Fridolina Rolfö** träder fram och berättar öppet om sina svåra missfall mitt under fotbollskarriären. Hon beskriver den känslomässiga kontrasten mellan att spela stora matcher och hantera djup personlig sorg.",
+      "why_it_matters": "Rolfös öppenhet bryter tabun kring kvinnliga elitidrottares hälsa och familjebildning.",
+      "category": "Sport",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/sport/fotboll/fridolina-rolfo-om-missfallen-och-kampen-for-att-bli-mamma",
+      "image_url": "",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Sverige ställs mot Finland i junior-VM i ishockey",
+      "summary": "Juniorkronorna kliver in i JVM med premiärmatch mot ärkerivalen Finland. Målvakten **Love Härenstam** hör till nyckelspelarna i den svenska truppen när mästerskapet drar igång.",
+      "why_it_matters": "JVM är ett av Sveriges populäraste sportevenemang under helgerna och ger en fingervisning om framtidens ishockeysport.",
+      "category": "Sport",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/sport/ishockey/se-sveriges-matcher-i-junior-vm-i-ishockey-svt-sander",
+      "image_url": "",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Allt fler svenskar väljer att fira jul på hotell",
+      "summary": "Antalet bokade hotellrum under julafton har ökat med 93 procent på tio år, uppger branschorganisationen **Visita**. Ändrade hushållsvanor gör att färdiga arrangemang blir allt populärare.",
+      "why_it_matters": "Pekar på en tydlig förändring i konsumtionsmönster och traditionella firandeformer i Sverige.",
+      "category": "Ekonomi",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/vastmanland/allt-fler-firar-jul-pa-hotell-antalet-bokade-rum-har-nastan-fordubblats",
+      "image_url": "",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Över 100 döda efter översvämningar i Kongo-Kinshasa",
+      "summary": "Minst 115 personer har omkommit efter att störtregn utlöst svåra översvämningar i huvudstaden Kinshasa i **DR Kongo**. Många drunknade eller krossades under kollapsande hus.",
+      "why_it_matters": "Visar på den extrema sårbarheten inför klimatrelaterade naturkatastrofer i tättbefolkade afrikanska storstäder.",
+      "category": "Klimat",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Halkskadorna når kulmen i Sverige – 180 skadade om dagen",
+      "summary": "Halksäsongen slår hårt mot svenska sjukhus där upp emot 180 personer om dagen söker vård för fallskador. Värst drabbat är länen i norra Sverige, med **Norrbotten** i topp.",
+      "why_it_matters": "Det höga antalet fallolyckor sätter hård press på den svenska hälso- och sjukvården under vintermånaderna.",
+      "category": "Sverige",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/norrbotten/180-skadade-om-dagen-har-halkar-flest-i-sverige",
+      "image_url": "",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Boko Haram dödade 56 soldater i Tchad",
+      "summary": "En attack mot en militärbas nära Tjadsjön har skördat minst 56 soldaters liv. Den islamistiska terrorgruppen **Boko Haram** uppges ligga bakom det blodiga överfallet.",
+      "why_it_matters": "Understryker den fortsatt kritiska säkerhetssituationen och våldsutvecklingen i Sahel-regionen.",
+      "category": "Världen",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Minst 14 omkom i brand på äldreboende i Brasilien",
+      "summary": "En omfattande brand har drabbat ett äldreboende i delstaten Santa Catarina i södra **Brasilien**. Räddningstjänsten lyckades rädda flera boende, men minst 14 personer omkom.",
+      "why_it_matters": "En svår tragedi som reser krav på skärpta krav och kontroller gällande brandsäkerhet i omsorgssektorn.",
+      "category": "Världen",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Lotta Lundgren och Erik Haag vann På Spåret 2026",
+      "summary": "Tv-profilerna **Lotta Lundgren** och **Erik Haag** tog hem slutsegern i årets upplaga av SVT:s På Spåret. De besegrade förra årets vinnare efter en dramatisk final.",
+      "why_it_matters": "På Spåret utgör en av de absolut största linjära tv-händelserna i Sverige med miljonpublik varje vecka.",
+      "category": "Kultur",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/inrikes/de-vinner-pa-sparet-2026",
+      "image_url": "",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Gisslandrama upplöst på rättspsykiatrisk klinik i Nederländerna",
+      "summary": "Två personer har gripits av polisen efter en gisslantagning på en rättspsykiatrisk anläggning i staden Nijmegen i **Nederländerna**. Situationen kunde lösas utan några fysiska dödsoffer.",
+      "why_it_matters": "Belyser säkerhetsutmaningar och hotbilder inom den psykiatriska tvångsvården i Europa.",
+      "category": "Världen",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/utrikes/gisslandrama-pa-rattspsyk-i-nederlanderna",
+      "image_url": "",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Japans försvarsminister ber om ursäkt efter soldats död",
+      "summary": "Efter att en ung soldat misstänks ha misshandlats till döds under en militärövning ber Japans försvarsminister officiellt om ursäkt. Fallet har väckt starka reaktioner och krav på reformer inom **Japans** självförsvarsstyrkor.",
+      "why_it_matters": "Skakar förtroendet för militären i ett läge där Japan storsatsar på upprustning och försvarsinvesteringar.",
+      "category": "Världen",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "date": "2026-12-26"
     }
   ]
 }
